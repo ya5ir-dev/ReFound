@@ -94,3 +94,15 @@ export async function updateStartup(id: number, s: StartupInput) {
   const cols = COLS.filter((c) => c !== "slug");
   await pool.query(`UPDATE startups SET ${cols.map((c, i) => `${c} = $${i + 2}`).join(", ")} WHERE id = $1`, [id, ...cols.map((c) => s[c])]);
 }
+
+/** Startups most like this one: same industry counts 2, each shared failure reason counts 1. */
+export async function relatedStartups(s: Startup, limit = 4) {
+  const { rows } = await pool.query(
+    `SELECT *, (CASE WHEN industry = $2 THEN 2 ELSE 0 END)
+              + cardinality(ARRAY(SELECT unnest(reasons) INTERSECT SELECT unnest($3::text[]))) AS score
+     FROM startups WHERE status = 'approved' AND id <> $1
+     ORDER BY score DESC, shutdown_year DESC NULLS LAST, name LIMIT $4`,
+    [s.id, s.industry, s.reasons, limit],
+  );
+  return rows.filter((r) => r.score > 0).map(row);
+}

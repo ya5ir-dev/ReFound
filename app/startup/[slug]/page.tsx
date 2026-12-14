@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getStartup } from "@/lib/db";
+import { getStartup, relatedStartups } from "@/lib/db";
 import { ReasonChip, money, years } from "../../ui";
 
 export async function generateMetadata({ params }: PageProps<"/startup/[slug]">) {
@@ -11,6 +11,7 @@ export async function generateMetadata({ params }: PageProps<"/startup/[slug]">)
 export default async function StartupPage({ params }: PageProps<"/startup/[slug]">) {
   const s = await getStartup((await params).slug);
   if (!s) notFound();
+  const related = await relatedStartups(s);
 
   const facts = [
     ["Years", years(s.founded_year, s.shutdown_year)],
@@ -60,6 +61,25 @@ export default async function StartupPage({ params }: PageProps<"/startup/[slug]
           </li>
         ))}
       </ul>
+
+      {related.length > 0 && (
+        <section className="mt-10 border-t border-stone-200 pt-6">
+          <h2 className="text-xl font-semibold">Startups like this one</h2>
+          <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+            {related.map((r) => (
+              <li key={r.id} className="rounded-lg border border-stone-200 bg-white p-3">
+                <Link href={`/startup/${r.slug}`} className="font-medium hover:underline">
+                  {r.name}
+                </Link>
+                <p className="text-xs text-stone-500">
+                  {years(r.founded_year, r.shutdown_year)} · {r.industry}
+                </p>
+                <p className="mt-1 text-sm text-stone-700">{r.what_it_did}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </article>
   );
 }
