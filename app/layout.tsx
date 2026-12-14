@@ -19,6 +19,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <Link href="/" className="text-lg font-bold">
               🪦 Startup Graveyard
             </Link>
+            <Link href="/ideas" className="text-sm text-stone-600 hover:text-stone-900">
+              Ideas
+            </Link>
             <Link href="/patterns" className="text-sm text-stone-600 hover:text-stone-900">
               Failure patterns
             </Link>

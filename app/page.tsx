@@ -1,21 +1,11 @@
 import Link from "next/link";
 import { listStartups } from "@/lib/db";
-import { INDUSTRIES, REASONS, REASON_KEYS, isReason } from "@/lib/reasons";
+import { FilterForm, parseFilters } from "./filters";
 import { ReasonChip, money, years } from "./ui";
 
-const DECADES = [1990, 2000, 2010, 2020];
-const one = (v: string | string[] | undefined) => (typeof v === "string" ? v.trim() : "");
-
 export default async function Home({ searchParams }: PageProps<"/">) {
-  const sp = await searchParams;
-  const q = one(sp.q).slice(0, 100);
-  const industry = (INDUSTRIES as readonly string[]).includes(one(sp.industry)) ? one(sp.industry) : "";
-  const reason = isReason(one(sp.reason)) ? one(sp.reason) : "";
-  const decade = DECADES.includes(Number(one(sp.decade))) ? Number(one(sp.decade)) : undefined;
-
-  const startups = await listStartups({ q, industry, reason, decade });
-  const filtered = q || industry || reason || decade;
-  const select = "rounded-md border border-stone-300 bg-white px-2 py-2 text-sm";
+  const f = parseFilters(await searchParams);
+  const startups = await listStartups(f);
 
   return (
     <>
@@ -27,43 +17,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
         </p>
       </section>
 
-      <form className="mb-6 flex flex-wrap gap-2" role="search">
-        <input
-          name="q"
-          defaultValue={q}
-          placeholder="Search e.g. delivery, scooters, social…"
-          aria-label="Search"
-          className="min-w-60 flex-1 rounded-md border border-stone-300 bg-white px-3 py-2 text-sm"
-        />
-        <select name="industry" defaultValue={industry} aria-label="Industry" className={select}>
-          <option value="">All industries</option>
-          {INDUSTRIES.map((i) => (
-            <option key={i}>{i}</option>
-          ))}
-        </select>
-        <select name="reason" defaultValue={reason} aria-label="Failure reason" className={select}>
-          <option value="">All failure reasons</option>
-          {REASON_KEYS.map((r) => (
-            <option key={r} value={r}>
-              {REASONS[r]}
-            </option>
-          ))}
-        </select>
-        <select name="decade" defaultValue={decade ?? ""} aria-label="Shut down in" className={select}>
-          <option value="">Any decade</option>
-          {DECADES.map((d) => (
-            <option key={d} value={d}>
-              Died in the {d}s
-            </option>
-          ))}
-        </select>
-        <button className="rounded-md bg-stone-900 px-4 py-2 text-sm text-white hover:bg-stone-700">Filter</button>
-        {filtered && (
-          <Link href="/" className="self-center px-2 text-sm text-stone-600 underline">
-            Clear
-          </Link>
-        )}
-      </form>
+      <FilterForm f={f} action="/" />
 
       <p className="mb-4 text-sm text-stone-500">{startups.length} startups</p>
 

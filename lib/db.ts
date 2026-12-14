@@ -15,7 +15,7 @@ export async function listStartups(f: { q?: string; industry?: string; reason?: 
   const args: unknown[] = [];
   if (f.q) {
     args.push(`%${f.q}%`);
-    where.push(`(name ILIKE $${args.length} OR what_it_did ILIKE $${args.length} OR why_it_failed ILIKE $${args.length})`);
+    where.push(`(name ILIKE $${args.length} OR what_it_did ILIKE $${args.length} OR why_it_failed ILIKE $${args.length} OR opportunity ILIKE $${args.length})`);
   }
   if (f.industry) {
     args.push(f.industry);
