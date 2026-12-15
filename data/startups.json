@@ -2178,5 +2178,356 @@
   "sources": [
    "https://electrek.co/2018/10/18/alta-motors-closing-operations/"
   ]
+ },
+ {
+  "name": "Defy Media",
+  "founded_year": 2013,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Youth-focused digital media network.",
+  "why_it_failed": "Defy Media closed suddenly in 2018 as YouTube ad revenue fell short.",
+  "reasons": [
+   "bad-unit-economics"
+  ],
+  "opportunity": "Creators owning their channels avoid network collapse.",
+  "sources": [
+   "https://www.theverge.com/2018/11/7/18072756/smosh-defy-media-closure-youtube-clevver-smosh-games"
+  ]
+ },
+ {
+  "name": "Wimdu",
+  "founded_year": 2011,
+  "shutdown_year": 2018,
+  "country": "Germany",
+  "industry": "Travel",
+  "funding_usd": 90000000,
+  "what_it_did": "Airbnb-style vacation rental marketplace.",
+  "why_it_failed": "Airbnb dominated, and Berlin's limits on vacation rentals hurt Wimdu's home market. It shut in 2018.",
+  "reasons": [
+   "competition",
+   "regulation-legal"
+  ],
+  "opportunity": "Clones rarely beat the original; local niches can.",
+  "sources": [
+   "https://techcrunch.com/2018/09/27/wimdu-rocket-internets-airbnb-clone-to-shut-down-this-year-facing-significant-business-challenges/"
+  ]
+ },
+ {
+  "name": "Yogome",
+  "founded_year": 2012,
+  "shutdown_year": 2018,
+  "country": "Mexico",
+  "industry": "Edtech",
+  "funding_usd": 27000000,
+  "what_it_did": "Educational games for kids.",
+  "why_it_failed": "Months after raising $27M, Yogome shut down in 2018 amid allegations of financial fraud.",
+  "reasons": [
+   "fraud"
+  ],
+  "opportunity": "Kids' learning games remain loved; good governance matters.",
+  "sources": [
+   "https://www.edsurge.com/news/2018-10-24-months-after-raising-27m-education-startup-yogome-shuts-down-amid-fraud-allegations"
+  ]
+ },
+ {
+  "name": "Chef'd",
+  "founded_year": 2014,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Meal kits based on chef and brand recipes.",
+  "why_it_failed": "Meal kits had high churn and costs. Chef'd shut down abruptly in 2018.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition"
+  ],
+  "opportunity": "Meal kits sold in grocery stores reduce shipping cost.",
+  "sources": [
+   "https://www.businessinsider.com/chefd-shuts-down-2018-7"
+  ]
+ },
+ {
+  "name": "Bluesmart",
+  "founded_year": 2013,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Smart suitcase with built-in battery.",
+  "why_it_failed": "Airlines banned checked bags with non-removable lithium batteries in 2018, and Bluesmart's bags had built-in batteries. It shut down.",
+  "reasons": [
+   "regulation-legal"
+  ],
+  "opportunity": "Check regulations that could ban your product's core design.",
+  "sources": [
+   "https://web.archive.org/web/20190529034427/http://oooo.bluesmart.com/"
+  ]
+ },
+ {
+  "name": "DaWanda",
+  "founded_year": 2006,
+  "shutdown_year": 2018,
+  "country": "Germany",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Handmade goods marketplace (European Etsy).",
+  "why_it_failed": "DaWanda lost sellers and buyers to Etsy and Amazon. It closed in August 2018 under a deal that moved its sellers over to Etsy.",
+  "reasons": [
+   "competition"
+  ],
+  "opportunity": "Local craft marketplaces win with community and events.",
+  "sources": [
+   "https://investors.etsy.com/news-events/press-releases/detail/136/etsy-to-expand-its-community-across-central-europe"
+  ]
+ },
+ {
+  "name": "Fieldbook",
+  "founded_year": 2014,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "Spreadsheet-database hybrid tool.",
+  "why_it_failed": "Fieldbook did not find a growing business and shut down in 2018 (its team joined Flexport), while Airtable later won this space.",
+  "reasons": [
+   "competition",
+   "no-market-need"
+  ],
+  "opportunity": "No-code databases grew big; distribution and templates make the difference.",
+  "sources": [
+   "https://medium.com/the-fieldbook-blog/fieldbook-is-shutting-down-db4d2b3eec2d"
+  ]
+ },
+ {
+  "name": "Kuvée",
+  "founded_year": 2013,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Smart wine bottle with touchscreen that kept wine fresh.",
+  "why_it_failed": "Customers needed Kuvée's own wine cartridges, limiting choices. It shut down in 2018.",
+  "reasons": [
+   "no-market-need",
+   "product-flaws"
+  ],
+  "opportunity": "Locking users into consumables only works if the consumables are great.",
+  "sources": [
+   "http://www.businessinsider.com/kuvee-touchscreen-keurig-for-wine-bottle-startup-shutting-down-email-2018-3"
+  ]
+ },
+ {
+  "name": "Chorus",
+  "founded_year": 2016,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": null,
+  "what_it_did": "Fitness app with group accountability, from Dick Costolo.",
+  "why_it_failed": "Chorus did not grow fast enough and Costolo shut it down in 2018.",
+  "reasons": [
+   "no-market-need"
+  ],
+  "opportunity": "Accountability fitness works with real-world groups.",
+  "sources": [
+   "http://www.businessinsider.com/dick-costolo-explains-shut-down-fitness-startup-chorus-2018-2"
+  ]
+ },
+ {
+  "name": "Baroo",
+  "founded_year": 2014,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "Pet care services in apartment buildings.",
+  "why_it_failed": "Baroo couldn't compete with rivals raising hundreds of millions and shut in 2017.",
+  "reasons": [
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Building-based services have good density; partner with landlords.",
+  "sources": [
+   "https://www.americaninno.com/boston/inno-news-boston/pet-care-startup-baroo-shuts-down-as-competitors-raise-hundreds-of-millions/"
+  ]
+ },
+ {
+  "name": "Vidme",
+  "founded_year": 2014,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Video platform aiming to be friendlier to creators than YouTube.",
+  "why_it_failed": "Vidme could not get enough viewers to support its creators and shut in 2017.",
+  "reasons": [
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Creator platforms need a niche audience YouTube underserves.",
+  "sources": [
+   "https://medium.com/vidme/goodbye-for-now-120b40becafa"
+  ]
+ },
+ {
+  "name": "Pearl Automation",
+  "founded_year": 2014,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": 50000000,
+  "what_it_did": "Wireless backup camera for cars, from ex-Apple engineers.",
+  "why_it_failed": "The camera cost about $500 and sales were weak as new cars had built-in cameras. Pearl shut in 2017.",
+  "reasons": [
+   "bad-timing",
+   "no-market-need"
+  ],
+  "opportunity": "Aftermarket car tech must beat built-in features on price.",
+  "sources": [
+   "https://www.axios.com/automotive-startup-pearl-is-shutting-down-2448087174.html"
+  ]
+ },
+ {
+  "name": "Doorman",
+  "founded_year": 2013,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "Evening package delivery to customers.",
+  "why_it_failed": "Doorman did not reach enough volume to cover costs and shut down in 2017.",
+  "reasons": [
+   "bad-unit-economics"
+  ],
+  "opportunity": "Package lockers solved this cheaply.",
+  "sources": [
+   "https://techcrunch.com/2017/09/25/package-delivery-startup-doorman-is-shutting-down/"
+  ]
+ },
+ {
+  "name": "Auctionata",
+  "founded_year": 2012,
+  "shutdown_year": 2017,
+  "country": "Germany",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Live online auctions for art and collectibles.",
+  "why_it_failed": "Auctionata grew quickly but remained unprofitable and filed for insolvency in 2017.",
+  "reasons": [
+   "ran-out-of-cash",
+   "scaled-too-fast"
+  ],
+  "opportunity": "Online auctions for specialist niches can be profitable with lean teams.",
+  "sources": [
+   "https://news.artnet.com/market/auctionata-closes-insolvency-proceedings-874583"
+  ]
+ },
+ {
+  "name": "Imzy",
+  "founded_year": 2016,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Community platform designed to be a nicer Reddit.",
+  "why_it_failed": "Imzy could not pull enough communities away from Reddit and shut in 2017.",
+  "reasons": [
+   "competition",
+   "no-market-need"
+  ],
+  "opportunity": "Communities move for tools, not niceness: offer moderation tools or monetization.",
+  "sources": [
+   "https://thenextweb.com/insider/2017/05/24/imzy-nicer-reddit-shutting/"
+  ]
+ },
+ {
+  "name": "BTCJam",
+  "founded_year": 2012,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Peer-to-peer bitcoin lending.",
+  "why_it_failed": "Regulatory pressure and defaults made the model hard to run, and BTCJam closed in 2017.",
+  "reasons": [
+   "regulation-legal"
+  ],
+  "opportunity": "Crypto lending needs compliance built in from day one.",
+  "sources": [
+   "https://www.crowdfundinsider.com/2017/05/101108-btcjam-sets-closing-date-users-may-withdraw-stored-bitcoin-july/"
+  ]
+ },
+ {
+  "name": "Guvera",
+  "founded_year": 2008,
+  "shutdown_year": 2017,
+  "country": "Australia",
+  "industry": "Media & entertainment",
+  "funding_usd": 185000000,
+  "what_it_did": "Ad-funded music streaming.",
+  "why_it_failed": "Guvera took about $185M from investors but brought in little revenue. Its IPO was rejected and it shut down in 2017.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition"
+  ],
+  "opportunity": "Music licensing makes small streaming players fragile; serve artists instead.",
+  "sources": [
+   "https://web.archive.org/web/20210804202358/https://www.businessinsider.com.au/australian-streaming-startup-guvera-has-shut-down-after-taking-185-million-from-investors-2017-5"
+  ]
+ },
+ {
+  "name": "Plastc",
+  "founded_year": 2014,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Smart card that could store many credit cards.",
+  "why_it_failed": "Plastc took about 80,000 preorders but couldn't fund production and shut down in 2017, cancelling all of them.",
+  "reasons": [
+   "ran-out-of-cash",
+   "product-flaws"
+  ],
+  "opportunity": "Phone wallets solved this; don't fight a platform shift.",
+  "sources": [
+   "https://bwdisrupt.businessworld.in/article/Fintech-Plastc-Shuts-Down-After-Cancelling-All-80-000-Pre-Orders/01-05-2017"
+  ]
+ },
+ {
+  "name": "App.net",
+  "founded_year": 2012,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Paid, ad-free alternative to Twitter.",
+  "why_it_failed": "Too few people would pay for a social network, and App.net shut in 2017.",
+  "reasons": [
+   "no-market-need"
+  ],
+  "opportunity": "People pay for creators they love, not for networks.",
+  "sources": [
+   "https://web.archive.org/web/20170304171621/http://blog.app.net/2017/01/12/app-net-is-shutting-down/"
+  ]
+ },
+ {
+  "name": "ChangeTip",
+  "founded_year": 2013,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Bitcoin micro-tipping on social media.",
+  "why_it_failed": "Usage was low, and ChangeTip shut down in 2016 after its team joined Airbnb.",
+  "reasons": [
+   "no-market-need"
+  ],
+  "opportunity": "Tipping works when built into a creator platform.",
+  "sources": [
+   "https://www.reddit.com/r/changetip/comments/5dn3rc/changetip_shutting_down/"
+  ]
  }
 ]
