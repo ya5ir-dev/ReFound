@@ -1105,5 +1105,363 @@
   "sources": [
    "https://techcrunch.com/2016/11/08/uber-competitor-karhoo-shuts-down-after-blowing-through-250m/"
   ]
+ },
+ {
+  "name": "Coolest Cooler",
+  "founded_year": 2014,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": 13000000,
+  "what_it_did": "Cooler with a blender, speaker and USB charger.",
+  "why_it_failed": "It raised $13M on Kickstarter but costs were higher than the price backers paid. Tariffs added cost, many backers never got their cooler, and it shut down in 2019.",
+  "reasons": [
+   "bad-unit-economics",
+   "product-flaws"
+  ],
+  "opportunity": "Price crowdfunded products with real manufacturing costs.",
+  "sources": [
+   "https://www.theverge.com/2019/12/9/21003445/coolest-cooler-update-business-tariffs-kickstarter"
+  ]
+ },
+ {
+  "name": "uBiome",
+  "founded_year": 2012,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": 105000000,
+  "what_it_did": "Home microbiome test kits.",
+  "why_it_failed": "After an FBI raid over billing, uBiome was accused of billing insurers for unnecessary tests. It filed for bankruptcy in 2019 and its founders were charged with fraud.",
+  "reasons": [
+   "fraud",
+   "regulation-legal"
+  ],
+  "opportunity": "Health testing needs clean billing; direct-to-consumer cash pricing avoids insurance risk.",
+  "sources": [
+   "https://www.forbes.com/sites/alexknapp/2019/10/02/health-testing-startup-ubiome-files-for-chapter-7-with-plans-to-shut-down"
+  ]
+ },
+ {
+  "name": "Arivale",
+  "founded_year": 2015,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": 50000000,
+  "what_it_did": "Personalized wellness programs based on genetic and blood tests, with coaches.",
+  "why_it_failed": "The costs of testing and coaching were higher than what customers would pay, and the company shut down abruptly in 2019.",
+  "reasons": [
+   "bad-unit-economics"
+  ],
+  "opportunity": "Personalized health might work with employers or insurers paying.",
+  "sources": [
+   "https://www.geekwire.com/2019/scientific-wellness-startup-arivale-closes-abruptly-tragic-end-vision-transform-personal-health/"
+  ]
+ },
+ {
+  "name": "Stockwell (Bodega)",
+  "founded_year": 2017,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "E-commerce",
+  "funding_usd": 45000000,
+  "what_it_did": "AI-powered smart vending cabinets in buildings.",
+  "why_it_failed": "Its launch name 'Bodega' drew backlash. Placements in offices fell during COVID-19 and the company shut down in 2020.",
+  "reasons": [
+   "bad-timing",
+   "no-market-need"
+  ],
+  "opportunity": "Unattended retail in apartments and hospitals with steady traffic.",
+  "sources": [
+   "https://techcrunch.com/2020/06/15/stockwell-the-ai-vending-machine-startup-formerly-known-as-bodega-is-shutting-down-july-1/"
+  ]
+ },
+ {
+  "name": "Spacious",
+  "founded_year": 2016,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Real estate",
+  "funding_usd": null,
+  "what_it_did": "Turned restaurants into coworking spaces during the day.",
+  "why_it_failed": "WeWork bought Spacious in 2019, then shut it months later as WeWork's own troubles grew.",
+  "reasons": [
+   "acquired-and-shut"
+  ],
+  "opportunity": "Daytime use of idle space is still a smart asset-light idea.",
+  "sources": [
+   "https://www.vox.com/recode/2019/12/12/21012723/wework-spacious-shutting-down-adam-neumann-coworking"
+  ]
+ },
+ {
+  "name": "Hipmunk",
+  "founded_year": 2010,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Travel",
+  "funding_usd": 55000000,
+  "what_it_did": "Flight and hotel search with a visual timeline.",
+  "why_it_failed": "Travel search is dominated by big players with huge marketing budgets. Hipmunk was bought by SAP Concur in 2016 and shut in 2020.",
+  "reasons": [
+   "competition",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Niche travel tools such as business travel policy or group travel are less crowded.",
+  "sources": [
+   "https://techcrunch.com/2020/01/14/four-years-after-being-acquired-hipmunk-is-shutting-down/"
+  ]
+ },
+ {
+  "name": "Juno",
+  "founded_year": 2016,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Ride-hailing in New York that promised better pay for drivers.",
+  "why_it_failed": "Juno was bought by Gett. New York rules on driver pay raised costs, and it could not compete with Uber and Lyft. It shut in 2019.",
+  "reasons": [
+   "competition",
+   "regulation-legal",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Driver-owned cooperatives and specialty rides (medical, kids) avoid head-on competition.",
+  "sources": [
+   "https://www.prnewswire.com/news-releases/gett-announces-closure-of-juno-and-strategic-partnership-with-lyft-300960004.html"
+  ]
+ },
+ {
+  "name": "Chariot",
+  "founded_year": 2014,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Commuter shuttle vans on fixed routes.",
+  "why_it_failed": "Ford bought Chariot in 2016 and expanded it. Vans ran with too few riders and Ford shut it in 2019.",
+  "reasons": [
+   "acquired-and-shut",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Employer-paid shuttles give guaranteed riders.",
+  "sources": [
+   "https://web.archive.org/web/20190212110627/https://blog.chariot.com/2019/01/10/important-update-from-chariot/"
+  ]
+ },
+ {
+  "name": "Stayzilla",
+  "founded_year": 2005,
+  "shutdown_year": 2017,
+  "country": "India",
+  "industry": "Travel",
+  "funding_usd": 34000000,
+  "what_it_did": "Homestay and alternative stay booking in India.",
+  "why_it_failed": "Stayzilla struggled with high spending against bigger travel players. It stopped operations in 2017 to rethink the business.",
+  "reasons": [
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Homestays in small towns are growing; local trust and verified hosts matter.",
+  "sources": [
+   "https://techcrunch.com/2017/02/23/stayzilla-gonezilla/"
+  ]
+ },
+ {
+  "name": "PepperTap",
+  "founded_year": 2014,
+  "shutdown_year": 2016,
+  "country": "India",
+  "industry": "Food & delivery",
+  "funding_usd": 51000000,
+  "what_it_did": "Online grocery delivery in Indian cities.",
+  "why_it_failed": "PepperTap grew quickly with discounts but orders were small and logistics costly. It shut grocery delivery in 2016.",
+  "reasons": [
+   "bad-unit-economics",
+   "scaled-too-fast"
+  ],
+  "opportunity": "Grocery winners later built dark stores with high order density.",
+  "sources": [
+   "https://yourstory.com/2016/04/peppertap-journey-navneet-singh/"
+  ]
+ },
+ {
+  "name": "TaskBob",
+  "founded_year": 2014,
+  "shutdown_year": 2017,
+  "country": "India",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "Home services like plumbing and cleaning on demand.",
+  "why_it_failed": "TaskBob faced UrbanClap (now Urban Company) and Housejoy. It could not raise funds and closed in 2017.",
+  "reasons": [
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Quality training of service workers is what made the winner stand out.",
+  "sources": [
+   "https://web.archive.org/web/20200927164402/http://tech.economictimes.indiatimes.com/news/startups/home-services-startup-taskbob-shuts-shop/56683800"
+  ]
+ },
+ {
+  "name": "Rdio",
+  "founded_year": 2010,
+  "shutdown_year": 2015,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Music streaming service.",
+  "why_it_failed": "Rdio had good design but lost the marketing fight to Spotify. Licensing costs were high, and it sold assets to Pandora and shut down in 2015.",
+  "reasons": [
+   "competition",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Licensing costs crush generic streaming; niche catalogs like classical or regional music have room.",
+  "sources": [
+   "http://www.theverge.com/2015/11/17/9750890/rdio-shutdown-pandora"
+  ]
+ },
+ {
+  "name": "IRL",
+  "founded_year": 2017,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": 200000000,
+  "what_it_did": "Social app for planning events with friends.",
+  "why_it_failed": "IRL raised about $200M. An internal review found that most of its claimed users were fake, and it shut down in 2023.",
+  "reasons": [
+   "fraud"
+  ],
+  "opportunity": "Event planning with friends is still messy; honest growth metrics matter.",
+  "sources": [
+   "https://techcrunch.com/2023/06/26/irl-shut-down-fake-users/"
+  ]
+ },
+ {
+  "name": "Fuzzy",
+  "founded_year": 2016,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": 80000000,
+  "what_it_did": "Pet telehealth and at-home vet care.",
+  "why_it_failed": "Fuzzy raised about $80M but could not raise more as funding dried up, and closed in 2023.",
+  "reasons": [
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Pet owners spend a lot; partnering with existing vets lowers cost.",
+  "sources": [
+   "https://coverager.com/san-francisco-startup-fuzzy-shuts-down-after-raising-80-million/"
+  ]
+ },
+ {
+  "name": "Cana",
+  "founded_year": 2019,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "A 'molecular beverage printer' that made drinks from cartridges.",
+  "why_it_failed": "The device was complex and costly. It did not launch to consumers before money ran out and shut down in 2023.",
+  "reasons": [
+   "ran-out-of-cash",
+   "product-flaws",
+   "no-market-need"
+  ],
+  "opportunity": "Drink customization sells better in offices and cafes.",
+  "sources": [
+   "https://thespoon.tech/cana-the-startup-building-a-make-any-drink-beverage-printer-shuts-down/"
+  ]
+ },
+ {
+  "name": "Food Rocket",
+  "founded_year": 2021,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Ultrafast grocery delivery in US cities.",
+  "why_it_failed": "Ultrafast delivery required many dark stores and couriers. Orders did not cover costs and investor interest faded; it shut in 2023.",
+  "reasons": [
+   "bad-unit-economics",
+   "bad-timing"
+  ],
+  "opportunity": "Fast delivery works only with large baskets or high density.",
+  "sources": [
+   "https://www.pymnts.com/news/delivery/2023/food-rocket-shuts-down-as-ultrafast-delivery-faces-reckoning/"
+  ]
+ },
+ {
+  "name": "CommonBond",
+  "founded_year": 2011,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Student loan refinancing.",
+  "why_it_failed": "The US federal student loan payment pause from 2020 removed the reason to refinance. CommonBond stopped lending in 2022.",
+  "reasons": [
+   "regulation-legal",
+   "bad-timing"
+  ],
+  "opportunity": "Businesses relying on one government policy need a backup plan.",
+  "sources": [
+   "https://www.businessinsider.com/student-loan-startup-commonbond-shutting-down-after-payments-pause-2022-9"
+  ]
+ },
+ {
+  "name": "Modsy",
+  "founded_year": 2015,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "E-commerce",
+  "funding_usd": 70000000,
+  "what_it_did": "Online interior design with 3D room renderings.",
+  "why_it_failed": "Modsy shut down quietly in 2022 while some customers were waiting for refunds. Design services were labor-heavy and costly.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "AI room design tools now make this cheaper.",
+  "sources": [
+   "https://techcrunch.com/2022/07/17/modsy-quietly-shut-down-while-some-customers-were-still-awaiting-refunds/"
+  ]
+ },
+ {
+  "name": "Bolt Mobility",
+  "founded_year": 2018,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Shared electric scooters in US cities.",
+  "why_it_failed": "Scooters break and get stolen, and city rules limit numbers. Bolt left several cities abruptly in 2022, leaving scooters behind.",
+  "reasons": [
+   "bad-unit-economics",
+   "regulation-legal"
+  ],
+  "opportunity": "Scooter sharing needs durable vehicles and city partnerships.",
+  "sources": [
+   "https://www.morningbrew.com/daily/stories/micromobility-startup-bolt-abruptly-shuts-down"
+  ]
+ },
+ {
+  "name": "Airlift",
+  "founded_year": 2019,
+  "shutdown_year": 2022,
+  "country": "Pakistan",
+  "industry": "Food & delivery",
+  "funding_usd": 110000000,
+  "what_it_did": "Quick-commerce grocery delivery in Pakistan.",
+  "why_it_failed": "Airlift raised large sums in 2021 and expanded, but funding dried up in 2022 and it shut down.",
+  "reasons": [
+   "ran-out-of-cash",
+   "scaled-too-fast"
+  ],
+  "opportunity": "Emerging-market delivery needs careful cost structure.",
+  "sources": [
+   "https://techcrunch.com/2022/07/12/airlift-shutdown/"
+  ]
  }
 ]
