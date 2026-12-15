@@ -2876,5 +2876,355 @@
   "sources": [
    "https://www.geekwire.com/2020/seattle-cybersecurity-startup-rubica-shuts-running-cash/"
   ]
+ },
+ {
+  "name": "Sorabel",
+  "founded_year": 2014,
+  "shutdown_year": 2020,
+  "country": "Indonesia",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online fashion retailer in Indonesia.",
+  "why_it_failed": "Sorabel closed in 2020 during COVID-19 after failing to secure funding.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-timing"
+  ],
+  "opportunity": "Local fashion brands selling via social commerce are leaner.",
+  "sources": [
+   "https://www.dealstreetasia.com/stories/sorabel-close-down-198688/"
+  ]
+ },
+ {
+  "name": "Vaniday",
+  "founded_year": 2015,
+  "shutdown_year": 2019,
+  "country": "Singapore",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "Beauty and wellness booking.",
+  "why_it_failed": "Rocket Internet's Vaniday closed in 2019 after struggling to scale.",
+  "reasons": [
+   "competition",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Salon software (SaaS) often makes more money than consumer booking.",
+  "sources": [
+   "https://www.dealstreetasia.com/stories/rocket-internet-vaniday-166128/"
+  ]
+ },
+ {
+  "name": "Quixey",
+  "founded_year": 2009,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "Search engine for app content.",
+  "why_it_failed": "Quixey failed to find a profitable model and closed in 2017 after a debt deal with Alibaba.",
+  "reasons": [
+   "no-market-need",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Search within apps became an OS feature; avoid features platforms will build.",
+  "sources": [
+   "https://web.archive.org/web/20180828003236/http://www.globalcorporateventuring.com/article.php/16602/quixey-closure-reportedly-due-to-alibaba-debt-deal"
+  ]
+ },
+ {
+  "name": "Quidsi (Diapers.com)",
+  "founded_year": 2005,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online stores for diapers and household goods.",
+  "why_it_failed": "Amazon bought Quidsi in 2010 for about $545M and shut its sites in 2017 because they were not profitable.",
+  "reasons": [
+   "acquired-and-shut",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Subscription baby supplies still work for brands with own products.",
+  "sources": [
+   "http://www.pymnts.com/amazon/2017/amazon-pulls-quidsi-apps-after-announcing-plan-to-shut-down-all-quidsi-sites/"
+  ]
+ },
+ {
+  "name": "Aquion Energy",
+  "founded_year": 2008,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Saltwater batteries for energy storage.",
+  "why_it_failed": "Lithium-ion battery prices fell fast, and Aquion filed for bankruptcy in 2017.",
+  "reasons": [
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Storage niches where lithium is unsafe are still open.",
+  "sources": [
+   "https://cleantechnica.com/2017/03/15/aquion-energy-files-chapter-11-bankruptcy/"
+  ]
+ },
+ {
+  "name": "Loyal3",
+  "founded_year": 2008,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Commission-free stock investing.",
+  "why_it_failed": "Loyal3 didn't make enough money from free trades and closed in 2017; Robinhood later succeeded.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition"
+  ],
+  "opportunity": "Free trading needs another revenue stream.",
+  "sources": [
+   "https://www.benzinga.com/fintech/17/04/9323918/discount-brokerage-loyal3-shutting-down"
+  ]
+ },
+ {
+  "name": "ChaCha",
+  "founded_year": 2006,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "Text-message question-answering service with human guides.",
+  "why_it_failed": "Smartphones gave free answers via Google, and ChaCha shut in 2016.",
+  "reasons": [
+   "bad-timing",
+   "competition"
+  ],
+  "opportunity": "Human expert answers still sell in paid niches.",
+  "sources": [
+   "http://www.ibj.com/articles/61651-chacha-unable-to-find-financial-answers-shuts-down-operations"
+  ]
+ },
+ {
+  "name": "Picturelife",
+  "founded_year": 2012,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "Photo storage and organization.",
+  "why_it_failed": "Picturelife lost to free Google Photos and closed in 2016.",
+  "reasons": [
+   "competition"
+  ],
+  "opportunity": "Photo services for professionals or families with privacy needs.",
+  "sources": [
+   "http://www.theverge.com/2016/8/22/12587656/picturelife-shutdown-streamnation-jonathan-benassaya"
+  ]
+ },
+ {
+  "name": "Electroloom",
+  "founded_year": 2013,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "3D printer for fabric.",
+  "why_it_failed": "The founders found consumer demand for printing clothes was small and closed in 2016.",
+  "reasons": [
+   "no-market-need"
+  ],
+  "opportunity": "Textile tech may suit industrial customers.",
+  "sources": [
+   "https://medium.com/electroloom-blog/thanks-and-farewell-b0c128c3043f"
+  ]
+ },
+ {
+  "name": "HealthSpot",
+  "founded_year": 2010,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": null,
+  "what_it_did": "Telemedicine kiosks in pharmacies.",
+  "why_it_failed": "Kiosks were expensive and patients could use phones. HealthSpot closed in 2016.",
+  "reasons": [
+   "bad-timing",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Phone-first telemedicine won; hardware adds costs.",
+  "sources": [
+   "http://medcitynews.com/2016/01/healthspot-fail-telemedicine/"
+  ]
+ },
+ {
+  "name": "Flytenow",
+  "founded_year": 2013,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Travel",
+  "funding_usd": null,
+  "what_it_did": "Flight-sharing with private pilots.",
+  "why_it_failed": "US regulators ruled pilots could not advertise shared flights online, and Flytenow ended its service.",
+  "reasons": [
+   "regulation-legal"
+  ],
+  "opportunity": "Check regulations first for any aviation idea.",
+  "sources": [
+   "http://blog.flytenow.com/the-beginning-of-the-end"
+  ]
+ },
+ {
+  "name": "Buildzar",
+  "founded_year": 2015,
+  "shutdown_year": 2016,
+  "country": "India",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online marketplace for building materials.",
+  "why_it_failed": "Buildzar shut down in 2016 after struggling to raise more money.",
+  "reasons": [
+   "ran-out-of-cash"
+  ],
+  "opportunity": "B2B construction supply later grew in India with credit offerings.",
+  "sources": [
+   "http://techcircle.vccircle.com/2016/12/19/exclusive-building-materials-marketplace-buildzar-shuts-down/"
+  ]
+ },
+ {
+  "name": "WhatsOnRent",
+  "founded_year": 2015,
+  "shutdown_year": 2016,
+  "country": "India",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online rental marketplace.",
+  "why_it_failed": "WhatsOnRent shut in 2016 and returned remaining funding to investors.",
+  "reasons": [
+   "no-market-need"
+  ],
+  "opportunity": "Furniture rental succeeded in India with a focused model.",
+  "sources": [
+   "http://techcircle.vccircle.com/2016/11/14/exclusive-online-rental-marketplace-whatsonrent-shuts-shop-returns-50-funding/"
+  ]
+ },
+ {
+  "name": "Gozoomo",
+  "founded_year": 2015,
+  "shutdown_year": 2017,
+  "country": "India",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Used car marketplace.",
+  "why_it_failed": "Gozoomo shut in 2017 as used car competition intensified.",
+  "reasons": [
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Used car financing is a profitable add-on.",
+  "sources": [
+   "https://www.techinasia.com/millions-bank-saif-partnersbacked-gozoomo-shuts-shop-heres-happened"
+  ]
+ },
+ {
+  "name": "Kaodim",
+  "founded_year": 2014,
+  "shutdown_year": 2022,
+  "country": "Malaysia",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "Home services marketplace.",
+  "why_it_failed": "Kaodim shut in 2022, citing rising costs.",
+  "reasons": [
+   "bad-unit-economics"
+  ],
+  "opportunity": "Home service marketplaces need repeat customers.",
+  "sources": [
+   "https://www.thestar.com.my/tech/tech-news/2022/06/02/malaysian-startup-kaodim-to-shut-down-on-july-1-cites-rising-costs-among-challenges"
+  ]
+ },
+ {
+  "name": "Protonn",
+  "founded_year": 2021,
+  "shutdown_year": 2022,
+  "country": "India",
+  "industry": "B2B / SaaS",
+  "funding_usd": 9000000,
+  "what_it_did": "Tools for freelancers and creators.",
+  "why_it_failed": "Protonn shut down within a year of raising a $9M seed round.",
+  "reasons": [
+   "no-market-need"
+  ],
+  "opportunity": "Creator tools need a clear paying user.",
+  "sources": [
+   "https://web.archive.org/web/20230205172423/https://www.startupnews.fyi/post/digital-solutions-startup-protonn-shutdown-in-less-than-a-year-after-raising-9-million-in-seed-fund"
+  ]
+ },
+ {
+  "name": "Local Motors",
+  "founded_year": 2007,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Crowd-designed vehicles and the Olli autonomous shuttle.",
+  "why_it_failed": "Local Motors shut down in 2022 as its shuttle did not reach scale.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-timing"
+  ],
+  "opportunity": "Autonomous shuttles for closed campuses are a nearer market.",
+  "sources": [
+   "https://techcrunch.com/2022/01/13/local-motors-the-startup-that-created-the-olli-autonomous-shuttle-has-shutdown/"
+  ]
+ },
+ {
+  "name": "Yelo",
+  "founded_year": 2019,
+  "shutdown_year": 2021,
+  "country": "India",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Neobank for blue-collar workers.",
+  "why_it_failed": "Yelo shut down in 2021 amid tough economics.",
+  "reasons": [
+   "bad-unit-economics"
+  ],
+  "opportunity": "Workers' banking may work via employer payroll.",
+  "sources": [
+   "https://entrackr.com/2021/07/exclusive-matrix-backed-neo-banking-app-yelo-shuts-down/"
+  ]
+ },
+ {
+  "name": "Mastree",
+  "founded_year": 2018,
+  "shutdown_year": 2021,
+  "country": "India",
+  "industry": "Edtech",
+  "funding_usd": null,
+  "what_it_did": "Live classes for kids.",
+  "why_it_failed": "Unacademy bought Mastree and shut it about a year later.",
+  "reasons": [
+   "acquired-and-shut"
+  ],
+  "opportunity": "Kids' learning niche remains.",
+  "sources": [
+   "https://economictimes.indiatimes.com/industry/services/education/unacademy-shuts-mastree-after-a-year-of-acquisition/articleshow/85909207.cms"
+  ]
+ },
+ {
+  "name": "KupiVIP",
+  "founded_year": 2008,
+  "shutdown_year": 2021,
+  "country": "Russia",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online fashion flash sales.",
+  "why_it_failed": "KupiVIP shut down in 2021 after losing out to larger marketplaces.",
+  "reasons": [
+   "competition"
+  ],
+  "opportunity": "Flash sales work better as a channel than a company.",
+  "sources": [
+   "https://www.themoscowtimes.com/2021/09/08/russian-online-retail-pioneer-kupivip-shuts-down-a75026"
+  ]
  }
 ]
