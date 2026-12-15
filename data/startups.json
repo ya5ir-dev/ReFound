@@ -375,5 +375,368 @@
   "sources": [
    "https://en.wikipedia.org/wiki/FTX"
   ]
+ },
+ {
+  "name": "Celsius Network",
+  "founded_year": 2017,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Crypto lending platform that paid high yields on deposits.",
+  "why_it_failed": "Celsius promised high returns and took big risks with customer deposits. When crypto prices fell in 2022 it froze withdrawals and filed for bankruptcy. Its founder was later charged with fraud.",
+  "reasons": [
+   "fraud",
+   "bad-unit-economics",
+   "regulation-legal"
+  ],
+  "opportunity": "Yield products need honest risk disclosure and regulation. Simple, transparent savings tools are a safer path.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Celsius_Network"
+  ]
+ },
+ {
+  "name": "Fyre Festival",
+  "founded_year": 2016,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Luxury music festival in the Bahamas promoted by influencers.",
+  "why_it_failed": "The festival was sold on marketing before any real planning. Guests arrived to disaster-relief tents and little food. The event collapsed and its founder was convicted of fraud.",
+  "reasons": [
+   "fraud",
+   "product-flaws"
+  ],
+  "opportunity": "Event businesses succeed on operations. Tools that help organizers plan logistics are a real need.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fyre_Festival"
+  ]
+ },
+ {
+  "name": "Jabong",
+  "founded_year": 2012,
+  "shutdown_year": 2020,
+  "country": "India",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online fashion store in India.",
+  "why_it_failed": "Jabong was a leading fashion site but lost ground to Myntra and Amazon. It was bought by Flipkart in 2016 and merged into Myntra, and the brand was shut in 2020.",
+  "reasons": [
+   "competition",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Generic fashion stores struggle against giants. Niche brands and regional or vernacular commerce have room.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jabong.com"
+  ]
+ },
+ {
+  "name": "TinyOwl",
+  "founded_year": 2014,
+  "shutdown_year": 2016,
+  "country": "India",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Food ordering app in Indian cities.",
+  "why_it_failed": "TinyOwl expanded to many cities quickly, then had to make deep layoffs. It faced Swiggy and Zomato with more money, and merged with Roadrunnr in 2016 before fading out.",
+  "reasons": [
+   "scaled-too-fast",
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "In food delivery, winning one city first beats being average in many.",
+  "sources": [
+   "https://techcrunch.com/2016/05/22/india-based-food-delivery-startup-tinyowl-reportedly-shuts-down-in-all-cities-except-mumbai/"
+  ]
+ },
+ {
+  "name": "Napster",
+  "founded_year": 1999,
+  "shutdown_year": 2001,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Peer-to-peer file sharing for music.",
+  "why_it_failed": "Napster grew to tens of millions of users sharing songs, but it did not have rights to the music. Record labels and artists sued and courts ordered it shut down in 2001.",
+  "reasons": [
+   "regulation-legal"
+  ],
+  "opportunity": "Napster proved demand for digital music; Spotify won by licensing it. Find what users clearly want and find a legal model for it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Napster"
+  ]
+ },
+ {
+  "name": "Aereo",
+  "founded_year": 2012,
+  "shutdown_year": 2014,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": 97000000,
+  "what_it_did": "Streamed live broadcast TV over the internet using tiny antennas.",
+  "why_it_failed": "Broadcasters sued, and in 2014 the US Supreme Court ruled Aereo was performing their content publicly without licenses. It filed for bankruptcy months later.",
+  "reasons": [
+   "regulation-legal"
+  ],
+  "opportunity": "Businesses built on legal loopholes are fragile. Licensing deals are slower but last.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aereo"
+  ]
+ },
+ {
+  "name": "Grooveshark",
+  "founded_year": 2006,
+  "shutdown_year": 2015,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Music streaming site where users uploaded songs.",
+  "why_it_failed": "Users uploaded copyrighted music without licenses. Record labels won copyright lawsuits and Grooveshark shut down in 2015.",
+  "reasons": [
+   "regulation-legal"
+  ],
+  "opportunity": "Music discovery is still loved; build on licensed catalogs or independent artists.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grooveshark"
+  ]
+ },
+ {
+  "name": "Path",
+  "founded_year": 2010,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Private social network limited to close friends.",
+  "why_it_failed": "Path had a strong design but stalled in the US as Facebook and Instagram grew. A privacy scandal over uploading contacts hurt trust. It moved focus to Indonesia and closed in 2018.",
+  "reasons": [
+   "competition",
+   "product-flaws"
+  ],
+  "opportunity": "Private sharing with close friends remains popular, now in group chats. Small-group tools still find users.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Path_(social_network)"
+  ]
+ },
+ {
+  "name": "Yik Yak",
+  "founded_year": 2013,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": 73000000,
+  "what_it_did": "Anonymous, location-based message board popular on college campuses.",
+  "why_it_failed": "Anonymity led to bullying and threats, and schools pushed back. Changes like requiring handles drove users away. It shut in 2017 (the brand was later relaunched by new owners).",
+  "reasons": [
+   "product-flaws",
+   "no-market-need"
+  ],
+  "opportunity": "Local community apps need strong moderation from day one; safety is part of the product.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yik_Yak"
+  ]
+ },
+ {
+  "name": "Secret",
+  "founded_year": 2013,
+  "shutdown_year": 2015,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": 35000000,
+  "what_it_did": "App for sharing anonymous messages with friends.",
+  "why_it_failed": "After a quick rise, the app became filled with gossip and bullying and usage dropped. The founder shut it down in 2015 and returned money to investors.",
+  "reasons": [
+   "product-flaws",
+   "no-market-need"
+  ],
+  "opportunity": "Anonymous apps spike and crash. Lasting products give a reason to return beyond novelty.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Secret_(app)"
+  ]
+ },
+ {
+  "name": "Meerkat",
+  "founded_year": 2015,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Live video streaming app that worked through Twitter.",
+  "why_it_failed": "Meerkat became popular for a few weeks, then Twitter cut its access and launched Periscope. Its usage quickly dropped and the team pivoted to a group video app.",
+  "reasons": [
+   "competition",
+   "pivot-failed"
+  ],
+  "opportunity": "Building on another company's platform is risky; own your users and distribution.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meerkat_(app)"
+  ]
+ },
+ {
+  "name": "Everpix",
+  "founded_year": 2011,
+  "shutdown_year": 2013,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": 2300000,
+  "what_it_did": "Photo storage service that automatically picked your best photos.",
+  "why_it_failed": "Users loved the product but the team spent its effort on the product rather than growth and revenue. Without a successful funding round it shut down in 2013.",
+  "reasons": [
+   "ran-out-of-cash",
+   "competition"
+  ],
+  "opportunity": "A great product still needs a business model and marketing plan early.",
+  "sources": [
+   "https://techcrunch.com/2013/11/05/everpix-shutting-down/",
+   "https://www.theverge.com/2013/11/5/5039216/everpix-life-and-death-inside-the-worlds-best-photo-startup"
+  ]
+ },
+ {
+  "name": "Clinkle",
+  "founded_year": 2011,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": 25000000,
+  "what_it_did": "Mobile payments app started by Stanford students.",
+  "why_it_failed": "Clinkle raised a big seed round before launching. Development took years, leadership churned, and when it finally launched the market was full. It never gained traction.",
+  "reasons": [
+   "team-conflict",
+   "competition",
+   "bad-timing"
+  ],
+  "opportunity": "Launching early and learning beats years of secret building.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clinkle"
+  ]
+ },
+ {
+  "name": "Jibo",
+  "founded_year": 2012,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Social home robot with a moving head and personality.",
+  "why_it_failed": "Jibo shipped late and cost about $900, while Amazon Echo and Google Home did more for much less. The company sold its assets and the robot's servers were later turned off.",
+  "reasons": [
+   "competition",
+   "bad-unit-economics",
+   "product-flaws"
+  ],
+  "opportunity": "Companion devices may win in specific niches such as elder care, where they solve one clear problem.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jibo"
+  ]
+ },
+ {
+  "name": "Fisker Automotive",
+  "founded_year": 2007,
+  "shutdown_year": 2013,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Plug-in hybrid luxury car, the Karma.",
+  "why_it_failed": "The Karma had recalls, and its battery supplier A123 went bankrupt. Hurricane Sandy destroyed hundreds of cars in port. The company ran out of money and went bankrupt in 2013.",
+  "reasons": [
+   "product-flaws",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Hardware supply chains need backups for key suppliers.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fisker_Automotive"
+  ]
+ },
+ {
+  "name": "Arrival",
+  "founded_year": 2015,
+  "shutdown_year": 2024,
+  "country": "UK",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Electric vans and buses built in small 'microfactories'.",
+  "why_it_failed": "Arrival went public by SPAC at a high value before making vehicles at scale. Production delays and cash burn led to layoffs, and it entered administration in 2024.",
+  "reasons": [
+   "scaled-too-fast",
+   "product-flaws",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Electric fleets are real; conversion kits or fleet software have lower capital needs.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arrival_Ltd"
+  ]
+ },
+ {
+  "name": "Hyperloop One",
+  "founded_year": 2014,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Developed high-speed pod transport in vacuum tubes.",
+  "why_it_failed": "No government or customer committed to build a full line, and the cost was enormous. The company shifted to cargo, then shut down at the end of 2023.",
+  "reasons": [
+   "no-market-need",
+   "bad-timing",
+   "pivot-failed"
+  ],
+  "opportunity": "Infrastructure needs a buyer; secure a government partner before building.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hyperloop_One"
+  ]
+ },
+ {
+  "name": "Babylon Health",
+  "founded_year": 2013,
+  "shutdown_year": 2023,
+  "country": "UK",
+  "industry": "Health",
+  "funding_usd": null,
+  "what_it_did": "Digital-first healthcare with AI symptom checker and video GP visits.",
+  "why_it_failed": "Babylon grew fast and went public by SPAC, but losses were large and some value-based care contracts in the US cost money. Its share price collapsed and it went into administration in 2023.",
+  "reasons": [
+   "bad-unit-economics",
+   "scaled-too-fast"
+  ],
+  "opportunity": "Telehealth survives with simple, profitable services first: one condition or one niche.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Babylon_Health"
+  ]
+ },
+ {
+  "name": "Ozy Media",
+  "founded_year": 2013,
+  "shutdown_year": 2021,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Digital media brand with newsletters, shows and events.",
+  "why_it_failed": "Reporting revealed inflated audience numbers and an executive impersonating a YouTube employee on an investor call. Advertisers and investors pulled away and the founder was later convicted of fraud.",
+  "reasons": [
+   "fraud"
+  ],
+  "opportunity": "Audience measurement and honest metrics are a real need for media buyers.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ozy_Media"
+  ]
+ },
+ {
+  "name": "Frank",
+  "founded_year": 2016,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Helped students fill out financial aid forms.",
+  "why_it_failed": "JPMorgan bought Frank for about $175M based on claims of over 4 million users. JPMorgan later said most were fake, shut the platform, and its founder was convicted of fraud.",
+  "reasons": [
+   "fraud",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Students still need simple help with aid forms; a truthful product with modest metrics is valuable.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlie_Javice"
+  ]
  }
 ]
