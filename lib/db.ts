@@ -106,3 +106,23 @@ export async function relatedStartups(s: Startup, limit = 4) {
   );
   return rows.filter((r) => r.score > 0).map(row);
 }
+
+export const LOCKOUT = { maxFailures: 5, minutes: 15 };
+
+/** True when this IP has used up its failed logins for the current window. */
+export async function isLockedOut(ip: string) {
+  const { rows } = await pool.query<{ n: number }>(
+    "SELECT count(*)::int AS n FROM login_failures WHERE ip = $1 AND at > now() - make_interval(mins => $2)",
+    [ip, LOCKOUT.minutes],
+  );
+  return rows[0].n >= LOCKOUT.maxFailures;
+}
+
+export async function recordLoginFailure(ip: string) {
+  await pool.query("DELETE FROM login_failures WHERE at < now() - make_interval(mins => $1)", [LOCKOUT.minutes]);
+  await pool.query("INSERT INTO login_failures (ip) VALUES ($1)", [ip]);
+}
+
+export async function clearLoginFailures(ip: string) {
+  await pool.query("DELETE FROM login_failures WHERE ip = $1", [ip]);
+}

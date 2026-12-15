@@ -17,3 +17,10 @@ CREATE TABLE IF NOT EXISTS startups (
   created_at      timestamptz NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS startups_status_idx ON startups (status);
+
+-- Failed admin logins, for the per-IP lockout. Old rows are pruned on each failure.
+CREATE TABLE IF NOT EXISTS login_failures (
+  ip         text NOT NULL,
+  at         timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS login_failures_ip_at_idx ON login_failures (ip, at);
