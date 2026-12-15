@@ -2529,5 +2529,352 @@
   "sources": [
    "https://www.reddit.com/r/changetip/comments/5dn3rc/changetip_shutting_down/"
   ]
+ },
+ {
+  "name": "VidAngel",
+  "founded_year": 2013,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": 10000000,
+  "what_it_did": "Filtered streaming of movies.",
+  "why_it_failed": "A court ordered VidAngel's streaming shut in 2016 after a copyright lawsuit by studios (it later moved to a different model).",
+  "reasons": [
+   "regulation-legal"
+  ],
+  "opportunity": "Family-friendly content can be licensed or created originally.",
+  "sources": [
+   "https://www.crowdfundinsider.com/2016/12/93666-vidangel-just-crowdfunded-10m-using-reg-now-court-orders-video-streaming-business-shut/"
+  ]
+ },
+ {
+  "name": "Kitchensurfing",
+  "founded_year": 2012,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "On-demand personal chefs cooking at home.",
+  "why_it_failed": "In-home chefs were costly per meal and Kitchensurfing shut down in 2016.",
+  "reasons": [
+   "bad-unit-economics"
+  ],
+  "opportunity": "Private chefs for events have higher order values.",
+  "sources": [
+   "https://web.archive.org/web/20180316165036/https://www.recode.net/2016/4/15/11586178/on-demand-chef-service-kitchensurfing-shuts-down"
+  ]
+ },
+ {
+  "name": "BlackJet",
+  "founded_year": 2012,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Travel",
+  "funding_usd": null,
+  "what_it_did": "Shared private jet seats booked like Uber.",
+  "why_it_failed": "BlackJet could not fill seats reliably to cover jet costs and was grounded in 2016.",
+  "reasons": [
+   "bad-unit-economics"
+  ],
+  "opportunity": "Shared jets work with fixed routes and guaranteed demand.",
+  "sources": [
+   "http://fortune.com/2016/05/05/blackjet-grounded/"
+  ]
+ },
+ {
+  "name": "Dinner Lab",
+  "founded_year": 2012,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": 10000000,
+  "what_it_did": "Membership pop-up dinners by up-and-coming chefs.",
+  "why_it_failed": "Dinner Lab burned through about $10M because each event was costly and memberships didn't cover it.",
+  "reasons": [
+   "bad-unit-economics"
+  ],
+  "opportunity": "Pop-ups work as a test kitchen for chefs, not a large company.",
+  "sources": [
+   "http://www.forbes.com/sites/forbestreptalks/2016/05/24/how-dinner-lab-blew-through-10-million-on-a-failed-restaurant-startup/2/"
+  ]
+ },
+ {
+  "name": "Shuddle",
+  "founded_year": 2014,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": 12000000,
+  "what_it_did": "Ride service for kids, like Uber for children.",
+  "why_it_failed": "Shuddle could not raise more money and shut in 2016.",
+  "reasons": [
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Kids' transport is a real need; school or carpool partnerships help.",
+  "sources": [
+   "https://www.engadget.com/2016/04/15/shuddle-ride-sharing-service-shuts-down/"
+  ]
+ },
+ {
+  "name": "Leap Transit",
+  "founded_year": 2013,
+  "shutdown_year": 2015,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Luxury commuter buses in San Francisco.",
+  "why_it_failed": "Leap ran into regulatory problems over permits and public backlash, and closed in 2015.",
+  "reasons": [
+   "regulation-legal"
+  ],
+  "opportunity": "Work with city transit authorities rather than around them.",
+  "sources": [
+   "https://www.nytimes.com/2015/10/15/technology/behind-the-failure-of-leap-transits-gentrified-buses-in-san-francisco.html"
+  ]
+ },
+ {
+  "name": "Prismatic",
+  "founded_year": 2011,
+  "shutdown_year": 2015,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Personalized news reader app.",
+  "why_it_failed": "Prismatic didn't grow fast enough and shut its app in 2015.",
+  "reasons": [
+   "no-market-need",
+   "competition"
+  ],
+  "opportunity": "Personalized feeds are now inside platforms; B2B content discovery is open.",
+  "sources": [
+   "http://blog.getprismatic.com/next-chapter/"
+  ]
+ },
+ {
+  "name": "Wyre",
+  "founded_year": 2013,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Crypto payments infrastructure.",
+  "why_it_failed": "After a deal to be acquired by Bolt collapsed in 2022, Wyre wound down operations in 2023.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-timing"
+  ],
+  "opportunity": "Don't stake survival on a single acquisition.",
+  "sources": [
+   "https://www.axios.com/2023/01/03/wyre-shutdown-crypto-winter",
+   "https://siliconangle.com/2023/01/04/report-crypto-payments-company-wyre-shut/"
+  ]
+ },
+ {
+  "name": "Tessera",
+  "founded_year": 2021,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Fractional ownership of NFTs.",
+  "why_it_failed": "The NFT market collapsed in 2022, and Tessera shut down in 2023.",
+  "reasons": [
+   "bad-timing"
+  ],
+  "opportunity": "Fractional ownership of real assets like art has longer-lasting demand.",
+  "sources": [
+   "https://www.coindesk.com/web3/2023/05/12/paradigm-backed-nft-ownership-platform-tessera-is-shutting-down/"
+  ]
+ },
+ {
+  "name": "Formfunction",
+  "founded_year": 2021,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Solana NFT marketplace for artists.",
+  "why_it_failed": "Formfunction shut down in 2023 amid the Solana NFT slump.",
+  "reasons": [
+   "bad-timing"
+  ],
+  "opportunity": "Artist tools that work across platforms survive market swings.",
+  "sources": [
+   "https://cointelegraph.com/news/formfunction-to-shutter-marketplace-amid-solana-nft-slump"
+  ]
+ },
+ {
+  "name": "Nuri",
+  "founded_year": 2015,
+  "shutdown_year": 2022,
+  "country": "Germany",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Bank account with crypto features.",
+  "why_it_failed": "Nuri filed for insolvency in 2022 as the crypto market crashed and funding dried up.",
+  "reasons": [
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Crypto features are a risky core for consumer banking.",
+  "sources": [
+   "https://blockworks.co/news/german-crypto-exchange-nuri-shuts-down"
+  ]
+ },
+ {
+  "name": "GloriFi",
+  "founded_year": 2021,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Banking app aimed at conservative customers.",
+  "why_it_failed": "GloriFi had launch delays and management issues and shut down in 2022.",
+  "reasons": [
+   "team-conflict",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "A political identity is not a product; banking needs solid execution.",
+  "sources": [
+   "https://www.bankingdive.com/news/neobank-glorifi-shuts-down-anti-woke-conservative-bank-esg/637197/"
+  ]
+ },
+ {
+  "name": "Clim8",
+  "founded_year": 2019,
+  "shutdown_year": 2023,
+  "country": "UK",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Sustainable investment app.",
+  "why_it_failed": "Clim8 shut down in 2023 as fundraising became hard.",
+  "reasons": [
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Green investing may work as a feature in existing platforms.",
+  "sources": [
+   "https://www.fintechfutures.com/2023/03/sustainable-investment-fintech-clim8-shutters/"
+  ]
+ },
+ {
+  "name": "WingoCard",
+  "founded_year": 2019,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Financial literacy app and card for teens.",
+  "why_it_failed": "WingoCard shut down in 2022 against bigger teen banking rivals.",
+  "reasons": [
+   "competition"
+  ],
+  "opportunity": "Teen finance tools can be sold through schools.",
+  "sources": [
+   "https://www.fintechfutures.com/2022/05/teen-financial-literacy-app-wingocard-shuts-down/"
+  ]
+ },
+ {
+  "name": "Gavelytics",
+  "founded_year": 2015,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "Litigation analytics for lawyers.",
+  "why_it_failed": "Gavelytics closed in 2022 after it could not grow enough against larger legal data firms.",
+  "reasons": [
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Legal analytics in under-covered courts or countries.",
+  "sources": [
+   "https://www.lawnext.com/2022/06/litigation-analytics-company-gavelytics-is-shutting-down-tomorrow.html"
+  ]
+ },
+ {
+  "name": "Chisel AI",
+  "founded_year": 2016,
+  "shutdown_year": 2022,
+  "country": "Canada",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "AI software for insurance documents.",
+  "why_it_failed": "Chisel AI shut down in 2022 as sales cycles with insurers were long.",
+  "reasons": [
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Enterprise AI needs pilots that convert fast.",
+  "sources": [
+   "https://coverager.com/ai-software-startup-chisel-ai-shuts-down/"
+  ]
+ },
+ {
+  "name": "OnwardMobility",
+  "founded_year": 2020,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Planned to revive BlackBerry phones with 5G.",
+  "why_it_failed": "The phone never shipped and the company shut down in 2022 when BlackBerry ended the license.",
+  "reasons": [
+   "product-flaws",
+   "no-market-need"
+  ],
+  "opportunity": "Nostalgia alone does not sell phones.",
+  "sources": [
+   "https://www.itpro.com/mobile/mobile-phones/362724/blackberry-revival-dead-onwardmobility-shuts-down"
+  ]
+ },
+ {
+  "name": "Brideside",
+  "founded_year": 2012,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online bridesmaid dresses with styling help.",
+  "why_it_failed": "Brideside shut abruptly in 2020 as weddings were canceled during COVID-19.",
+  "reasons": [
+   "bad-timing"
+  ],
+  "opportunity": "Event-driven businesses need flexible costs.",
+  "sources": [
+   "https://www.retaildive.com/news/wedding-apparel-retailer-brideside-abruptly-shuts-down/589286/"
+  ]
+ },
+ {
+  "name": "Trover",
+  "founded_year": 2010,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Travel",
+  "funding_usd": null,
+  "what_it_did": "Travel photo-sharing app.",
+  "why_it_failed": "Expedia bought Trover and later closed it in 2020.",
+  "reasons": [
+   "acquired-and-shut"
+  ],
+  "opportunity": "Travel inspiration now lives on Instagram and TikTok.",
+  "sources": [
+   "https://www.geekwire.com/2020/photo-sharing-startup-trover-started-rich-barton-acquired-expedia-closing/"
+  ]
+ },
+ {
+  "name": "Rubica",
+  "founded_year": 2015,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "Cybersecurity for individuals and small businesses.",
+  "why_it_failed": "Rubica ran out of cash and shut in 2020.",
+  "reasons": [
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Small businesses still need simple, affordable security.",
+  "sources": [
+   "https://www.geekwire.com/2020/seattle-cybersecurity-startup-rubica-shuts-running-cash/"
+  ]
  }
 ]
