@@ -738,5 +738,372 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Charlie_Javice"
   ]
+ },
+ {
+  "name": "Zilingo",
+  "founded_year": 2015,
+  "shutdown_year": 2022,
+  "country": "Singapore",
+  "industry": "E-commerce",
+  "funding_usd": 300000000,
+  "what_it_did": "Fashion marketplace and supply-chain platform for small Asian sellers.",
+  "why_it_failed": "Zilingo raised over $300M. In 2022 investors raised concerns about its accounts, the CEO was suspended and then fired, and the company went into liquidation.",
+  "reasons": [
+   "fraud",
+   "team-conflict",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Small manufacturers still need better software; strong governance builds investor trust.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zilingo"
+  ]
+ },
+ {
+  "name": "Lordstown Motors",
+  "founded_year": 2018,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Electric pickup trucks for fleets.",
+  "why_it_failed": "After a SPAC listing, Lordstown was found to have overstated preorders, and production stayed tiny. A deal with Foxconn fell apart and it filed for bankruptcy in 2023.",
+  "reasons": [
+   "product-flaws",
+   "ran-out-of-cash",
+   "regulation-legal"
+  ],
+  "opportunity": "Truthful demand signals matter. Fleet electrification support services are steadier businesses.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lordstown_Motors"
+  ]
+ },
+ {
+  "name": "Nikola",
+  "founded_year": 2015,
+  "shutdown_year": 2025,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Electric and hydrogen semi-trucks.",
+  "why_it_failed": "Nikola's founder was convicted of misleading investors (a promo video showed a truck rolling downhill). The company produced few trucks, had recalls, and filed for bankruptcy in 2025.",
+  "reasons": [
+   "fraud",
+   "product-flaws",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Hydrogen and electric trucking need refueling networks; infrastructure may be the better business.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikola_Corporation"
+  ]
+ },
+ {
+  "name": "Washio",
+  "founded_year": 2013,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": 17000000,
+  "what_it_did": "On-demand laundry and dry-cleaning pickup and delivery.",
+  "why_it_failed": "Each order required two courier trips plus a cleaning partner's cut, so margins were thin. Washio competed with local dry cleaners and other apps and shut down in 2016.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition"
+  ],
+  "opportunity": "Laundry works better with route density: apartment buildings, offices or lockers instead of one-off pickups.",
+  "sources": [
+   "http://dcinno.streetwise.co/2016/08/30/washio-shuts-down-on-demand-dry-cleaning-service-app/"
+  ]
+ },
+ {
+  "name": "Sprig",
+  "founded_year": 2013,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": 57000000,
+  "what_it_did": "Cooked its own healthy meals and delivered them in about 20 minutes.",
+  "why_it_failed": "Sprig ran its own kitchens and delivery fleet, carrying big fixed costs, while UberEats and others offered far more choice. It could not reach profit and shut in 2017.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition"
+  ],
+  "opportunity": "Owning the kitchen and fleet is costly; virtual brands on existing delivery networks cut risk.",
+  "sources": [
+   "http://www.pymnts.com/whats-hot-2/2017/sprig-couldnt-cut-it-in-food-delivery-space/"
+  ]
+ },
+ {
+  "name": "Beepi",
+  "founded_year": 2013,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": 150000000,
+  "what_it_did": "Peer-to-peer used car marketplace with inspection and delivery.",
+  "why_it_failed": "Beepi handled inspections, photos and delivery itself, which was expensive per car. It spent heavily, failed to close acquisition deals, and was sold for parts in 2017.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Used car sales are huge; lighter models like inspection-as-a-service for private sellers need less cash.",
+  "sources": [
+   "https://techcrunch.com/2017/02/16/car-startup-beepi-sold-for-parts-after-potential-exits-to-fair-and-then-dgdg-broke-down/"
+  ]
+ },
+ {
+  "name": "Zume Pizza",
+  "founded_year": 2015,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": 445000000,
+  "what_it_did": "Robot-made pizza baked in delivery trucks, later sustainable food packaging.",
+  "why_it_failed": "Zume raised hundreds of millions, mostly from SoftBank. Robotic pizza did not beat cheap human pizza makers, so it pivoted to compostable packaging. That market grew slowly and it shut down in 2023.",
+  "reasons": [
+   "pivot-failed",
+   "bad-unit-economics",
+   "scaled-too-fast"
+  ],
+  "opportunity": "Automate tasks that are expensive or dangerous for humans, not cheap ones.",
+  "sources": [
+   "https://www.businessinsider.com/robot-pizza-startup-zume-shutting-down-raised-500-million-softban-2023-6"
+  ]
+ },
+ {
+  "name": "Argo AI",
+  "founded_year": 2016,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": 3600000000,
+  "what_it_did": "Self-driving car technology backed by Ford and Volkswagen.",
+  "why_it_failed": "Full self-driving took far longer and cost far more than expected. Argo's backers decided profitable robotaxis were too far away and closed it in 2022, moving staff into their own programs.",
+  "reasons": [
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Driver assistance and narrow autonomy (yards, mines, warehouses) make money sooner than robotaxis.",
+  "sources": [
+   "https://techcrunch.com/2022/10/26/ford-vw-backed-argo-ai-is-shutting-down/"
+  ]
+ },
+ {
+  "name": "Kitty Hawk",
+  "founded_year": 2010,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Personal electric flying vehicles, funded by Larry Page.",
+  "why_it_failed": "After several aircraft designs, there was no clear path to a commercial product given regulation and cost. It shut down in 2022.",
+  "reasons": [
+   "bad-timing",
+   "no-market-need",
+   "regulation-legal"
+  ],
+  "opportunity": "Drones for delivery and inspection reached customers first; start where rules already allow flight.",
+  "sources": [
+   "https://www.engadget.com/kittyhawk-is-shutting-down-214542598.html"
+  ]
+ },
+ {
+  "name": "Essential Products",
+  "founded_year": 2015,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": 330000000,
+  "what_it_did": "Premium Android phone from Andy Rubin.",
+  "why_it_failed": "The Essential Phone sold poorly against Samsung and Apple. A follow-up phone was never shipped and the company closed in 2020.",
+  "reasons": [
+   "competition",
+   "no-market-need"
+  ],
+  "opportunity": "Phones are a giants' game; accessories and software for niche users are more open.",
+  "sources": [
+   "https://www.theverge.com/2020/2/12/21134985/essential-phone-shutting-down-andy-rubin-startup"
+  ]
+ },
+ {
+  "name": "Anki",
+  "founded_year": 2010,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": 200000000,
+  "what_it_did": "AI-powered toy robots like Cozmo and Vector.",
+  "why_it_failed": "Anki sold millions of robots, but toys sell mostly at Christmas and margins are thin. A planned funding deal fell through and it shut in 2019.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Educational robotics may work better via schools with year-round budgets.",
+  "sources": [
+   "https://venturebeat.com/2019/04/29/robotics-startup-anki-shuts-down-after-burning-through-almost-200-million/"
+  ]
+ },
+ {
+  "name": "Starsky Robotics",
+  "founded_year": 2015,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": 20000000,
+  "what_it_did": "Self-driving trucks with remote human drivers for tricky parts.",
+  "why_it_failed": "The founder wrote that investors lost interest in autonomous trucking and the safety work was not attractive to them. Starsky could not raise more money and shut in 2020.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-timing"
+  ],
+  "opportunity": "Teleoperation for yards or ports is a near-term business.",
+  "sources": [
+   "https://medium.com/starsky-robotics-blog/the-end-of-starsky-robotics-acb8a6a8a5f5"
+  ]
+ },
+ {
+  "name": "Kite",
+  "founded_year": 2014,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": 17000000,
+  "what_it_did": "AI code completion for programmers.",
+  "why_it_failed": "Kite had hundreds of thousands of users, but the founders said developers would not pay and their models were not good enough yet. GitHub Copilot arrived with bigger models. Kite shut down in 2022.",
+  "reasons": [
+   "no-market-need",
+   "bad-timing",
+   "competition"
+  ],
+  "opportunity": "AI coding tools now sell well; target teams or companies who pay, not individual developers.",
+  "sources": [
+   "https://www.kite.com/blog/product/kite-is-saying-farewell/"
+  ]
+ },
+ {
+  "name": "Houseparty",
+  "founded_year": 2016,
+  "shutdown_year": 2021,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Group video chat app with games.",
+  "why_it_failed": "Epic Games bought Houseparty in 2019. Usage spiked in 2020 lockdowns, then fell, and Epic closed it in 2021.",
+  "reasons": [
+   "acquired-and-shut",
+   "bad-timing"
+  ],
+  "opportunity": "Pandemic spikes fade; tie social features to a lasting habit like gaming or study.",
+  "sources": [
+   "https://techcrunch.com/2021/09/09/epic-games-to-shut-down-houseparty-in-october-including-the-video-chat-fortnite-mode-feature/"
+  ]
+ },
+ {
+  "name": "Periscope",
+  "founded_year": 2015,
+  "shutdown_year": 2021,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Live video streaming app owned by Twitter.",
+  "why_it_failed": "Twitter bought Periscope early. Live video got built into Twitter, Facebook and Instagram, usage fell and Periscope was shut in 2021.",
+  "reasons": [
+   "acquired-and-shut",
+   "competition"
+  ],
+  "opportunity": "Standalone apps get absorbed when the feature is easy to copy; focus on a specific audience.",
+  "sources": [
+   "https://periscope.medium.com/farewell-periscope-164db2742b7c"
+  ]
+ },
+ {
+  "name": "Doppler Labs",
+  "founded_year": 2013,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": 50000000,
+  "what_it_did": "Smart earbuds that adjusted real-world sound.",
+  "why_it_failed": "Doppler's Here One earbuds had technical issues and sold poorly against Apple AirPods. It shut down in 2017.",
+  "reasons": [
+   "competition",
+   "product-flaws"
+  ],
+  "opportunity": "Hearing tech is now a big market (over-the-counter hearing aids).",
+  "sources": [
+   "https://www.forbes.com/sites/amyfeldman/2017/11/01/once-a-unicorn-to-be-smart-earbud-startup-doppler-labs-to-shut-down/"
+  ]
+ },
+ {
+  "name": "Hello (Sense)",
+  "founded_year": 2012,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": 40000000,
+  "what_it_did": "Bedside sleep tracker.",
+  "why_it_failed": "Hello sold sleep trackers but did not build a large enough business, and smartphones and watches tracked sleep too. It could not raise more funding and shut down in 2017.",
+  "reasons": [
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Sleep health remains big; products tied to medical outcomes like sleep apnea have a clearer reason to pay.",
+  "sources": [
+   "https://medium.com/@hello/goodbye-hello-c62ea1f58d13"
+  ]
+ },
+ {
+  "name": "Lily Robotics",
+  "founded_year": 2013,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": 15000000,
+  "what_it_did": "Throw-and-shoot camera drone that followed its owner.",
+  "why_it_failed": "Lily took around $34M in preorders but could not finish the product on time. It refunded customers and shut down in 2017.",
+  "reasons": [
+   "product-flaws",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Preorders are not proof you can build; prototype for manufacturing early.",
+  "sources": [
+   "https://www.lily.camera/adventure-comes-end/"
+  ]
+ },
+ {
+  "name": "Skully",
+  "founded_year": 2013,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Motorcycle helmet with a heads-up display.",
+  "why_it_failed": "Skully raised preorders and crowdfunding, but did not ship. Reports said the founders spent company money on personal items and it went bankrupt in 2016.",
+  "reasons": [
+   "fraud",
+   "product-flaws"
+  ],
+  "opportunity": "Rider safety tech is still wanted; ship small, then add features.",
+  "sources": [
+   "http://lanesplitter.jalopnik.com/failed-hud-helmet-maker-skully-spent-r-d-money-on-strip-1785093398"
+  ]
+ },
+ {
+  "name": "Karhoo",
+  "founded_year": 2014,
+  "shutdown_year": 2016,
+  "country": "UK",
+  "industry": "Mobility",
+  "funding_usd": 250000000,
+  "what_it_did": "Taxi comparison and booking app.",
+  "why_it_failed": "Karhoo spent quickly on expansion and could not find new money. It shut down in 2016 (the brand was later bought by Renault).",
+  "reasons": [
+   "scaled-too-fast",
+   "ran-out-of-cash",
+   "competition"
+  ],
+  "opportunity": "Aggregators need clear cost control; B2B APIs for taxi fleets are leaner.",
+  "sources": [
+   "https://techcrunch.com/2016/11/08/uber-competitor-karhoo-shuts-down-after-blowing-through-250m/"
+  ]
  }
 ]
