@@ -8,10 +8,11 @@ Next.js 16 (App Router) + Postgres (`pg`). Works with any Postgres, including Ne
 
 ## Pages
 - `/` — search + filter by industry, failure reason, decade
-- `/startup/<slug>` — story, reasons, opportunity, sources
+- `/ideas` — every "opportunity left behind", with the same filters
+- `/startup/<slug>` — story, reasons, opportunity, sources, related startups
 - `/patterns` — counts by failure reason and industry
 - `/submit` — public submission form (goes to review queue)
-- `/admin` — password-protected review queue (approve / reject / edit)
+- `/admin` — password-protected review queue (approve / reject / edit); 5 wrong passwords lock that IP out for 15 minutes
 
 ## Run locally
 1. Copy `.env.example` to `.env.local` and fill in:
