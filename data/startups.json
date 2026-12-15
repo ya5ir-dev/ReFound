@@ -1823,5 +1823,360 @@
   "sources": [
    "https://www.bloomberg.com/news/articles/2020-12-16/quant-trading-platform-quantopian-closes-down"
   ]
+ },
+ {
+  "name": "HubHaus",
+  "founded_year": 2015,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Real estate",
+  "funding_usd": null,
+  "what_it_did": "Co-living houses in the Bay Area.",
+  "why_it_failed": "HubHaus leased houses and sublet rooms. When the pandemic hit and tenants left, it collapsed in 2020.",
+  "reasons": [
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Co-living with owner revenue-share deals reduces lease risk.",
+  "sources": [
+   "https://www.sfchronicle.com/business/article/Bay-Area-co-living-startup-HubHaus-implodes-15617470.php"
+  ]
+ },
+ {
+  "name": "Atrium",
+  "founded_year": 2017,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": 75000000,
+  "what_it_did": "Tech-enabled law firm for startups.",
+  "why_it_failed": "Atrium combined software with in-house lawyers but could not make the model efficient enough. It shut down in 2020.",
+  "reasons": [
+   "bad-unit-economics",
+   "pivot-failed"
+  ],
+  "opportunity": "Legal tech wins with focused software that lawyers use, not replacing firms.",
+  "sources": [
+   "https://techcrunch.com/2020/03/03/atrium-shuts-down/"
+  ]
+ },
+ {
+  "name": "ScaleFactor",
+  "founded_year": 2014,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": 100000000,
+  "what_it_did": "AI-powered accounting for small businesses.",
+  "why_it_failed": "Reporting found much of the 'AI' work was done manually by accountants, and customers complained of errors. It shut down in 2020.",
+  "reasons": [
+   "product-flaws",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Bookkeeping still needs humans; be honest about it and price accordingly.",
+  "sources": [
+   "https://www.forbes.com/sites/davidjeans/2020/07/20/scalefactor-raised-100-million-in-a-year-then-blamed-covid-19-for-its-demise-employees-say-it-had-much-bigger-problems/"
+  ]
+ },
+ {
+  "name": "Hollar",
+  "founded_year": 2015,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online dollar store.",
+  "why_it_failed": "Shipping cheap items costs more than the items. Hollar wound down in 2019.",
+  "reasons": [
+   "bad-unit-economics"
+  ],
+  "opportunity": "Low-price goods work in physical stores or as add-ons to bigger orders.",
+  "sources": [
+   "https://www.axios.com/online-dollar-store-hollar-wind-down-2b5a47bd-88c3-4e61-8251-fc1ab7c0fecc.html"
+  ]
+ },
+ {
+  "name": "The Outline",
+  "founded_year": 2016,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Digital news and culture publication with bold design.",
+  "why_it_failed": "Digital ad revenue was too low to support it, and it faded out in 2020.",
+  "reasons": [
+   "bad-unit-economics"
+  ],
+  "opportunity": "Reader-funded newsletters can support small media teams.",
+  "sources": [
+   "https://www.niemanlab.org/2020/04/the-outline-an-attempt-to-build-a-bolder-kind-of-news-site-appears-to-have-met-its-end/"
+  ]
+ },
+ {
+  "name": "Stay Alfred",
+  "founded_year": 2011,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Travel",
+  "funding_usd": null,
+  "what_it_did": "Leased apartments and rented them to travelers.",
+  "why_it_failed": "With long leases and travel collapsing in COVID-19, Stay Alfred closed permanently in 2020.",
+  "reasons": [
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Asset-light management contracts survive downturns better than leases.",
+  "sources": [
+   "https://shorttermrentalz.com/news/stay-alfred-closure-permanent/"
+  ]
+ },
+ {
+  "name": "VICIS",
+  "founded_year": 2013,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Advanced football helmets to reduce head injuries.",
+  "why_it_failed": "VICIS helmets tested well but sold to a small market with long buying cycles. It ran out of money and filed for bankruptcy in 2019.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Safety tech for youth sports may sell via leagues or insurers.",
+  "sources": [
+   "https://www.nytimes.com/2019/12/17/sports/football/football-helmet-vicis.html"
+  ]
+ },
+ {
+  "name": "Omni",
+  "founded_year": 2014,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "Storage pickup and item rental.",
+  "why_it_failed": "Omni's storage and rental pivot did not gain enough traction and it shut down in 2019.",
+  "reasons": [
+   "pivot-failed",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Rental marketplaces work for high-value items rarely used.",
+  "sources": [
+   "https://techcrunch.com/2019/11/25/omni-shuts-down/"
+  ]
+ },
+ {
+  "name": "Kettlebell Kitchen",
+  "founded_year": 2014,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Prepared fitness meals delivered or picked up at gyms.",
+  "why_it_failed": "Kettlebell Kitchen shut its prepared meal service in 2019 after costs outran revenue.",
+  "reasons": [
+   "bad-unit-economics"
+  ],
+  "opportunity": "Gym partnerships are a smart low-cost channel.",
+  "sources": [
+   "https://thespoon.tech/kettlebell-kitchen-shuts-down-its-prepared-meal-delivery-service/"
+  ]
+ },
+ {
+  "name": "Inboard Technology",
+  "founded_year": 2014,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Electric skateboards and scooters.",
+  "why_it_failed": "Competition from cheaper boards and US tariffs on Chinese parts hurt margins. It laid off staff and was liquidated in 2019.",
+  "reasons": [
+   "competition",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Hardware brands need cost-resilient supply chains.",
+  "sources": [
+   "https://www.theverge.com/2019/11/1/20943500/inboard-technology-electric-skateboard-scooters-layoffs-sale-liquidation"
+  ]
+ },
+ {
+  "name": "8tracks",
+  "founded_year": 2008,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "User-made internet radio playlists.",
+  "why_it_failed": "Music licensing costs were high and Spotify playlists offered similar features. It shut in 2019.",
+  "reasons": [
+   "competition",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Curation communities can thrive around licensed platforms.",
+  "sources": [
+   "https://blog.8tracks.com/2019/12/26/to-everything-there-is-a-season/"
+  ]
+ },
+ {
+  "name": "Homepolish",
+  "founded_year": 2012,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Real estate",
+  "funding_usd": null,
+  "what_it_did": "Matched clients with interior designers.",
+  "why_it_failed": "Homepolish ran out of money in 2019, leaving designers unpaid.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Design marketplaces should pay providers promptly to keep trust.",
+  "sources": [
+   "http://nymag.com/intelligencer/2019/09/interior-design-startup-homepolish-company-is-out-of-money.html"
+  ]
+ },
+ {
+  "name": "Laundroid (Seven Dreamers)",
+  "founded_year": 2011,
+  "shutdown_year": 2019,
+  "country": "Japan",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Robot that folded laundry.",
+  "why_it_failed": "The machine was huge, very expensive and slow. Seven Dreamers went bankrupt in 2019.",
+  "reasons": [
+   "product-flaws",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Laundry folding may work commercially in hotels first.",
+  "sources": [
+   "https://www.engadget.com/2019/04/23/laundroid-robot-seven-dreamers-bankruptcy/"
+  ]
+ },
+ {
+  "name": "Lesara",
+  "founded_year": 2013,
+  "shutdown_year": 2018,
+  "country": "Germany",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Fast-fashion online shop.",
+  "why_it_failed": "Lesara could not find a new investor and went offline in 2018.",
+  "reasons": [
+   "ran-out-of-cash",
+   "competition"
+  ],
+  "opportunity": "Fast fashion faces giants; sustainable niche brands have room.",
+  "sources": [
+   "https://web.archive.org/web/20240227074430/https://neuhandeln.de/kein-investor-gefunden-online-shop-von-lesara-ist-jetzt-offline/"
+  ]
+ },
+ {
+  "name": "Shoes of Prey",
+  "founded_year": 2009,
+  "shutdown_year": 2019,
+  "country": "Australia",
+  "industry": "E-commerce",
+  "funding_usd": 25000000,
+  "what_it_did": "Custom-designed women's shoes.",
+  "why_it_failed": "The founder wrote that most customers didn't want to design their own shoes. A mass-market push failed and it closed in 2019.",
+  "reasons": [
+   "no-market-need",
+   "pivot-failed"
+  ],
+  "opportunity": "Customization appeals to a niche; serve that niche profitably.",
+  "sources": [
+   "https://medium.com/@mmmichaelfox/the-shoes-of-prey-journey-ends-34634925f1f"
+  ]
+ },
+ {
+  "name": "Arrivo",
+  "founded_year": 2016,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Hyperloop-style transport for cars.",
+  "why_it_failed": "Arrivo ran out of money and furloughed staff in 2018 after a financing deal fell through.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-timing"
+  ],
+  "opportunity": "Big infrastructure ideas need government backers.",
+  "sources": [
+   "https://www.theverge.com/2018/12/14/18128848/hyperloop-arrivo-furloughs-layoffs-money-trouble"
+  ]
+ },
+ {
+  "name": "Naya Health",
+  "founded_year": 2013,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": null,
+  "what_it_did": "Smart breast pump.",
+  "why_it_failed": "Naya struggled with product issues and went dark, officially shutting in 2018.",
+  "reasons": [
+   "product-flaws",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Maternal health products are underserved; reliability is vital.",
+  "sources": [
+   "https://www.cnbc.com/2019/01/03/naya-health-the-breast-pump-company-that-went-dark-has-officially-shut-down.html"
+  ]
+ },
+ {
+  "name": "Poppy",
+  "founded_year": 2015,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "On-demand backup childcare in Seattle.",
+  "why_it_failed": "Poppy discontinued its service in 2018, finding on-demand childcare hard to scale.",
+  "reasons": [
+   "bad-unit-economics"
+  ],
+  "opportunity": "Employers paying for backup care is a stronger model.",
+  "sources": [
+   "https://web.archive.org/web/20190610200611/https://blog.meetpoppy.com/2018/12/03/discontinuing-poppy/"
+  ]
+ },
+ {
+  "name": "Airware",
+  "founded_year": 2011,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": 118000000,
+  "what_it_did": "Commercial drone operating system and analytics.",
+  "why_it_failed": "Airware tried to build the full drone stack while hardware commoditized. It shut down in 2018.",
+  "reasons": [
+   "competition",
+   "bad-timing"
+  ],
+  "opportunity": "Drone analytics for specific industries is more focused.",
+  "sources": [
+   "https://techcrunch.com/2018/09/14/airware-shuts-down/"
+  ]
+ },
+ {
+  "name": "Alta Motors",
+  "founded_year": 2010,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Electric dirt bikes.",
+  "why_it_failed": "Alta Motors closed in 2018 after a partnership with Harley-Davidson ended and it ran short of money.",
+  "reasons": [
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Electric off-road bikes are now growing; partner diversification helps.",
+  "sources": [
+   "https://electrek.co/2018/10/18/alta-motors-closing-operations/"
+  ]
  }
 ]
