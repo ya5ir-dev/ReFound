@@ -1,69 +1,92 @@
-import Image from "next/image";
+import Link from "next/link";
+import { listStartups } from "@/lib/db";
+import { INDUSTRIES, REASONS, REASON_KEYS, isReason } from "@/lib/reasons";
+import { ReasonChip, money, years } from "./ui";
 
-export default function Home() {
+const DECADES = [1990, 2000, 2010, 2020];
+const one = (v: string | string[] | undefined) => (typeof v === "string" ? v.trim() : "");
+
+export default async function Home({ searchParams }: PageProps<"/">) {
+  const sp = await searchParams;
+  const q = one(sp.q).slice(0, 100);
+  const industry = (INDUSTRIES as readonly string[]).includes(one(sp.industry)) ? one(sp.industry) : "";
+  const reason = isReason(one(sp.reason)) ? one(sp.reason) : "";
+  const decade = DECADES.includes(Number(one(sp.decade))) ? Number(one(sp.decade)) : undefined;
+
+  const startups = await listStartups({ q, industry, reason, decade });
+  const filtered = q || industry || reason || decade;
+  const select = "rounded-md border border-stone-300 bg-white px-2 py-2 text-sm";
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <>
+      <section className="mb-8">
+        <h1 className="text-3xl font-bold tracking-tight">Learn from startups that didn&apos;t make it</h1>
+        <p className="mt-2 max-w-2xl text-stone-600">
+          Looking for a startup idea? Start with the graveyard. Every entry explains why it failed and the opportunity it left
+          behind — maybe the timing is finally right, or the mistake is avoidable.
+        </p>
+      </section>
+
+      <form className="mb-6 flex flex-wrap gap-2" role="search">
+        <input
+          name="q"
+          defaultValue={q}
+          placeholder="Search e.g. delivery, scooters, social…"
+          aria-label="Search"
+          className="min-w-60 flex-1 rounded-md border border-stone-300 bg-white px-3 py-2 text-sm"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+        <select name="industry" defaultValue={industry} aria-label="Industry" className={select}>
+          <option value="">All industries</option>
+          {INDUSTRIES.map((i) => (
+            <option key={i}>{i}</option>
+          ))}
+        </select>
+        <select name="reason" defaultValue={reason} aria-label="Failure reason" className={select}>
+          <option value="">All failure reasons</option>
+          {REASON_KEYS.map((r) => (
+            <option key={r} value={r}>
+              {REASONS[r]}
+            </option>
+          ))}
+        </select>
+        <select name="decade" defaultValue={decade ?? ""} aria-label="Shut down in" className={select}>
+          <option value="">Any decade</option>
+          {DECADES.map((d) => (
+            <option key={d} value={d}>
+              Died in the {d}s
+            </option>
+          ))}
+        </select>
+        <button className="rounded-md bg-stone-900 px-4 py-2 text-sm text-white hover:bg-stone-700">Filter</button>
+        {filtered && (
+          <Link href="/" className="self-center px-2 text-sm text-stone-600 underline">
+            Clear
+          </Link>
+        )}
+      </form>
+
+      <p className="mb-4 text-sm text-stone-500">{startups.length} startups</p>
+
+      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {startups.map((s) => (
+          <li key={s.id} className="flex flex-col rounded-lg border border-stone-200 bg-white p-4 shadow-sm hover:shadow-md">
+            <Link href={`/startup/${s.slug}`} className="font-semibold hover:underline">
+              {s.name}
+            </Link>
+            <p className="text-xs text-stone-500">
+              {years(s.founded_year, s.shutdown_year)} · {s.industry}
+              {s.funding_usd !== null && ` · raised ${money(s.funding_usd)}`}
+            </p>
+            <p className="mt-2 flex-1 text-sm text-stone-700">{s.what_it_did}</p>
+            <div className="mt-3 flex flex-wrap gap-1">
+              {s.reasons.map((r) => (
+                <ReasonChip key={r} r={r} />
+              ))}
+            </div>
+          </li>
+        ))}
+      </ul>
+      {startups.length === 0 && <p className="text-stone-600">No startups match. Try fewer filters.</p>}
+    </>
   );
 }
