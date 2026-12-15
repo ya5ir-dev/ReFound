@@ -1,0 +1,379 @@
+[
+ {
+  "name": "Quibi",
+  "founded_year": 2018,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": 1750000000,
+  "what_it_did": "Premium short-form video app with Hollywood-produced 'quick bites' made only for phones.",
+  "why_it_failed": "Quibi raised about $1.75B before launch and bet that people would pay for polished 10-minute episodes on their phones. It launched in April 2020 when lockdowns removed the commuting moments it was designed for, and viewers already had free short video on YouTube and TikTok. Shows could not be easily shared or screenshotted, which killed word of mouth. It shut down about six months after launch.",
+  "reasons": [
+   "no-market-need",
+   "competition",
+   "bad-timing",
+   "product-flaws"
+  ],
+  "opportunity": "Short-form is huge, but the winners are free, social and creator-driven. Tools that help small creators make serialized short shows, or that let fans share clips, fit how people actually watch.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Quibi"
+  ]
+ },
+ {
+  "name": "Juicero",
+  "founded_year": 2013,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": 120000000,
+  "what_it_did": "Wi-Fi connected cold-press juicer that squeezed proprietary juice packs.",
+  "why_it_failed": "The machine launched at $699 (later $399) and required $5–8 subscription packs. Reporters showed the packs could be squeezed by hand about as well as by the machine, which made the expensive hardware look pointless. Sales were weak and the company shut down in 2017 despite raising around $120M.",
+  "reasons": [
+   "product-flaws",
+   "bad-unit-economics",
+   "no-market-need"
+  ],
+  "opportunity": "People still want easy fresh food at home. Test whether the consumable alone solves the problem before building costly hardware around it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juicero"
+  ]
+ },
+ {
+  "name": "Theranos",
+  "founded_year": 2003,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": 700000000,
+  "what_it_did": "Claimed to run hundreds of blood tests from a single finger-prick of blood.",
+  "why_it_failed": "Its Edison device never worked as claimed; most tests were secretly run on modified commercial machines. Investigations by the Wall Street Journal and regulators exposed the deception, the company dissolved in 2018 and its founder was later convicted of fraud.",
+  "reasons": [
+   "fraud",
+   "product-flaws",
+   "regulation-legal"
+  ],
+  "opportunity": "Cheaper, less painful diagnostics is still a real need. Founders who publish validation data early and work with regulators earn the trust Theranos faked.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theranos",
+   "https://www.nytimes.com/2018/09/05/health/theranos-shutting-down.html"
+  ]
+ },
+ {
+  "name": "Webvan",
+  "founded_year": 1996,
+  "shutdown_year": 2001,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": 800000000,
+  "what_it_did": "Online grocery ordering with home delivery from huge automated warehouses.",
+  "why_it_failed": "Webvan built expensive automated warehouses in many cities before proving demand or profit in one. Orders were too small and too few to cover the fixed costs, and when the dot-com bubble burst it could not raise more money. It went bankrupt in 2001.",
+  "reasons": [
+   "scaled-too-fast",
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Online grocery later worked for players that started small, used existing stores or dense cities, and grew only where the numbers worked.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Webvan"
+  ]
+ },
+ {
+  "name": "Pets.com",
+  "founded_year": 1998,
+  "shutdown_year": 2000,
+  "country": "USA",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online pet supply store famous for its sock-puppet mascot.",
+  "why_it_failed": "Pets.com sold heavy, low-margin items like pet food, often below cost, and spent heavily on advertising. Shipping bulky goods ate any margin. It went public in 2000 and liquidated less than a year later.",
+  "reasons": [
+   "bad-unit-economics",
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Chewy later won this market with subscriptions (autoship), service and scale. Recurring orders can make low-margin delivery work.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pets.com"
+  ]
+ },
+ {
+  "name": "Kozmo.com",
+  "founded_year": 1998,
+  "shutdown_year": 2001,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": 250000000,
+  "what_it_did": "Promised free one-hour delivery of videos, snacks and small goods in big US cities.",
+  "why_it_failed": "Delivering single small items by courier with no delivery fee lost money on almost every order. When the dot-com crash cut off funding, Kozmo could not survive.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash",
+   "bad-timing"
+  ],
+  "opportunity": "Quick commerce works only with order sizes, fees and density that cover the courier. Check per-order economics before growth.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kozmo.com"
+  ]
+ },
+ {
+  "name": "Vine",
+  "founded_year": 2012,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "App for sharing six-second looping videos.",
+  "why_it_failed": "Twitter bought Vine before launch. Instagram added video and Snapchat grew, while Vine gave its top creators few ways to earn money. Creators left for other platforms and Twitter shut the app in 2017.",
+  "reasons": [
+   "competition",
+   "acquired-and-shut",
+   "product-flaws"
+  ],
+  "opportunity": "Creator platforms live or die on creator income. Paying creators early is a moat; TikTok later proved short video's appeal.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vine_(service)"
+  ]
+ },
+ {
+  "name": "Color Labs",
+  "founded_year": 2010,
+  "shutdown_year": 2012,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": 41000000,
+  "what_it_did": "Photo-sharing app that grouped strangers who were physically near each other.",
+  "why_it_failed": "Color raised $41M before launch. The app was empty and confusing unless many people nearby used it at once, so early users saw nothing. It pivoted, failed again, and wound down.",
+  "reasons": [
+   "product-flaws",
+   "no-market-need",
+   "pivot-failed"
+  ],
+  "opportunity": "Network products need a plan for the empty-room problem: start with one dense community, like one campus or event.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Color_Labs"
+  ]
+ },
+ {
+  "name": "Jawbone",
+  "founded_year": 1999,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": 900000000,
+  "what_it_did": "Bluetooth headsets, Jambox speakers and UP fitness trackers.",
+  "why_it_failed": "Jawbone moved into fitness bands, where it faced Fitbit and later Apple. Its trackers had quality problems and returns, and lawsuits drained money. It was liquidated in 2017.",
+  "reasons": [
+   "competition",
+   "product-flaws",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Hardware startups need reliable quality and a niche that big platforms ignore, such as specialist health monitoring.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jawbone_(company)"
+  ]
+ },
+ {
+  "name": "Pebble",
+  "founded_year": 2012,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Early smartwatch with an e-paper screen, funded by record-breaking Kickstarter campaigns.",
+  "why_it_failed": "Pebble proved demand but Apple, Samsung and Fitbit entered with more money. Sales slowed, it could not raise more, and its assets were sold to Fitbit in 2016.",
+  "reasons": [
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Crowdfunding validates demand cheaply. Long battery life and simple design still attract a loyal niche.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pebble_(watch)"
+  ]
+ },
+ {
+  "name": "MoviePass",
+  "founded_year": 2011,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Monthly subscription to see movies in theaters.",
+  "why_it_failed": "In 2017 it cut the price to $9.95 for one movie a day while paying theaters full ticket price. Heavy users made every subscription lose money. Its parent company went bankrupt in 2020.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Subscriptions work when the provider controls costs, as theater chains do with their own passes. Partner with the supplier.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MoviePass"
+  ]
+ },
+ {
+  "name": "Homejoy",
+  "founded_year": 2010,
+  "shutdown_year": 2015,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": 40000000,
+  "what_it_did": "On-demand home cleaning booked through an app.",
+  "why_it_failed": "Homejoy grew with heavy discounts, but customers did not come back often enough. It faced lawsuits over treating cleaners as contractors and shut down in 2015.",
+  "reasons": [
+   "regulation-legal",
+   "bad-unit-economics",
+   "scaled-too-fast"
+  ],
+  "opportunity": "Home services need repeat customers. Recurring plans and fair worker models reduce churn and legal risk.",
+  "sources": [
+   "https://web.archive.org/web/20160426222250/http://recode.net/2015/07/17/cleaning-services-startup-homejoy-shuts-down-after-battling-worker-classification-lawsuits/"
+  ]
+ },
+ {
+  "name": "Friendster",
+  "founded_year": 2002,
+  "shutdown_year": 2015,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "One of the first social networking sites.",
+  "why_it_failed": "Friendster grew so fast its servers could not keep up, and pages were very slow. Users moved to MySpace and Facebook. It later became a gaming site in Asia before closing in 2015.",
+  "reasons": [
+   "product-flaws",
+   "competition",
+   "pivot-failed"
+  ],
+  "opportunity": "Reliability is a feature. Fast, simple community tools for niche groups still win users from bloated platforms.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Friendster"
+  ]
+ },
+ {
+  "name": "Munchery",
+  "founded_year": 2010,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": 125000000,
+  "what_it_did": "Delivered chef-prepared meals cooked in its own kitchens.",
+  "why_it_failed": "Munchery ran its own kitchens, which brought high fixed costs and food waste. Expansion to new cities lost money and it closed abruptly in 2019, leaving vendors unpaid.",
+  "reasons": [
+   "bad-unit-economics",
+   "scaled-too-fast",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Prepared-meal businesses need tight demand forecasting to cut waste. Pre-order and subscription models help.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Munchery"
+  ]
+ },
+ {
+  "name": "Wonga",
+  "founded_year": 2006,
+  "shutdown_year": 2018,
+  "country": "UK",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Instant short-term online payday loans.",
+  "why_it_failed": "Wonga charged very high interest. UK regulators capped costs and required compensation for unfair lending, which led to a flood of claims. It went into administration in 2018.",
+  "reasons": [
+   "regulation-legal"
+  ],
+  "opportunity": "Short-term credit is still needed. Fair, transparent products such as earned-wage access or credit-union partners fit regulators.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wonga.com"
+  ]
+ },
+ {
+  "name": "Boo.com",
+  "founded_year": 1998,
+  "shutdown_year": 2000,
+  "country": "UK",
+  "industry": "E-commerce",
+  "funding_usd": 135000000,
+  "what_it_did": "Online fashion store with 3D product views, launched in many countries at once.",
+  "why_it_failed": "The website was very heavy for the slow dial-up internet of the time, launch was delayed, and the company spent quickly. It collapsed in 2000 within about six months of launching.",
+  "reasons": [
+   "product-flaws",
+   "scaled-too-fast",
+   "bad-timing"
+  ],
+  "opportunity": "Build for your users' actual devices and connections. Launch in one market first.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boo.com"
+  ]
+ },
+ {
+  "name": "eToys.com",
+  "founded_year": 1997,
+  "shutdown_year": 2001,
+  "country": "USA",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online toy retailer.",
+  "why_it_failed": "eToys spent heavily on warehouses and marketing, but toy sales are concentrated around the holidays. Losses grew after the dot-com crash and it went bankrupt in 2001.",
+  "reasons": [
+   "scaled-too-fast",
+   "bad-unit-economics",
+   "competition"
+  ],
+  "opportunity": "Seasonal businesses need flexible costs: rented logistics and year-round products like subscriptions or educational kits.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/EToys.com"
+  ]
+ },
+ {
+  "name": "Better Place",
+  "founded_year": 2007,
+  "shutdown_year": 2013,
+  "country": "Israel",
+  "industry": "Mobility",
+  "funding_usd": 850000000,
+  "what_it_did": "Electric-car network with battery-swap stations.",
+  "why_it_failed": "Better Place built expensive swap stations in Israel and Denmark, but only one carmaker produced a compatible car and few were sold. Costs were huge compared with demand and it went bankrupt in 2013.",
+  "reasons": [
+   "bad-timing",
+   "bad-unit-economics",
+   "no-market-need"
+  ],
+  "opportunity": "Battery swapping later worked for two- and three-wheelers in Asia, where batteries are small and standard.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Better_Place_(company)"
+  ]
+ },
+ {
+  "name": "Solyndra",
+  "founded_year": 2005,
+  "shutdown_year": 2011,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Made cylindrical solar panels from a new thin-film design.",
+  "why_it_failed": "Solyndra's design avoided costly silicon, but silicon prices then crashed, making normal panels much cheaper. With a large government-guaranteed loan it could not compete on price and went bankrupt in 2011.",
+  "reasons": [
+   "competition",
+   "bad-unit-economics",
+   "bad-timing"
+  ],
+  "opportunity": "In commodity markets, bet on cost curves, not on today's prices. Software and services around solar avoid commodity risk.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Solyndra"
+  ]
+ },
+ {
+  "name": "FTX",
+  "founded_year": 2019,
+  "shutdown_year": 2022,
+  "country": "Bahamas",
+  "industry": "Crypto",
+  "funding_usd": 1800000000,
+  "what_it_did": "Cryptocurrency exchange.",
+  "why_it_failed": "Customer funds were secretly moved to its sister trading firm Alameda Research. When this was reported, customers rushed to withdraw and FTX could not pay. It went bankrupt in November 2022 and its founder was convicted of fraud.",
+  "reasons": [
+   "fraud",
+   "regulation-legal"
+  ],
+  "opportunity": "Trust is the product. Exchanges and wallets with provable reserves and segregated customer funds are a real selling point.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FTX"
+  ]
+ }
+]
