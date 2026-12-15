@@ -1463,5 +1463,365 @@
   "sources": [
    "https://techcrunch.com/2022/07/12/airlift-shutdown/"
   ]
+ },
+ {
+  "name": "Fast",
+  "founded_year": 2019,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": 120000000,
+  "what_it_did": "One-click checkout button for online stores.",
+  "why_it_failed": "Fast raised about $120M but had very little revenue and a high burn rate. It shut down in 2022.",
+  "reasons": [
+   "scaled-too-fast",
+   "ran-out-of-cash",
+   "competition"
+  ],
+  "opportunity": "Checkout is crowded; payments for specific verticals have room.",
+  "sources": [
+   "https://techcrunch.com/2022/04/05/fast-shuts-doors-after-slow-growth-high-burn-precluded-fundraising-options/"
+  ]
+ },
+ {
+  "name": "Butler Hospitality",
+  "founded_year": 2015,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": 50000000,
+  "what_it_did": "Room-service food delivery for hotels.",
+  "why_it_failed": "Hotel occupancy collapsed during COVID-19, and Butler laid off hundreds of employees in 2022.",
+  "reasons": [
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "B2B food services can spread risk across hotels, hospitals and offices.",
+  "sources": [
+   "https://techcrunch.com/2022/07/08/butler-shows-hundreds-of-employees-the-door-after-raising-50m-for-room-service-delivery/"
+  ]
+ },
+ {
+  "name": "Udayy",
+  "founded_year": 2020,
+  "shutdown_year": 2022,
+  "country": "India",
+  "industry": "Edtech",
+  "funding_usd": null,
+  "what_it_did": "Online live classes for young children in India.",
+  "why_it_failed": "Edtech boomed during school closures. When schools reopened demand fell, and Udayy shut and laid off staff in 2022.",
+  "reasons": [
+   "bad-timing",
+   "no-market-need"
+  ],
+  "opportunity": "Hybrid learning tied to schools lasts longer.",
+  "sources": [
+   "https://economictimes.indiatimes.com/tech/startups/edtech-startup-udayy-shuts-down-lays-off-entire-staff/articleshow/91943698.cms"
+  ]
+ },
+ {
+  "name": "Crejo.Fun",
+  "founded_year": 2020,
+  "shutdown_year": 2022,
+  "country": "India",
+  "industry": "Edtech",
+  "funding_usd": null,
+  "what_it_did": "Online extracurricular classes for kids.",
+  "why_it_failed": "Demand dropped after schools reopened and funding tightened; it shut in 2022.",
+  "reasons": [
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "After-school activities work best in hybrid or offline form.",
+  "sources": [
+   "https://inc42.com/buzz/exclusive-matrix-backed-edtech-startup-crejo-fun-shuts-down/"
+  ]
+ },
+ {
+  "name": "Lido Learning",
+  "founded_year": 2019,
+  "shutdown_year": 2022,
+  "country": "India",
+  "industry": "Edtech",
+  "funding_usd": null,
+  "what_it_did": "Small-group online tutoring for school students.",
+  "why_it_failed": "Lido spent heavily on growth, then struggled to raise more funding and shut in 2022.",
+  "reasons": [
+   "ran-out-of-cash",
+   "scaled-too-fast"
+  ],
+  "opportunity": "Tutoring is evergreen; profitable unit economics before scale.",
+  "sources": [
+   "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/edtech-startup-lido-learning-shuts-shop/89745903"
+  ]
+ },
+ {
+  "name": "SuperLearn",
+  "founded_year": 2020,
+  "shutdown_year": 2022,
+  "country": "India",
+  "industry": "Edtech",
+  "funding_usd": null,
+  "what_it_did": "Cohort-based upskilling courses.",
+  "why_it_failed": "Capital for edtech dried up in 2022 and SuperLearn shut down.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-timing"
+  ],
+  "opportunity": "Course businesses with employer partnerships have more stable revenue.",
+  "sources": [
+   "https://www.vccircle.com/another-edtech-firm-superlearn-shuts-shop-as-capital-dries-out"
+  ]
+ },
+ {
+  "name": "WanderJaunt",
+  "founded_year": 2016,
+  "shutdown_year": 2021,
+  "country": "USA",
+  "industry": "Travel",
+  "funding_usd": null,
+  "what_it_did": "Managed short-term rental homes like Airbnb hosts.",
+  "why_it_failed": "Travel collapsed during COVID-19 and the company closed in 2021.",
+  "reasons": [
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Flexible leases or revenue-share deals with owners reduce risk.",
+  "sources": [
+   "https://www.sfgate.com/bayarea/article/airbnb-rival-wanderjaunt-shutters-17288277.php"
+  ]
+ },
+ {
+  "name": "Zero Grocery",
+  "founded_year": 2019,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Plastic-free grocery delivery.",
+  "why_it_failed": "Zero Grocery closed suddenly in 2022, reportedly leaving unpaid bills.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Reusable packaging can work as a service to existing grocers.",
+  "sources": [
+   "https://sf.eater.com/2022/3/28/23000037/zero-grovery-delivery-startup-close-unpaid-bills"
+  ]
+ },
+ {
+  "name": "Fridge No More",
+  "founded_year": 2020,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "15-minute grocery delivery in New York City.",
+  "why_it_failed": "Fridge No More expected to be acquired by DoorDash, but the deal fell through and it shut down in 2022 as quick-commerce funding dried up.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Never bet survival on a single acquisition deal.",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2022-03-10/grocery-startup-fridge-no-more-shutters-in-failed-doordash-deal"
+  ]
+ },
+ {
+  "name": "1520",
+  "founded_year": 2021,
+  "shutdown_year": 2021,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Instant grocery delivery in New York.",
+  "why_it_failed": "1520 entered a crowded ultrafast delivery market and closed within months in 2021.",
+  "reasons": [
+   "competition",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Crowded copycat markets reward only the best-funded; find an underserved angle.",
+  "sources": [
+   "https://www.grocerydive.com/news/instant-delivery-startup-1520-reportedly-closes-its-doors/610939/"
+  ]
+ },
+ {
+  "name": "Munchies",
+  "founded_year": 2021,
+  "shutdown_year": 2022,
+  "country": "Pakistan",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Quick-commerce grocery delivery in Pakistan.",
+  "why_it_failed": "Munchies closed in 2022 as quick-commerce lost investor support.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Kirana (local store) partnerships beat dark stores in price-sensitive markets.",
+  "sources": [
+   "https://web.archive.org/web/20250813153547/https://profit.pakistantoday.com.pk/2022/03/01/unilever-backed-quick-commerce-startup-munchies-shuts-operations/"
+  ]
+ },
+ {
+  "name": "Kune",
+  "founded_year": 2021,
+  "shutdown_year": 2022,
+  "country": "Kenya",
+  "industry": "Food & delivery",
+  "funding_usd": 1000000,
+  "what_it_did": "Affordable ready-to-eat meals delivered in Nairobi.",
+  "why_it_failed": "Kune shut down about a year after launch because the cost of cooking and delivering cheap meals was too high to raise more money.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Affordable meals via pickup points can cut delivery costs.",
+  "sources": [
+   "https://qz.com/africa/2181358/kenya-food-delivery-startup-kune-shuts-down-after-a-year/"
+  ]
+ },
+ {
+  "name": "YCloset",
+  "founded_year": 2015,
+  "shutdown_year": 2021,
+  "country": "China",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Fashion rental subscription app.",
+  "why_it_failed": "Cleaning, shipping and wear on clothes were costly, and demand dropped during the pandemic. YCloset closed after five years.",
+  "reasons": [
+   "bad-unit-economics",
+   "bad-timing"
+  ],
+  "opportunity": "Rental works for high-value occasions like wedding wear.",
+  "sources": [
+   "https://technode.com/2021/07/14/alibaba-backed-fashion-rental-app-ycloset-shuts-down-after-five-years/"
+  ]
+ },
+ {
+  "name": "Katerra",
+  "founded_year": 2015,
+  "shutdown_year": 2021,
+  "country": "USA",
+  "industry": "Real estate",
+  "funding_usd": 2000000000,
+  "what_it_did": "Tried to make buildings faster with factory-built parts and in-house construction.",
+  "why_it_failed": "Katerra tried to own every step of construction and expanded fast. Projects ran over budget, and it filed for bankruptcy in 2021 despite SoftBank funding.",
+  "reasons": [
+   "scaled-too-fast",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Construction tech wins with single, sharp tools contractors adopt easily.",
+  "sources": [
+   "https://web.archive.org/web/20210813150710/https://katerra.com/2021/06/06/katerra-commences-u-s-court-supervised-process-to-implement-financial-restructuring/"
+  ]
+ },
+ {
+  "name": "Aerion Supersonic",
+  "founded_year": 2003,
+  "shutdown_year": 2021,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Supersonic business jet development.",
+  "why_it_failed": "Building a new supersonic jet needed billions; Aerion could not raise the capital and shut in 2021.",
+  "reasons": [
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Aviation parts and software need less capital than full aircraft.",
+  "sources": [
+   "https://www.cnbc.com/2021/05/21/aerion-supersonic-shuts-down-ending-plans-for-silent-business-jets.html"
+  ]
+ },
+ {
+  "name": "Beam",
+  "founded_year": 2019,
+  "shutdown_year": 2021,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Savings app promising high interest rates.",
+  "why_it_failed": "The US FTC said Beam misled users about interest and delayed withdrawals. Under a settlement it shut down in 2021.",
+  "reasons": [
+   "regulation-legal",
+   "fraud"
+  ],
+  "opportunity": "Fintech trust depends on keeping promises about money.",
+  "sources": [
+   "https://www.cnbc.com/2021/03/29/ftc-shuts-down-savings-app-beam-under-tentative-settlement.html"
+  ]
+ },
+ {
+  "name": "Xinja",
+  "founded_year": 2017,
+  "shutdown_year": 2020,
+  "country": "Australia",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Digital neobank in Australia.",
+  "why_it_failed": "Xinja offered high interest on deposits but had no lending business to earn on them. Funding fell through and it returned its banking license in 2020.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Banking needs both deposits and lending; partner banks reduce capital needs.",
+  "sources": [
+   "https://www.finextra.com/newsarticle/37167/australian-neobank-xinja-throws-in-the-towel"
+  ]
+ },
+ {
+  "name": "Volt Bank",
+  "founded_year": 2017,
+  "shutdown_year": 2022,
+  "country": "Australia",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Australia's first licensed neobank.",
+  "why_it_failed": "Volt could not raise the capital needed for a bank and returned its license in 2022.",
+  "reasons": [
+   "ran-out-of-cash",
+   "regulation-legal"
+  ],
+  "opportunity": "Banking-as-a-service lets startups use another bank's license.",
+  "sources": [
+   "https://www.reuters.com/business/finance/australias-first-neobank-volt-shut-deposit-taking-business-return-licence-2022-06-29/"
+  ]
+ },
+ {
+  "name": "GoBear",
+  "founded_year": 2015,
+  "shutdown_year": 2021,
+  "country": "Singapore",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Comparison site for insurance and loans in Asia.",
+  "why_it_failed": "GoBear struggled to make comparison profitable across many countries and closed in 2021.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition"
+  ],
+  "opportunity": "Comparison works best in one market with deep partner integrations.",
+  "sources": [
+   "https://www.straitstimes.com/business/financial-services-firm-gobear-closing-business"
+  ]
+ },
+ {
+  "name": "Quantopian",
+  "founded_year": 2011,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Crowdsourced quant trading algorithms platform.",
+  "why_it_failed": "Crowdsourced strategies did not produce strong enough returns for its fund. It shut in 2020.",
+  "reasons": [
+   "product-flaws",
+   "no-market-need"
+  ],
+  "opportunity": "Education and tools for retail quants are smaller but steadier.",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2020-12-16/quant-trading-platform-quantopian-closes-down"
+  ]
  }
 ]
