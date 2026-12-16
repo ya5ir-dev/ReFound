@@ -29,6 +29,7 @@ export default async function Ideas({ searchParams }: PageProps<"/ideas">) {
         {startups.map((s) => (
           <li key={s.id} className="flex flex-col rounded-lg border border-amber-200 bg-amber-50 p-4">
             <p className="flex-1 text-stone-800">{s.opportunity}</p>
+            {s.why_now && <p className="mt-2 text-sm text-stone-600"><span className="font-medium">Why now:</span> {s.why_now}</p>}
             <p className="mt-3 text-xs text-stone-500">
               Left behind by{" "}
               <Link href={`/startup/${s.slug}`} className="font-medium text-stone-700 underline">
