@@ -7233,5 +7233,295 @@
   ],
   "why_now": "AI protein design is speeding up biology work.",
   "verified": false
+ },
+ {
+  "founders": [
+   "Paul Budnitz",
+   "Todd Berger"
+  ],
+  "investors": [],
+  "successors": [
+   "Cara: artist portfolio network that took off in 2024"
+  ],
+  "name": "Ello",
+  "founded_year": 2014,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Ad-free social network for artists and designers.",
+  "why_it_failed": "It went viral in 2014 as an 'anti-Facebook', but most people who signed up never stayed. Without ads it had little income, and it narrowed to a niche art community before shutting down in 2023.",
+  "reasons": [
+   "no-market-need",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Ad-free communities can work when members pay, or when the community sells work for its artists.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ello_(social_network)"
+  ],
+  "why_now": "Creators are looking for alternatives to big platforms, and paid communities are normal now.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Kavin Bharti Mittal"
+  ],
+  "investors": [
+   "SoftBank",
+   "Tencent",
+   "Tiger Global"
+  ],
+  "successors": [
+   "WhatsApp: became India's default messenger"
+  ],
+  "name": "Hike Messenger",
+  "founded_year": 2012,
+  "shutdown_year": 2021,
+  "country": "India",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Indian messaging app known for stickers, once valued at over $1B.",
+  "why_it_failed": "WhatsApp became the default messenger for nearly every Indian phone user, and Hike could not pull people away. It shut the messenger in January 2021 and moved to other apps.",
+  "reasons": [
+   "competition",
+   "pivot-failed"
+  ],
+  "opportunity": "Messaging is winner-take-all; build features on top of WhatsApp instead of against it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hike_Messenger"
+  ],
+  "why_now": "WhatsApp's business API lets companies build services inside the app Indians already use.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Aprameya Radhakrishna",
+   "Mayank Bidawatka"
+  ],
+  "investors": [
+   "Tiger Global",
+   "Accel",
+   "Kalaari Capital"
+  ],
+  "successors": [
+   "ShareChat and Moj: local-language feeds and short video"
+  ],
+  "name": "Koo",
+  "founded_year": 2019,
+  "shutdown_year": 2024,
+  "country": "India",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Indian microblogging app in many Indian languages, an alternative to Twitter.",
+  "why_it_failed": "It surged in 2021 during a dispute between Twitter and the Indian government, but users drifted back. Funding talks with several buyers failed and it shut down in 2024.",
+  "reasons": [
+   "no-market-need",
+   "ran-out-of-cash",
+   "competition"
+  ],
+  "opportunity": "Local-language content is a big opportunity, but it works better inside formats people use daily, like short video.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Koo_(social_network)"
+  ],
+  "why_now": "Hundreds of millions of Indians now go online in their own languages.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Alex Ma"
+  ],
+  "investors": [],
+  "successors": [
+   "BeReal: daily prompt gave a reason to come back"
+  ],
+  "name": "Poparazzi",
+  "founded_year": 2021,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Photo app where only your friends could post pictures of you.",
+  "why_it_failed": "It hit the top of the App Store in 2021 but usage fell quickly once the novelty wore off. It shut down in 2023.",
+  "reasons": [
+   "no-market-need"
+  ],
+  "opportunity": "Viral social apps need a reason to come back every day, not just a fun first week.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Poparazzi"
+  ],
+  "why_now": "Young users keep trying new, more authentic photo apps.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Matthew Salsamendi",
+   "James Boehm"
+  ],
+  "investors": [
+   "Microsoft"
+  ],
+  "successors": [
+   "Kick: won streamers with higher revenue share"
+  ],
+  "name": "Mixer",
+  "founded_year": 2016,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Microsoft's live game-streaming platform, started as Beam.",
+  "why_it_failed": "Microsoft paid star streamers like Ninja millions to switch, but their audiences did not follow. Twitch kept its dominance, and Microsoft shut Mixer in 2020, sending users to Facebook Gaming.",
+  "reasons": [
+   "competition",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Streaming platforms win on viewers and discovery, not by paying a few stars.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mixer_(service)"
+  ],
+  "why_now": "Streamers are spreading across platforms as they look for better revenue shares.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Christian Reber"
+  ],
+  "investors": [],
+  "successors": [
+   "Todoist: independent paid to-do app",
+   "Microsoft To Do: Wunderlist's replacement"
+  ],
+  "name": "Wunderlist",
+  "founded_year": 2010,
+  "shutdown_year": 2020,
+  "country": "Germany",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "Popular to-do list app from Berlin's 6Wunderkinder.",
+  "why_it_failed": "Microsoft bought it in 2015 and later replaced it with its own Microsoft To Do. Wunderlist was shut down in 2020 despite loyal users.",
+  "reasons": [
+   "acquired-and-shut"
+  ],
+  "opportunity": "Simple, loved productivity apps can grow as independent paid products.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wunderlist"
+  ],
+  "why_now": "Users pay for well-made productivity apps by subscription.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Gentry Underwood",
+   "Scott Cannon"
+  ],
+  "investors": [],
+  "successors": [
+   "Superhuman: paid, fast email app"
+  ],
+  "name": "Mailbox",
+  "founded_year": 2013,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "Email app for iPhone with swipe gestures to clear your inbox.",
+  "why_it_failed": "It had a waiting list of nearly a million people at launch. Dropbox bought it weeks later for about $100M but could not fit it into its strategy, and shut it down in 2016.",
+  "reasons": [
+   "acquired-and-shut"
+  ],
+  "opportunity": "Fast email clients sell as paid tools for professionals.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mailbox_(application)"
+  ],
+  "why_now": "AI can now sort, summarise and draft replies to email.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "David Lieb",
+   "Andy Huibers",
+   "Jake Mintz"
+  ],
+  "investors": [
+   "Sequoia Capital",
+   "Andreessen Horowitz"
+  ],
+  "successors": [
+   "AirDrop: phone-to-phone sharing built into the operating system"
+  ],
+  "name": "Bump",
+  "founded_year": 2009,
+  "shutdown_year": 2014,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "App that swapped contacts and photos when two phones were bumped together.",
+  "why_it_failed": "It was downloaded over 100 million times but had no business model. Phones added built-in sharing. Google bought it in 2013 and shut it in early 2014.",
+  "reasons": [
+   "no-market-need",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Features that phone makers can add for free are risky to build as a standalone business.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bump_(application)"
+  ],
+  "why_now": "Built-in sharing like AirDrop has made this feature standard.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Pierre Valade",
+   "Jeremy Le Van"
+  ],
+  "investors": [],
+  "successors": [
+   "Cron (Notion Calendar): founded by a Sunrise alum, later bought by Notion"
+  ],
+  "name": "Sunrise Calendar",
+  "founded_year": 2013,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "Well-designed calendar app connecting to many services.",
+  "why_it_failed": "Microsoft bought it in 2015 for over $100M, merged its features into Outlook and shut Sunrise down in 2016.",
+  "reasons": [
+   "acquired-and-shut"
+  ],
+  "opportunity": "Calendars are still a popular place for new tools, especially for scheduling and planning.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sunrise_Calendar"
+  ],
+  "why_now": "AI scheduling assistants can now plan your day for you.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Sean Lane"
+  ],
+  "investors": [
+   "Tiger Global",
+   "General Catalyst"
+  ],
+  "successors": [],
+  "name": "Olive AI",
+  "founded_year": 2012,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": null,
+  "what_it_did": "Software 'robots' automating hospital billing and admin work.",
+  "why_it_failed": "Once valued at $4B, it tried to do too many things for hospitals. Customers saw uneven results, and it burned cash. After layoffs and selling off units, it shut down in 2023.",
+  "reasons": [
+   "scaled-too-fast",
+   "product-flaws",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Healthcare automation should start with one painful workflow and prove savings before expanding.",
+  "sources": [
+   "https://www.healthcaredive.com/news/olive-ai-shuts-down/698455/"
+  ],
+  "why_now": "AI language models can read medical records and paperwork far better than older tools.",
+  "verified": false
  }
 ]
