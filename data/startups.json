@@ -3457,7 +3457,10 @@
    "https://www.theverge.com/2018/11/7/18072756/smosh-defy-media-closure-youtube-clevver-smosh-games",
    "https://en.wikipedia.org/wiki/Defy_Media"
   ],
-  "verified": true
+  "verified": true,
+  "investors": [],
+  "why_now": "Youth audiences now follow individual creators directly, who earn from brand deals and their own products.",
+  "successors": []
  },
  {
   "name": "Wimdu",
@@ -3476,7 +3479,15 @@
   "sources": [
    "https://techcrunch.com/2018/09/27/wimdu-rocket-internets-airbnb-clone-to-shut-down-this-year-facing-significant-business-challenges/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [
+   "Rocket Internet",
+   "Kinnevik"
+  ],
+  "why_now": "Holiday rentals are dominated by a few global platforms; new players win on a niche like long stays or one region.",
+  "successors": [
+   "Airbnb: built trust with reviews and payments before expanding fast"
+  ]
  },
  {
   "name": "Yogome",
@@ -3494,7 +3505,12 @@
   "sources": [
    "https://www.edsurge.com/news/2018-10-24-months-after-raising-27m-education-startup-yogome-shuts-down-amid-fraud-allegations"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Kids' learning apps reach families through schools and big platforms, often free with a paid upgrade.",
+  "successors": [
+   "Khan Academy Kids: free learning games backed by a nonprofit"
+  ]
  },
  {
   "name": "Chef'd",
@@ -3513,7 +3529,12 @@
   "sources": [
    "https://www.businessinsider.com/chefd-shuts-down-2018-7"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Meal kits only work at very large scale with tight logistics, or sold in grocery stores.",
+  "successors": [
+   "HelloFresh: meal kits at huge scale with its own logistics"
+  ]
  },
  {
   "name": "Bluesmart",
@@ -3537,6 +3558,11 @@
    "Tomi Pierucci",
    "Diego Saez-Gil",
    "Alejo Verlini"
+  ],
+  "investors": [],
+  "why_now": "Airline rules now require removable batteries, and luggage brands build that in from the start.",
+  "successors": [
+   "Away: suitcases with removable charging batteries"
   ]
  },
  {
@@ -3555,7 +3581,16 @@
   "sources": [
    "https://investors.etsy.com/news-events/press-releases/detail/136/etsy-to-expand-its-community-across-central-europe"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Claudia Helming",
+   "Michael Pütz"
+  ],
+  "investors": [],
+  "why_now": "Handmade marketplaces depend on network effects; sellers go where the biggest audience is.",
+  "successors": [
+   "Etsy: took in DaWanda's sellers when it closed"
+  ]
  },
  {
   "name": "Fieldbook",
@@ -3574,7 +3609,15 @@
   "sources": [
    "https://medium.com/the-fieldbook-blog/fieldbook-is-shutting-down-db4d2b3eec2d"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Jason Crawford"
+  ],
+  "investors": [],
+  "why_now": "Spreadsheet-database tools became a big market; the winner had templates, integrations and heavy marketing.",
+  "successors": [
+   "Airtable: spreadsheet-database hybrid with templates and integrations"
+  ]
  },
  {
   "name": "Kuvée",
@@ -3593,7 +3636,12 @@
   "sources": [
    "http://www.businessinsider.com/kuvee-touchscreen-keurig-for-wine-bottle-startup-shutting-down-email-2018-3"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Wine preservation sells when it works with any bottle instead of locking buyers into special ones.",
+  "successors": [
+   "Coravin: wine preservation that works with any bottle"
+  ]
  },
  {
   "name": "Chorus",
@@ -3611,7 +3659,15 @@
   "sources": [
    "http://www.businessinsider.com/dick-costolo-explains-shut-down-fitness-startup-chorus-2018-2"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Dick Costolo"
+  ],
+  "investors": [],
+  "why_now": "Fitness accountability works best built on top of tracking people already do.",
+  "successors": [
+   "Strava: social features built on runs and rides people already track"
+  ]
  },
  {
   "name": "Baroo",
@@ -3630,7 +3686,12 @@
   "sources": [
    "https://www.americaninno.com/boston/inno-news-boston/pet-care-startup-baroo-shuts-down-as-competitors-raise-hundreds-of-millions/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Pet care works as a marketplace of independent sitters rather than staff in each building.",
+  "successors": [
+   "Rover: marketplace of independent pet sitters and walkers"
+  ]
  },
  {
   "name": "Vidme",
@@ -3649,7 +3710,12 @@
   "sources": [
    "https://medium.com/vidme/goodbye-for-now-120b40becafa"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Creator-owned video platforms survive with paid subscriptions instead of competing with YouTube on ads.",
+  "successors": [
+   "Nebula: creator-owned video platform funded by subscriptions"
+  ]
  },
  {
   "name": "Pearl Automation",
@@ -3674,7 +3740,10 @@
    "Bryson Gardner",
    "Joseph Fisher",
    "Brian Sander"
-  ]
+  ],
+  "investors": [],
+  "why_now": "Backup cameras became standard in new cars, so add-on cameras compete only on low price.",
+  "successors": []
  },
  {
   "name": "Doorman",
@@ -3697,6 +3766,11 @@
   "founders": [
    "Zander Adell",
    "Kapil Israni"
+  ],
+  "investors": [],
+  "why_now": "Missed deliveries are now solved by lockers, pickup points and carriers' own evening slots.",
+  "successors": [
+   "Amazon Lockers: secure pickup points for missed parcels"
   ]
  },
  {
@@ -3721,6 +3795,11 @@
   "founders": [
    "Alexander Zacke",
    "Susanne Zacke"
+  ],
+  "investors": [],
+  "why_now": "Online auctions grow with expert-checked items and low costs, not expensive live studios.",
+  "successors": [
+   "Catawiki: weekly online auctions curated by experts"
   ]
  },
  {
@@ -3740,7 +3819,15 @@
   "sources": [
    "https://thenextweb.com/insider/2017/05/24/imzy-nicer-reddit-shutting/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Dan McComas"
+  ],
+  "investors": [],
+  "why_now": "Community platforms win by giving moderators strong tools and letting communities own their space.",
+  "successors": [
+   "Discord: community servers run by their own moderators"
+  ]
  },
  {
   "name": "BTCJam",
@@ -3762,7 +3849,10 @@
   "verified": true,
   "founders": [
    "Celso Pitta"
-  ]
+  ],
+  "investors": [],
+  "why_now": "Crypto lending now runs on-chain with collateral, which avoids trusting borrowers' identities.",
+  "successors": []
  },
  {
   "name": "Guvera",
@@ -3781,7 +3871,10 @@
   "sources": [
    "https://web.archive.org/web/20210804202358/https://www.businessinsider.com.au/australian-streaming-startup-guvera-has-shut-down-after-taking-185-million-from-investors-2017-5"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Ad-funded music only works as a free tier that pushes people toward paid plans.",
+  "successors": []
  },
  {
   "name": "Plastc",
@@ -3800,7 +3893,12 @@
   "sources": [
    "https://bwdisrupt.businessworld.in/article/Fintech-Plastc-Shuts-Down-After-Cancelling-All-80-000-Pre-Orders/01-05-2017"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Phones already store all your cards, so a separate smart card has little reason to exist.",
+  "successors": [
+   "Apple Pay and Google Wallet: all your cards in the phone you already carry"
+  ]
  },
  {
   "name": "App.net",
@@ -3818,7 +3916,15 @@
   "sources": [
    "https://web.archive.org/web/20170304171621/http://blog.app.net/2017/01/12/app-net-is-shutting-down/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Dalton Caldwell"
+  ],
+  "investors": [],
+  "why_now": "People leaving big social apps now join open networks they can move between.",
+  "successors": [
+   "Bluesky and Mastodon: open alternatives to Twitter/X"
+  ]
  },
  {
   "name": "ChangeTip",
@@ -3836,7 +3942,13 @@
   "sources": [
    "https://www.reddit.com/r/changetip/comments/5dn3rc/changetip_shutting_down/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Nick Sullivan"
+  ],
+  "investors": [],
+  "why_now": "Instant low-fee payments make small tips practical inside apps people already use.",
+  "successors": []
  },
  {
   "name": "VidAngel",
