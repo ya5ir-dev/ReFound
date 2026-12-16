@@ -10,7 +10,7 @@ const FILE = "data/startups.json";
 const data = JSON.parse(readFileSync(FILE, "utf8")) as Rec[];
 
 const API = "https://en.wikipedia.org/w/api.php";
-const UA = "StartupGraveyard-factcheck/1.0 (open-source research script)";
+const UA = "ReFound-factcheck/1.0 (open-source research script)";
 
 /** Fetches lead-section wikitext for up to 50 titles; returns a map from each asked title to its text. */
 async function lead(titles: string[]) {
