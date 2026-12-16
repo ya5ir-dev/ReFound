@@ -8482,5 +8482,191 @@
    "https://stiennon.substack.com/p/when-security-vendors-fail"
   ],
   "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [
+   "Darktrace: machine-learning network detection"
+  ],
+  "name": "Damballa",
+  "founded_year": 2006,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Cybersecurity",
+  "funding_usd": 60000000,
+  "what_it_did": "Used machine learning on network traffic to spot infected computers talking to attackers.",
+  "why_it_failed": "Damballa was early: customers needed a lot of education before they saw the value of machine-learning detection. It missed revenue targets, former staff blamed weak leadership, and the board reportedly turned down large buyout offers. Investors stopped funding it, and it was sold in 2016 for under $10M after raising about $60M.",
+  "reasons": [
+   "bad-timing",
+   "team-conflict",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Being first means paying to teach the market. Take a good offer, or sell a simpler product that needs less explaining.",
+  "why_now": "Buyers now expect machine learning in security tools, so the education cost Damballa paid is gone.",
+  "sources": [
+   "http://securityweek.com/damballa-vanishes-fire-sale-core-security",
+   "https://www.bizjournals.com/atlanta/news/2016/07/21/atlantas-damballa-sold-for-nearly-9-million.html"
+  ],
+  "verified": false
+ },
+ {
+  "founders": [
+   "Vijay Pandurangan",
+   "Evan Jones",
+   "Adam Hilss"
+  ],
+  "investors": [
+   "Google Ventures",
+   "Matrix Partners"
+  ],
+  "successors": [
+   "1Password and Bitwarden: team password managers"
+  ],
+  "name": "Mitro",
+  "founded_year": 2012,
+  "shutdown_year": 2015,
+  "country": "USA",
+  "industry": "Cybersecurity",
+  "funding_usd": 1200000,
+  "what_it_did": "Password manager that let teams share logins safely, with encryption done on the user's device.",
+  "why_it_failed": "Twitter hired the team in 2014. They open-sourced the code and kept the service running in their spare time with their own money, but nobody took it over. In 2015 they said the cost and work were too much for a service people relied on for security, and shut it down.",
+  "reasons": [
+   "acquired-and-shut",
+   "no-market-need"
+  ],
+  "opportunity": "Password sharing for small teams is a real need, but a security service needs full-time owners.",
+  "why_now": "Passkeys are replacing passwords, and small teams still need a simple way to share access.",
+  "sources": [
+   "https://venturebeat.com/business/twitter-will-shut-down-password-manager-mitro-on-aug-31-after-buying-it-last-year",
+   "https://www.mitro.co/shutdown.html"
+  ],
+  "verified": false
+ },
+ {
+  "founders": [
+   "Adam Ghetti"
+  ],
+  "investors": [
+   "Kleiner Perkins",
+   "GV",
+   "JPMorgan Chase"
+  ],
+  "successors": [],
+  "name": "Ionic Security",
+  "founded_year": 2011,
+  "shutdown_year": 2021,
+  "country": "USA",
+  "industry": "Cybersecurity",
+  "funding_usd": 187000000,
+  "what_it_did": "Encryption and access-control platform that protected sensitive data across a company's apps.",
+  "why_it_failed": "Ionic raised close to $190M from big names and sold a complex platform mainly to large enterprises, banks and governments. In 2021 Twilio bought it for about $30M in cash and stopped taking new customers for the standalone product.",
+  "reasons": [
+   "acquired-and-shut"
+  ],
+  "opportunity": "Data encryption sells better as a simple feature developers can add than as a big platform for a few large buyers.",
+  "why_now": "Privacy laws keep spreading, and developers expect encryption as a simple API.",
+  "sources": [
+   "https://twilio.com/blog/company/news/twilio-acquires-ionic-security",
+   "https://www.edgechat.ai/ionic-security"
+  ],
+  "verified": false
+ },
+ {
+  "founders": [
+   "Eran Fine"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "NanoLock Security",
+  "founded_year": 2017,
+  "shutdown_year": 2025,
+  "country": "Israel",
+  "industry": "Cybersecurity",
+  "funding_usd": 27000000,
+  "what_it_did": "Protected industrial controllers in factories, ports and hospitals from unauthorised changes.",
+  "why_it_failed": "Industrial customers take a long time to buy, and building the needed features was hard. The war in Israel hit its customers and cash flow, and in February 2025 it stopped operating and asked a court to appoint a trustee to sell its assets.",
+  "reasons": [
+   "ran-out-of-cash",
+   "product-flaws"
+  ],
+  "opportunity": "Industrial security has long sales cycles; plan funding for years of pilots, or sell through equipment makers.",
+  "why_now": "Attacks on factories and utilities keep growing, and new rules push operators to secure old equipment.",
+  "sources": [
+   "http://www.calcalistech.com/ctechnews/article/rjgagxmkyl"
+  ],
+  "verified": false
+ },
+ {
+  "founders": [
+   "Yuval Diskin"
+  ],
+  "investors": [
+   "Jerusalem Venture Partners"
+  ],
+  "successors": [],
+  "name": "Opora",
+  "founded_year": 2020,
+  "shutdown_year": 2023,
+  "country": "Israel",
+  "industry": "Cybersecurity",
+  "funding_usd": 10000000,
+  "what_it_did": "Tried to spot cyberattacks before they happened by tracking attackers' behaviour outside the target's network.",
+  "why_it_failed": "Founded by a former head of Israel's security agency, Opora ran pilots with customers, but its technology never became a commercial product. With funding markets weak, it laid off most staff in 2023 and tried to sell its technology.",
+  "reasons": [
+   "product-flaws",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Impressive research must become a product a customer can buy and use without the founders.",
+  "why_now": "Security teams want fewer, clearer alerts, so early warnings must be precise to be worth buying.",
+  "sources": [
+   "https://www.calcalistech.com/ctechnews/article/r1dkh001wn"
+  ],
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [],
+  "name": "CloudNordic",
+  "founded_year": 2007,
+  "shutdown_year": 2023,
+  "country": "Denmark",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "Cloud hosting provider for websites and email.",
+  "why_it_failed": "In August 2023 a ransomware attack wiped its systems and backups, and most customers lost all their data. CloudNordic could not and would not pay the ransom, and closed after nearly two decades.",
+  "reasons": [
+   "product-flaws"
+  ],
+  "opportunity": "Offline or locked backups that ransomware can't reach are a must; checking and testing them is a service small hosts need.",
+  "why_now": "Ransomware gangs now target backups first, and immutable backup storage is cheap and widely available.",
+  "sources": [
+   "https://techcrunch.com/2023/12/30/remembering-the-startups-we-lost-in-2023"
+  ],
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [],
+  "name": "Deeplight Systems",
+  "founded_year": 2017,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Cybersecurity",
+  "funding_usd": null,
+  "what_it_did": "Network and device security for Internet-of-Things makers and small businesses in Wisconsin.",
+  "why_it_failed": "After interviewing 75 companies, the founders saw that small businesses had almost no affordable security options. But they could not make a price that worked: it needed a huge number of small customers and sales skills they lacked, and early funding never came. They shut down in 2019.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Small businesses need security, but selling to them one by one is too costly. Reach them through banks, insurers, internet providers or IT shops.",
+  "why_now": "Cyber insurers now require basic security from small firms, creating a ready sales channel.",
+  "sources": [
+   "https://biztimes.com/local-cybersecurity-startup-shutting-down"
+  ],
+  "verified": false
  }
 ]
