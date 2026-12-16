@@ -1410,7 +1410,8 @@
   "why_now": "Prepared-meal companies now ship from central kitchens or use existing restaurants rather than cooking and delivering on demand.",
   "successors": [
    "CookUnity: marketplace of chef-made prepared meals"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Beepi",
@@ -2182,7 +2183,8 @@
   "why_now": "Home-services marketplaces in India succeed by training pros and owning service quality.",
   "successors": [
    "Urban Company: trained, rated professionals with fixed prices"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Rdio",
@@ -2263,7 +2265,8 @@
   "why_now": "Pet telehealth now sells mainly as a cheap add-on to pet insurance or pet-food subscriptions.",
   "successors": [
    "Pawp: pet telehealth bundled with an emergency fund"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Cana",
@@ -2288,7 +2291,8 @@
    "The Production Board"
   ],
   "why_now": "Beverage tech sells best to offices and cafés that pour many drinks a day, not to homes.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Food Rocket",
@@ -2312,7 +2316,8 @@
   "why_now": "Ultrafast grocery delivery in the US survives only with owned inventory and large baskets.",
   "successors": [
    "Gopuff: owns its micro-warehouses and earns retail margin"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "CommonBond",
@@ -2393,7 +2398,8 @@
   "why_now": "Shared scooters work for operators with durable hardware and city contracts.",
   "successors": [
    "Lime: tougher scooters and city permits, reached profitability"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Airlift",
@@ -2415,7 +2421,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Quick commerce in emerging markets needs a path to profit before funding runs out.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Fast",
@@ -2469,7 +2476,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Hotels still want to outsource room service, but kitchens must be shared across many hotels to make money.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Udayy",
@@ -2517,7 +2525,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Extracurricular classes for kids are moving back offline; online versions need very low acquisition cost.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Lido Learning",
@@ -2569,7 +2578,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Cohort courses sell when tied to jobs or employer-paid training.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "WanderJaunt",
@@ -2591,7 +2601,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Short-term rental management is a service business: profitable at small scale, hard to scale fast with leases.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Zero Grocery",
@@ -2638,7 +2649,8 @@
   "verified": false,
   "investors": [],
   "why_now": "15-minute delivery in New York only survived for players who merged into larger networks.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "1520",
@@ -2660,7 +2672,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Instant grocery delivery in the US needs scale or a partnership with an existing retailer.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Munchies",
@@ -2682,7 +2695,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Quick commerce in Pakistan needs strong unit economics before expanding to new cities.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Kune",
@@ -2704,7 +2718,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Affordable meals in African cities can work through kiosks and partner kitchens rather than central cooking plus delivery.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "YCloset",
@@ -2726,7 +2741,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Fashion rental works best for special occasions and resale, where each item earns more per use.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Katerra",
@@ -2803,7 +2819,8 @@
   "verified": false,
   "investors": [],
   "why_now": "High-yield savings are now offered openly by licensed banks, so fintech apps compete on product, not on rates they can't sustain.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Xinja",
@@ -2882,7 +2899,8 @@
   "why_now": "Comparison sites in Asia grow when they earn commission on actual sales, not just clicks.",
   "successors": [
    "MoneyHero: comparison site in Asia that went public in 2023"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Quantopian",
@@ -2939,7 +2957,8 @@
   "why_now": "Co-living survives as a management service for property owners, not as a business that signs leases.",
   "successors": [
    "Common: co-living run as a management service for property owners"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Atrium",
@@ -3022,7 +3041,8 @@
   "why_now": "Ultra-cheap online shopping works when goods ship straight from factories in huge volume.",
   "successors": [
    "Temu: ultra-cheap goods shipped direct from manufacturers"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "The Outline",
@@ -3068,7 +3088,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Apartment-hotels survive with flexible revenue-share deals with landlords instead of fixed leases.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "VICIS",
@@ -3150,7 +3171,8 @@
   "why_now": "Fitness meal companies now ship nationally from central kitchens instead of delivering locally.",
   "successors": [
    "Factor: prepared meals shipped nationally from central kitchens"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Inboard Technology",
@@ -3172,7 +3194,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Electric boards and scooters are cheap commodities now; brands win on service and repairs.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "8tracks",
@@ -3438,7 +3461,8 @@
   "verified": true,
   "investors": [],
   "why_now": "Electric off-road bikes are now made by large makers with dealer networks.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Defy Media",
@@ -3460,7 +3484,8 @@
   "verified": true,
   "investors": [],
   "why_now": "Youth audiences now follow individual creators directly, who earn from brand deals and their own products.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Wimdu",
@@ -3487,7 +3512,8 @@
   "why_now": "Holiday rentals are dominated by a few global platforms; new players win on a niche like long stays or one region.",
   "successors": [
    "Airbnb: built trust with reviews and payments before expanding fast"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Yogome",
@@ -3510,7 +3536,8 @@
   "why_now": "Kids' learning apps reach families through schools and big platforms, often free with a paid upgrade.",
   "successors": [
    "Khan Academy Kids: free learning games backed by a nonprofit"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Chef'd",
@@ -3534,7 +3561,8 @@
   "why_now": "Meal kits only work at very large scale with tight logistics, or sold in grocery stores.",
   "successors": [
    "HelloFresh: meal kits at huge scale with its own logistics"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Bluesmart",
@@ -3641,7 +3669,8 @@
   "why_now": "Wine preservation sells when it works with any bottle instead of locking buyers into special ones.",
   "successors": [
    "Coravin: wine preservation that works with any bottle"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Chorus",
@@ -3691,7 +3720,8 @@
   "why_now": "Pet care works as a marketplace of independent sitters rather than staff in each building.",
   "successors": [
    "Rover: marketplace of independent pet sitters and walkers"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Vidme",
@@ -3715,7 +3745,8 @@
   "why_now": "Creator-owned video platforms survive with paid subscriptions instead of competing with YouTube on ads.",
   "successors": [
    "Nebula: creator-owned video platform funded by subscriptions"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Pearl Automation",
@@ -3874,7 +3905,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Ad-funded music only works as a free tier that pushes people toward paid plans.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Plastc",
@@ -3898,7 +3930,8 @@
   "why_now": "Phones already store all your cards, so a separate smart card has little reason to exist.",
   "successors": [
    "Apple Pay and Google Wallet: all your cards in the phone you already carry"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "App.net",
@@ -3997,7 +4030,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Private chef bookings work as a premium, occasional service rather than everyday dinners.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "BlackJet",
@@ -4020,7 +4054,8 @@
   "why_now": "Semi-private jet flights on fixed routes from private terminals fill planes reliably.",
   "successors": [
    "JSX: semi-private flights on fixed routes from private terminals"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Dinner Lab",
@@ -4041,7 +4076,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Pop-up dining works as ticketed events sold through existing booking platforms.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Shuddle",
@@ -4064,7 +4100,8 @@
   "why_now": "Kids' transport sells to school districts that need to fill driver shortages.",
   "successors": [
    "HopSkipDrive: kids' rides sold to school districts"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Leap Transit",
@@ -4088,7 +4125,8 @@
   "why_now": "Private shuttles work best as software and services for cities and employers.",
   "successors": [
    "Via: on-demand shuttle software sold to cities and transit agencies"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Prismatic",
@@ -4110,7 +4148,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Personalised feeds are now built into big platforms; standalone readers win on a niche.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Wyre",
@@ -4160,7 +4199,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Fractional ownership is shifting to assets with steady value, like art and real estate.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Formfunction",
@@ -4181,7 +4221,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Digital art sales now rely on artists' own audiences more than on NFT marketplaces.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Nuri",
@@ -4255,7 +4296,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Green investing is now offered as an option inside big investing platforms.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "WingoCard",
@@ -4276,7 +4318,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Teen money apps win through parent-paid plans and partnerships with banks.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Gavelytics",
@@ -4300,7 +4343,8 @@
   "why_now": "Legal analytics sells best bundled into the research tools lawyers already pay for.",
   "successors": [
    "Lex Machina: litigation analytics bundled with LexisNexis"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Chisel AI",
@@ -4321,7 +4365,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Large language models now read insurance documents well, making this cheaper to build.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "OnwardMobility",
@@ -4343,7 +4388,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Physical-keyboard phones remain a small niche served by small makers.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Brideside",
@@ -4367,7 +4413,8 @@
   "why_now": "Bridesmaid dresses sell online when made to order with free samples.",
   "successors": [
    "Azazie: made-to-order bridesmaid dresses sold online"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Trover",
@@ -4388,7 +4435,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Travel inspiration now comes from short video and maps apps.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Rubica",
@@ -4409,7 +4457,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Consumer security sells through bundles with phone carriers, banks or insurers.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Sorabel",
@@ -4431,7 +4480,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Online fashion in Indonesia now sells mainly through big marketplaces and live shopping.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Vaniday",
@@ -4455,7 +4505,8 @@
   "why_now": "Salon booking works when the software is free and paid for by payment fees.",
   "successors": [
    "Fresha: free salon booking software paid for by payment fees"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Quixey",
@@ -4565,7 +4616,8 @@
   "why_now": "Commission-free trading is now standard, so brokers make money from interest and premium plans.",
   "successors": [
    "Robinhood: commission-free trading for everyone"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "ChaCha",
@@ -4613,7 +4665,8 @@
   "why_now": "Photo storage is a commodity; niche apps win on family sharing or privacy.",
   "successors": [
    "Google Photos: free storage with automatic curation"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Electroloom",
@@ -4634,7 +4687,8 @@
   "verified": false,
   "investors": [],
   "why_now": "3D-printed textiles are progressing in labs; consumer products are still far off.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "HealthSpot",
@@ -4658,7 +4712,8 @@
   "why_now": "Phones replaced the kiosk; telehealth now happens from home.",
   "successors": [
    "Teladoc: telehealth visits from your own phone"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Flytenow",
@@ -4709,7 +4764,8 @@
   "why_now": "Construction materials sell online as B2B supply with credit and their own brands.",
   "successors": [
    "Infra.Market: B2B building-materials supplier with its own brands"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "WhatsOnRent",
@@ -4732,7 +4788,8 @@
   "why_now": "Renting works when the company owns and maintains the items, like furniture and appliances.",
   "successors": [
    "Furlenco and Rentomojo: furniture rental from their own inventory"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Gozoomo",
@@ -4756,7 +4813,8 @@
   "why_now": "Used cars sell online when the company inspects and owns the cars and offers a warranty.",
   "successors": [
    "Cars24 and Spinny: inspected used cars with warranties"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "Kaodim",
@@ -4777,7 +4835,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Home services in Southeast Asia now sell through super-apps with built-in payments.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Protonn",
@@ -4798,7 +4857,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Creator tools win when they help creators earn money, not just look professional.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Local Motors",
@@ -4845,7 +4905,8 @@
   "verified": false,
   "investors": [],
   "why_now": "UPI and cheap digital KYC make banking for blue-collar workers far cheaper to offer in India.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "Mastree",
@@ -4866,7 +4927,8 @@
   "verified": false,
   "investors": [],
   "why_now": "Kids' live classes need very low acquisition costs, often through schools.",
-  "successors": []
+  "successors": [],
+  "founders": []
  },
  {
   "name": "KupiVIP",
@@ -4889,7 +4951,8 @@
   "why_now": "Flash sales lost to marketplaces offering full catalogs with fast delivery.",
   "successors": [
    "Wildberries: full-catalog marketplace with its own pickup points"
-  ]
+  ],
+  "founders": []
  },
  {
   "name": "theGlobe.com",
@@ -5756,7 +5819,9 @@
   ],
   "why_now": "Carmakers now sell service subscriptions where pickup and delivery are included.",
   "successors": [],
-  "verified": false
+  "verified": false,
+  "founders": [],
+  "investors": []
  },
  {
   "name": "Powa Technologies",
@@ -5867,7 +5932,9 @@
   ],
   "why_now": "Contract manufacturers now build cars for brands that don't own factories.",
   "successors": [],
-  "verified": false
+  "verified": false,
+  "founders": [],
+  "investors": []
  },
  {
   "name": "Canoo",
@@ -5943,7 +6010,9 @@
   ],
   "why_now": "Battery energy density keeps improving, which helps short electric flights.",
   "successors": [],
-  "verified": false
+  "verified": false,
+  "founders": [],
+  "investors": []
  },
  {
   "name": "Cruise",
@@ -6031,6 +6100,271 @@
    "Richard Tom"
   ],
   "investors": [],
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [],
+  "name": "Synapse",
+  "founded_year": 2014,
+  "shutdown_year": 2024,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Banking-as-a-service middleware connecting fintech apps to partner banks.",
+  "why_it_failed": "Its records of who owned which money did not match the banks' records. When it went bankrupt in 2024, many customers of apps built on it had their savings frozen, and tens of millions of dollars could not be accounted for.",
+  "reasons": [
+   "product-flaws",
+   "regulation-legal",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Fintech infrastructure must treat the ledger as the product: real-time reconciliation with the bank, audited.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Synapse_Financial_Technologies"
+  ],
+  "why_now": "Regulators now push banks to check their fintech partners' records closely, rewarding careful providers.",
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [
+   "Adyen: fast-growing payment processor with transparent accounts"
+  ],
+  "name": "Wirecard",
+  "founded_year": 1999,
+  "shutdown_year": 2020,
+  "country": "Germany",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Payment processor that became one of Germany's most valuable tech companies.",
+  "why_it_failed": "About €1.9B of cash on its balance sheet turned out not to exist. Journalists had raised warnings for years. Once auditors confirmed the hole in 2020, it became insolvent within days and executives faced criminal charges.",
+  "reasons": [
+   "fraud"
+  ],
+  "opportunity": "Merchant payments are a huge market; trust comes from audited, boring, transparent accounts.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wirecard"
+  ],
+  "why_now": "Regulators and investors now scrutinise payment companies' cash far more closely.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Lex Greensill"
+  ],
+  "investors": [
+   "SoftBank Vision Fund",
+   "General Atlantic"
+  ],
+  "successors": [],
+  "name": "Greensill Capital",
+  "founded_year": 2011,
+  "shutdown_year": 2021,
+  "country": "UK",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Supply-chain finance: paid suppliers early and was repaid later by big buyers.",
+  "why_it_failed": "It lent heavily to a small group of related companies and packaged the loans into investment funds. When its insurer refused to renew credit cover in 2021, the funds froze and Greensill collapsed.",
+  "reasons": [
+   "scaled-too-fast",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Supply-chain finance is useful when risk is spread across many buyers and fully disclosed to investors.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greensill_Capital"
+  ],
+  "why_now": "Invoice data from accounting software makes lending to small suppliers easier to price.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Shamir Karkal",
+   "Alex Payne",
+   "Joshua Reich"
+  ],
+  "investors": [],
+  "successors": [
+   "Chime: neobank earning from card fees at large scale",
+   "Monzo: UK neobank that got its own banking licence"
+  ],
+  "name": "Simple",
+  "founded_year": 2009,
+  "shutdown_year": 2021,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "One of the first neobanks: a well-designed banking app with budgeting built in.",
+  "why_it_failed": "Customers loved it, but as a front end on partner banks it earned little. BBVA bought it in 2014; when PNC bought BBVA's US arm in 2021, it shut Simple down.",
+  "reasons": [
+   "acquired-and-shut"
+  ],
+  "opportunity": "Great banking design still wins; owning the bank charter or a strong revenue line keeps it alive.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simple_(bank)"
+  ],
+  "why_now": "Neobanks like Chime and Monzo grew large by earning money from card fees and lending.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Jed McCaleb"
+  ],
+  "investors": [],
+  "successors": [
+   "Coinbase: regulated exchange with audited accounts"
+  ],
+  "name": "Mt. Gox",
+  "founded_year": 2010,
+  "shutdown_year": 2014,
+  "country": "Japan",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Bitcoin exchange that handled most of the world's bitcoin trading by 2013.",
+  "why_it_failed": "Weak security and poor record-keeping let about 850,000 bitcoins disappear over years of hacks. It stopped withdrawals and went bankrupt in 2014; its CEO was later convicted of manipulating data.",
+  "reasons": [
+   "product-flaws",
+   "fraud"
+  ],
+  "opportunity": "Crypto custody is a business of security and audits; proof of reserves builds trust.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mt._Gox"
+  ],
+  "why_now": "Regulated custodians and proof-of-reserves tools now exist for exchanges.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Do Kwon",
+   "Daniel Shin"
+  ],
+  "investors": [],
+  "successors": [
+   "USDC: stablecoin backed by cash and short-term bonds, with regular attestations"
+  ],
+  "name": "Terraform Labs",
+  "founded_year": 2018,
+  "shutdown_year": 2024,
+  "country": "Singapore",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Built the Terra blockchain and the TerraUSD algorithmic stablecoin.",
+  "why_it_failed": "TerraUSD held its dollar peg only through an algorithm and a high-yield lending program. In May 2022 it lost its peg and roughly $40B in value collapsed within days. US regulators won a fraud case against the company, which wound down in 2024.",
+  "reasons": [
+   "product-flaws",
+   "fraud"
+  ],
+  "opportunity": "Stablecoins succeed when backed by real reserves that are audited regularly.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Terra_(blockchain)"
+  ],
+  "why_now": "New stablecoin rules in the US and EU require full reserves and audits.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Stephen Ehrlich"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Voyager Digital",
+  "founded_year": 2018,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Crypto trading app that paid interest on customers' deposits.",
+  "why_it_failed": "It lent large amounts of customer crypto to the hedge fund Three Arrows Capital, which defaulted in 2022. Voyager froze withdrawals and filed for bankruptcy. Regulators also said it misled customers about deposit insurance.",
+  "reasons": [
+   "ran-out-of-cash",
+   "regulation-legal"
+  ],
+  "opportunity": "Crypto yield products must disclose where money is lent and limit exposure to any one borrower.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Voyager_Digital"
+  ],
+  "why_now": "Regulators now require clear risk disclosures for crypto lending products.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Zac Prince",
+   "Flori Marquez"
+  ],
+  "investors": [
+   "Valar Ventures",
+   "Tiger Global"
+  ],
+  "successors": [],
+  "name": "BlockFi",
+  "founded_year": 2017,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Crypto lender offering interest accounts and loans backed by crypto.",
+  "why_it_failed": "It paid a $100M fine to US regulators in early 2022 over its interest accounts. After the Terra and Three Arrows collapses, FTX bailed it out — then FTX itself collapsed, and BlockFi filed for bankruptcy in November 2022.",
+  "reasons": [
+   "regulation-legal",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Crypto lending needs to work within securities rules and avoid depending on one rescuer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BlockFi"
+  ],
+  "why_now": "Clearer crypto rules make compliant lending products possible.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Su Zhu",
+   "Kyle Davies"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Three Arrows Capital",
+  "founded_year": 2012,
+  "shutdown_year": 2022,
+  "country": "Singapore",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Crypto hedge fund that borrowed heavily from many lenders.",
+  "why_it_failed": "It made large leveraged bets, including on Terra. When Terra collapsed in 2022, it could not repay its loans, and a court ordered it liquidated. Its failure spread to lenders like Voyager and Celsius.",
+  "reasons": [
+   "ran-out-of-cash",
+   "regulation-legal"
+  ],
+  "opportunity": "Lenders need real-time visibility into borrowers' total debts; risk data is a product.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Three_Arrows_Capital"
+  ],
+  "why_now": "On-chain data makes it easier to track a fund's positions and debts.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Gerald Cotten",
+   "Michael Patryn"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "QuadrigaCX",
+  "founded_year": 2013,
+  "shutdown_year": 2019,
+  "country": "Canada",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Canada's largest cryptocurrency exchange.",
+  "why_it_failed": "After its CEO died in 2018, the company said only he could access customers' funds. Investigators later found he had been misusing client money for years. About C$215M was owed to users when it closed in 2019.",
+  "reasons": [
+   "fraud"
+  ],
+  "opportunity": "Exchanges need shared control of keys and independent audits, never one person.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Quadriga_(cryptocurrency_exchange)"
+  ],
+  "why_now": "Multi-party custody tools make one-person control unnecessary.",
   "verified": false
  }
 ]
