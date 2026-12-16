@@ -34,7 +34,13 @@ export function StartupForm({
   if (state?.done) return <p className="rounded-md bg-emerald-50 p-4 text-emerald-900">{state.done}</p>;
 
   // After a failed submit, refill from what the user sent (React resets forms after an action).
-  const v: Record<string, unknown> = state?.values ?? (initial ? { ...initial, sources: initial.sources?.join("\n") } : {});
+  const v: Record<string, unknown> = state?.values ?? (initial ? {
+          ...initial,
+          sources: initial.sources?.join("\n"),
+          successors: initial.successors?.join("\n"),
+          founders: initial.founders?.join(", "),
+          investors: initial.investors?.join(", "),
+        } : {});
   const val = (k: string) => (v[k] == null ? "" : String(v[k]));
   const reasons = Array.isArray(v.reasons) ? (v.reasons as string[]) : [];
 
@@ -103,6 +109,20 @@ export function StartupForm({
       <Field label="Opportunity left behind *" hint="What could a founder try today that avoids this failure?">
         <textarea name="opportunity" required maxLength={1000} rows={3} defaultValue={val("opportunity")} className={input} />
       </Field>
+      <Field label="Why it might work now" hint="What has changed since (cheaper tech, new rules, new habits)?">
+        <textarea name="why_now" maxLength={1000} rows={3} defaultValue={val("why_now")} className={input} />
+      </Field>
+      <Field label="Who later succeeded" hint="One per line, e.g. “Instacart: used gig shoppers instead of warehouses”.">
+        <textarea name="successors" rows={2} defaultValue={val("successors")} className={input} />
+      </Field>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <Field label="Founders" hint="Comma-separated.">
+          <input name="founders" maxLength={1000} defaultValue={val("founders")} className={input} />
+        </Field>
+        <Field label="Main investors" hint="Comma-separated.">
+          <input name="investors" maxLength={1000} defaultValue={val("investors")} className={input} />
+        </Field>
+      </div>
       <Field label="Sources *" hint="One URL per line (news article, founder post-mortem…).">
         <textarea name="sources" required rows={3} defaultValue={val("sources")} className={input} />
       </Field>
