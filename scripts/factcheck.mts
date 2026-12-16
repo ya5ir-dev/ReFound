@@ -15,7 +15,12 @@ const UA = "StartupGraveyard-factcheck/1.0 (open-source research script)";
 /** Fetches lead-section wikitext for up to 50 titles; returns a map from each asked title to its text. */
 async function lead(titles: string[]) {
   const url = `${API}?action=query&format=json&formatversion=2&redirects=1&prop=revisions&rvprop=content&rvslots=main&rvsection=0&titles=${encodeURIComponent(titles.join("|"))}`;
-  const res = await fetch(url, { headers: { "User-Agent": UA } });
+  let res = await fetch(url, { headers: { "User-Agent": UA } });
+  // Wikipedia rate-limits bursts with 429: wait and retry a few times, longer each time.
+  for (let wait = 5; res.status === 429 && wait <= 40; wait *= 2) {
+    await new Promise((r) => setTimeout(r, (Number(res.headers.get("retry-after")) || wait) * 1000));
+    res = await fetch(url, { headers: { "User-Agent": UA } });
+  }
   if (!res.ok) throw new Error(`Wikipedia ${res.status}`);
   const j = await res.json();
   const alias = new Map<string, string>();
