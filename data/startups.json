@@ -8295,5 +8295,192 @@
   ],
   "why_now": "Cities are limiting diesel vans in their centres.",
   "verified": false
+ },
+ {
+  "founders": [
+   "Keith Alexander"
+  ],
+  "investors": [
+   "C5 Capital",
+   "ForgePoint Capital",
+   "Kleiner Perkins"
+  ],
+  "successors": [],
+  "name": "IronNet",
+  "founded_year": 2014,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Cybersecurity",
+  "funding_usd": 400000000,
+  "what_it_did": "Network threat detection for companies and governments, founded by a former NSA director.",
+  "why_it_failed": "IronNet raised over $400M and went public in 2021, but its products did not live up to the hype and big contracts did not arrive. With fewer than 100 corporate customers, delayed government payments and lawsuits, it ran out of money, fired its staff in September 2023 and filed for bankruptcy.",
+  "reasons": [
+   "ran-out-of-cash",
+   "product-flaws",
+   "scaled-too-fast"
+  ],
+  "opportunity": "A famous founder doesn't replace a product that customers can test. Security tools sell when they show clear results in a short trial.",
+  "why_now": "Buyers now expect proof: short trials, measurable detections and simple pricing beat big promises.",
+  "sources": [
+   "https://techcrunch.com/2023/10/02/ironnet-founded-by-former-nsa-director-shuts-down-and-lays-off-staff/",
+   "https://www.reuters.com/legal/litigation/cybersecurity-company-founded-by-ex-nsa-director-files-bankruptcy-2023-10-13"
+  ],
+  "verified": false
+ },
+ {
+  "founders": [
+   "Gidi Cohen"
+  ],
+  "investors": [
+   "CVC Capital Partners",
+   "Pantheon Ventures"
+  ],
+  "successors": [
+   "Tufin: took over Skybox customers"
+  ],
+  "name": "Skybox Security",
+  "founded_year": 2002,
+  "shutdown_year": 2025,
+  "country": "Israel",
+  "industry": "Cybersecurity",
+  "funding_usd": 330000000,
+  "what_it_did": "Software that modelled a company's network to find security gaps and manage firewall rules.",
+  "why_it_failed": "Skybox was a pioneer and earned over half a billion dollars in revenue, but it relied on old products and its move to cloud software never took off. Its customer base shrank, debts grew, and in February 2025 it suddenly shut down, laid off about 300 people and sold its assets to rival Tufin.",
+  "reasons": [
+   "competition",
+   "product-flaws",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Even leaders die if they don't reinvent. Customers stranded by a sudden shutdown need easy migration tools.",
+  "why_now": "Most security tools now run as cloud services, so on-premises products without a cloud version lose customers.",
+  "sources": [
+   "https://www.calcalistech.com/ctechnews/article/skyffsp51g"
+  ],
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [],
+  "name": "Cyren",
+  "founded_year": 1991,
+  "shutdown_year": 2023,
+  "country": "Israel",
+  "industry": "Cybersecurity",
+  "funding_usd": null,
+  "what_it_did": "Email security and threat detection, sold mostly to other security companies to build into their products (formerly Commtouch).",
+  "why_it_failed": "Cyren lost money for years while bigger security firms built their own email protection. It could not raise more capital or find a buyer, so in February 2023 it declared itself insolvent, fired its remaining staff and was liquidated.",
+  "reasons": [
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Selling only through other vendors is risky; they can build it themselves. Own some direct customers.",
+  "why_now": "Phishing is still the top way attackers get in, and AI-written phishing emails are harder to spot.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1084577/000121390023013435/ea174057ex99-1_cyrenltd.htm"
+  ],
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [
+   "Let's Encrypt: free automated certificates"
+  ],
+  "name": "DigiNotar",
+  "founded_year": 1998,
+  "shutdown_year": 2011,
+  "country": "Netherlands",
+  "industry": "Cybersecurity",
+  "funding_usd": null,
+  "what_it_did": "Certificate authority that issued the digital certificates websites use for HTTPS, including for the Dutch government.",
+  "why_it_failed": "In 2011 a hacker broke into its poorly secured servers and issued hundreds of fake certificates, including one for Google that was used to spy on users in Iran. DigiNotar did not report it for weeks. Browsers stopped trusting all its certificates, and it went bankrupt within a month.",
+  "reasons": [
+   "product-flaws",
+   "regulation-legal"
+  ],
+  "opportunity": "For a security company, one hidden breach can end the business. Fast disclosure and basic security hygiene are the product.",
+  "why_now": "Free automated certificates and public certificate logs now make fake certificates easier to catch.",
+  "sources": [
+   "https://blog.mozilla.org/security/2011/09/02/diginotar-removal-follow-up",
+   "https://www.sec.gov/Archives/edgar/data/1044777/000119312511251822/d234320dex991.htm"
+  ],
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [
+   "Let's Encrypt: free automated certificates"
+  ],
+  "name": "StartCom",
+  "founded_year": null,
+  "shutdown_year": 2018,
+  "country": "Israel",
+  "industry": "Cybersecurity",
+  "funding_usd": null,
+  "what_it_did": "Certificate authority known for StartSSL, which gave out free basic HTTPS certificates.",
+  "why_it_failed": "Researchers found serious flaws in how StartCom checked who owned a domain, and it hid that it had been bought by Chinese certificate authority WoSign. Browsers stopped trusting its new certificates in 2016, and it stopped issuing them at the start of 2018.",
+  "reasons": [
+   "product-flaws",
+   "regulation-legal"
+  ],
+  "opportunity": "In trust businesses, hiding things is fatal. Free certificates were a good idea that needed honest, automated checks.",
+  "why_now": "Automated certificate issuing with open standards is now normal and free.",
+  "sources": [
+   "https://blog.mozilla.org/security/2016/10/24/distrusting-new-wosign-and-startcom-certificates",
+   "https://sslmate.com/resources/certificate_authority_failures"
+  ],
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [],
+  "name": "Code Spaces",
+  "founded_year": null,
+  "shutdown_year": 2014,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "Hosting for code and project management, used by hundreds of companies.",
+  "why_it_failed": "In June 2014 an attacker got into its Amazon cloud control panel and tried to extort money. When the company fought back, the attacker deleted its servers, data and most backups in about 12 hours. Code Spaces could not recover or refund customers and shut down.",
+  "reasons": [
+   "product-flaws"
+  ],
+  "opportunity": "Backups kept in the same account as production aren't really backups. Tools that check cloud accounts for this are useful to every startup.",
+  "why_now": "Cloud providers now offer locked, separate-account backups, but small teams still don't set them up.",
+  "sources": [
+   "https://www.computerworld.com/article/1394982/hacker-puts-full-redundancy-code-hosting-firm-out-of-business.html"
+  ],
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [
+   "Oak Investment Partners",
+   "KPMG Capital"
+  ],
+  "successors": [],
+  "name": "Norse Corp",
+  "founded_year": 2011,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Cybersecurity",
+  "funding_usd": 33000000,
+  "what_it_did": "Threat intelligence feeds, famous for its live animated map of cyberattacks.",
+  "why_it_failed": "Norse spent heavily ahead of revenue, sales came in below plan and its next funding round was delayed. After it laid off about 30% of staff in January 2016, customers put orders on hold, the CEO was removed and the company fell apart.",
+  "reasons": [
+   "ran-out-of-cash",
+   "scaled-too-fast",
+   "team-conflict"
+  ],
+  "opportunity": "A flashy demo isn't a product. Threat data sells when it plugs into tools customers already use.",
+  "why_now": "Threat intelligence is now often bundled into security platforms, so standalone feeds need a clear niche.",
+  "sources": [
+   "https://krebsonsecurity.com/2016/01/sources-security-firm-norse-corp-imploding",
+   "https://stiennon.substack.com/p/when-security-vendors-fail"
+  ],
+  "verified": false
  }
 ]
