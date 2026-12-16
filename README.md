@@ -1,4 +1,4 @@
-# Startup Graveyard
+# ReFound
 
 A searchable library of failed startups: what they built, why they died, and the
 **opportunity left behind** for people looking for a startup idea. Visitors can submit
