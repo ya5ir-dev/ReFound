@@ -24,3 +24,10 @@ CREATE TABLE IF NOT EXISTS login_failures (
   at         timestamptz NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS login_failures_ip_at_idx ON login_failures (ip, at);
+
+-- Added later: extra research fields. ADD COLUMN IF NOT EXISTS upgrades existing databases in place.
+ALTER TABLE startups ADD COLUMN IF NOT EXISTS why_now    text;
+ALTER TABLE startups ADD COLUMN IF NOT EXISTS successors text[] NOT NULL DEFAULT '{}';
+ALTER TABLE startups ADD COLUMN IF NOT EXISTS founders   text[] NOT NULL DEFAULT '{}';
+ALTER TABLE startups ADD COLUMN IF NOT EXISTS investors  text[] NOT NULL DEFAULT '{}';
+ALTER TABLE startups ADD COLUMN IF NOT EXISTS verified   boolean NOT NULL DEFAULT false;
