@@ -5757,5 +5757,280 @@
   "why_now": "Carmakers now sell service subscriptions where pickup and delivery are included.",
   "successors": [],
   "verified": false
+ },
+ {
+  "name": "Powa Technologies",
+  "founded_year": 2007,
+  "shutdown_year": 2016,
+  "country": "UK",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Mobile commerce and payment technology for retailers.",
+  "why_it_failed": "It claimed a multi-billion valuation and spent heavily on offices and staff, but brought in little revenue. Products were hard to sell to big retailers. It entered administration in 2016.",
+  "reasons": [
+   "scaled-too-fast",
+   "no-market-need",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Retail payments tech sells when it plugs into the tools shops already use.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Powa_Technologies"
+  ],
+  "why_now": "Payment platforms with easy APIs let small teams build retail tools quickly.",
+  "successors": [
+   "Stripe and Adyen: payment platforms with simple integration"
+  ],
+  "founders": [
+   "Dan Wagner"
+  ],
+  "investors": [
+   "Wellington Management"
+  ],
+  "verified": false
+ },
+ {
+  "name": "Jet.com",
+  "founded_year": 2014,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online store offering lower prices for bigger baskets and slower shipping.",
+  "why_it_failed": "Its discounts cost a lot to keep customers. Walmart bought it for about $3.3B in 2016, mostly for its team, and folded it into Walmart.com in 2020.",
+  "reasons": [
+   "acquired-and-shut",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Price incentives that match the real cost of shipping can still beat flat pricing.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jet.com"
+  ],
+  "why_now": "Shoppers now accept slower delivery for lower prices, as discount apps show.",
+  "successors": [
+   "Walmart.com: used Jet's team to build its own online store"
+  ],
+  "founders": [
+   "Marc Lore",
+   "Nate Faust",
+   "Mike Hanrahan"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Ofo",
+  "founded_year": 2014,
+  "shutdown_year": 2020,
+  "country": "China",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Dockless bike sharing: unlock a yellow bike with your phone and leave it anywhere.",
+  "why_it_failed": "It flooded cities with millions of cheap bikes and charged very little, so it lost money on every ride. Theft and damage were huge. When funding stopped, it could not repay users' deposits and collapsed.",
+  "reasons": [
+   "bad-unit-economics",
+   "scaled-too-fast",
+   "competition"
+  ],
+  "opportunity": "Bike sharing works with durable bikes, city contracts and prices that cover repairs.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ofo_(company)"
+  ],
+  "why_now": "Cities now license a few operators, which limits price wars.",
+  "successors": [
+   "Lime: sturdier vehicles and city permits"
+  ],
+  "founders": [
+   "Dai Wei"
+  ],
+  "investors": [
+   "Alibaba",
+   "Didi Chuxing"
+  ],
+  "verified": false
+ },
+ {
+  "name": "Byton",
+  "founded_year": 2016,
+  "shutdown_year": 2021,
+  "country": "China",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Electric SUV with a dashboard-wide touchscreen, from ex-BMW and Nissan executives.",
+  "why_it_failed": "It showed concept cars but never raised enough to start mass production. Leadership changes and the 2020 pandemic made things worse. It went bankrupt in 2021.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-timing"
+  ],
+  "opportunity": "New carmakers need a factory partner and staged funding before promising a launch date.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Byton_(company)"
+  ],
+  "why_now": "Contract manufacturers now build cars for brands that don't own factories.",
+  "successors": [],
+  "verified": false
+ },
+ {
+  "name": "Canoo",
+  "founded_year": 2017,
+  "shutdown_year": 2025,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Boxy electric vans and pickups built on a 'skateboard' platform.",
+  "why_it_failed": "It went public through a SPAC in 2020 but never reached mass production. Founders and leaders left, and cash ran low. It filed for bankruptcy and liquidated in early 2025.",
+  "reasons": [
+   "ran-out-of-cash",
+   "team-conflict"
+  ],
+  "opportunity": "Electric delivery vans sell when a fleet customer commits before the factory is built.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Canoo"
+  ],
+  "why_now": "Fleet operators keep switching to electric vans as running costs fall.",
+  "successors": [
+   "Rivian: electric vans with Amazon as the anchor customer"
+  ],
+  "founders": [
+   "Stefan Krause",
+   "Ulrich Kranz"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Fisker Inc.",
+  "founded_year": 2016,
+  "shutdown_year": 2024,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Electric SUV maker whose Ocean was built under contract by Magna.",
+  "why_it_failed": "The Ocean launched with software bugs and recalls, and sales were far below plan. It burned cash and filed for bankruptcy in 2024 — Henrik Fisker's second failed car company.",
+  "reasons": [
+   "product-flaws",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Contract manufacturing helps, but the software and service network must be ready at launch.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fisker_Inc."
+  ],
+  "why_now": "EV parts and contract assembly are widely available; software quality is the deciding factor.",
+  "successors": [
+   "Tesla: owns its software and service network"
+  ],
+  "founders": [
+   "Henrik Fisker",
+   "Geeta Gupta-Fisker"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Lilium",
+  "founded_year": 2015,
+  "shutdown_year": 2025,
+  "country": "Germany",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Electric vertical take-off jet for air taxis.",
+  "why_it_failed": "Building and certifying a new kind of aircraft costs billions. Lilium failed to secure government guarantees and went insolvent in late 2024; a rescue deal collapsed and it closed in 2025.",
+  "reasons": [
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Electric aviation may start with simpler aircraft, cargo or short routes that are easier to certify.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lilium_GmbH"
+  ],
+  "why_now": "Battery energy density keeps improving, which helps short electric flights.",
+  "successors": [],
+  "verified": false
+ },
+ {
+  "name": "Cruise",
+  "founded_year": 2013,
+  "shutdown_year": 2024,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Self-driving robotaxi company owned by General Motors.",
+  "why_it_failed": "In 2023 a Cruise car dragged a pedestrian, and the company was criticised for how it disclosed the incident. California suspended its permit. GM stopped funding robotaxis in 2024 and folded the team into its own car programmes.",
+  "reasons": [
+   "regulation-legal",
+   "acquired-and-shut",
+   "product-flaws"
+  ],
+  "opportunity": "Robotaxis need slow, transparent safety work; trust is the product.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cruise_(autonomous_vehicle)"
+  ],
+  "why_now": "Robotaxis now run commercially in a few cities, showing the patient path works.",
+  "successors": [
+   "Waymo: slower expansion with published safety data"
+  ],
+  "founders": [
+   "Kyle Vogt",
+   "Dan Kan"
+  ],
+  "investors": [
+   "General Motors",
+   "SoftBank Vision Fund",
+   "Honda"
+  ],
+  "verified": false
+ },
+ {
+  "name": "Coda Automotive",
+  "founded_year": 2009,
+  "shutdown_year": 2013,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Electric sedan based on a Chinese car body with an American battery.",
+  "why_it_failed": "The car looked dated and cost about $37,000, more than better-known rivals. It sold only around a hundred cars before filing for bankruptcy in 2013.",
+  "reasons": [
+   "product-flaws",
+   "no-market-need"
+  ],
+  "opportunity": "Electric cars sell on design and value, not just on being electric.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coda_Automotive"
+  ],
+  "why_now": "Cheap batteries let small EVs be priced competitively.",
+  "successors": [
+   "BYD: affordable EVs at huge scale"
+  ],
+  "founders": [],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Vessel",
+  "founded_year": 2015,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Paid service giving early access to popular online creators' videos.",
+  "why_it_failed": "Viewers would not pay to see videos a few days early when they would be free on YouTube soon after. Verizon bought it in 2016 and shut it down days later.",
+  "reasons": [
+   "no-market-need",
+   "competition",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Fans pay creators directly for extras and community, not for a short head start.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vessel_(website)"
+  ],
+  "why_now": "Membership tools now let fans support creators directly.",
+  "successors": [
+   "Patreon: fans pay creators directly for extras",
+   "Nebula: creator-owned subscription video"
+  ],
+  "founders": [
+   "Jason Kilar",
+   "Richard Tom"
+  ],
+  "investors": [],
+  "verified": false
  }
 ]
