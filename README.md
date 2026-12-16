@@ -36,3 +36,13 @@ Next.js 16 (App Router) + Postgres (`pg`). Works with any Postgres, including Ne
 Edit `data/startups.json` (same fields as the form; `reasons` must be keys from `lib/reasons.ts`,
 `industry` from `INDUSTRIES`), run `npm test`, then `npm run seed`.
 Write summaries in your own words and always link a source.
+
+Each startup can also have `why_now` (why the idea might work today), `successors`
+(one per line: who later made it work), `founders` and `investors`.
+
+## Fact-check
+`npm run factcheck` compares founding and shutdown years with each startup's English
+Wikipedia infobox. Matching entries get `verified: true` (shown as "Dates checked against
+source"), empty `founders` are filled from the infobox, and mismatches go to
+`data/factcheck-report.json` for a person to review. Some mismatches are on purpose: a
+company that stopped operating in one year may only be legally dissolved years later.
