@@ -1,6 +1,6 @@
 // Usage: npm run factcheck
 // Checks each startup's founding/shutdown years against its English Wikipedia infobox.
-// Sets `verified`, fills empty `founders` from the infobox, adds the Wikipedia URL to sources,
+// Sets `verified` (never clears a manual mark unless Wikipedia disagrees), fills empty `founders` from the infobox, adds the Wikipedia URL to sources,
 // and writes mismatches to data/factcheck-report.json for a human to review.
 import { readFileSync, writeFileSync } from "node:fs";
 import { infobox, names, years } from "./wiki";
@@ -50,7 +50,7 @@ for (let i = 0; i < all.length; i += 50) {
 const report: { name: string; page: string; problem: string }[] = [];
 let verified = 0, foundersFilled = 0, linked = 0;
 for (const r of data) {
-  r.verified = false;
+  r.verified ??= false; // keep marks from manual checks against non-Wikipedia sources
   const fy = r.founded_year as number | null, sy = r.shutdown_year as number | null;
   for (const c of candidates(r)) {
     const p = pages.get(c);
@@ -65,7 +65,10 @@ for (const r of data) {
     const problems = [];
     if (fy && founded.length && !founded.includes(fy)) problems.push(`founded ${fy}, Wikipedia says ${founded.join("/")}`);
     if (sy && ended.length && !ended.includes(sy)) problems.push(`shut down ${sy}, Wikipedia says ${ended.join("/")}`);
-    if (problems.length) report.push({ name: r.name, page: url, problem: problems.join("; ") });
+    if (problems.length) {
+      report.push({ name: r.name, page: url, problem: problems.join("; ") });
+      r.verified = false;
+    }
     else if (fy && founded.includes(fy) && (!sy || ended.includes(sy))) {
       r.verified = true;
       verified++;
