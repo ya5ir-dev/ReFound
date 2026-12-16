@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Wonga",
+  "page": "https://en.wikipedia.org/wiki/Wonga.com",
+  "problem": "shut down 2018, Wikipedia says 2020"
+ },
+ {
+  "name": "Boo.com",
+  "page": "https://en.wikipedia.org/wiki/Boo.com",
+  "problem": "founded 1998, Wikipedia says 1999"
+ },
+ {
+  "name": "eToys.com",
+  "page": "https://en.wikipedia.org/wiki/EToys.com",
+  "problem": "shut down 2001, Wikipedia says 2009"
+ }
+]

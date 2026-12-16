@@ -17,7 +17,8 @@
   "opportunity": "Short-form is huge, but the winners are free, social and creator-driven. Tools that help small creators make serialized short shows, or that let fans share clips, fit how people actually watch.",
   "sources": [
    "https://en.wikipedia.org/wiki/Quibi"
-  ]
+  ],
+  "verified": true
  },
  {
   "name": "Juicero",
@@ -36,6 +37,10 @@
   "opportunity": "People still want easy fresh food at home. Test whether the consumable alone solves the problem before building costly hardware around it.",
   "sources": [
    "https://en.wikipedia.org/wiki/Juicero"
+  ],
+  "verified": true,
+  "founders": [
+   "Doug Evans"
   ]
  },
  {
@@ -56,6 +61,10 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Theranos",
    "https://www.nytimes.com/2018/09/05/health/theranos-shutting-down.html"
+  ],
+  "verified": true,
+  "founders": [
+   "Elizabeth Holmes"
   ]
  },
  {
@@ -75,7 +84,8 @@
   "opportunity": "Online grocery later worked for players that started small, used existing stores or dense cities, and grew only where the numbers worked.",
   "sources": [
    "https://en.wikipedia.org/wiki/Webvan"
-  ]
+  ],
+  "verified": true
  },
  {
   "name": "Pets.com",
@@ -94,7 +104,8 @@
   "opportunity": "Chewy later won this market with subscriptions (autoship), service and scale. Recurring orders can make low-margin delivery work.",
   "sources": [
    "https://en.wikipedia.org/wiki/Pets.com"
-  ]
+  ],
+  "verified": true
  },
  {
   "name": "Kozmo.com",
@@ -113,7 +124,8 @@
   "opportunity": "Quick commerce works only with order sizes, fees and density that cover the courier. Check per-order economics before growth.",
   "sources": [
    "https://en.wikipedia.org/wiki/Kozmo.com"
-  ]
+  ],
+  "verified": true
  },
  {
   "name": "Vine",
@@ -132,7 +144,8 @@
   "opportunity": "Creator platforms live or die on creator income. Paying creators early is a moat; TikTok later proved short video's appeal.",
   "sources": [
    "https://en.wikipedia.org/wiki/Vine_(service)"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Color Labs",
@@ -151,7 +164,8 @@
   "opportunity": "Network products need a plan for the empty-room problem: start with one dense community, like one campus or event.",
   "sources": [
    "https://en.wikipedia.org/wiki/Color_Labs"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Jawbone",
@@ -170,6 +184,11 @@
   "opportunity": "Hardware startups need reliable quality and a niche that big platforms ignore, such as specialist health monitoring.",
   "sources": [
    "https://en.wikipedia.org/wiki/Jawbone_(company)"
+  ],
+  "verified": true,
+  "founders": [
+   "Alexander Asseily",
+   "Hosain Rahman"
   ]
  },
  {
@@ -188,7 +207,8 @@
   "opportunity": "Crowdfunding validates demand cheaply. Long battery life and simple design still attract a loyal niche.",
   "sources": [
    "https://en.wikipedia.org/wiki/Pebble_(watch)"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "MoviePass",
@@ -206,6 +226,11 @@
   "opportunity": "Subscriptions work when the provider controls costs, as theater chains do with their own passes. Partner with the supplier.",
   "sources": [
    "https://en.wikipedia.org/wiki/MoviePass"
+  ],
+  "verified": false,
+  "founders": [
+   "Stacy Spikes",
+   "Hamet Watt"
   ]
  },
  {
@@ -224,8 +249,10 @@
   ],
   "opportunity": "Home services need repeat customers. Recurring plans and fair worker models reduce churn and legal risk.",
   "sources": [
-   "https://web.archive.org/web/20160426222250/http://recode.net/2015/07/17/cleaning-services-startup-homejoy-shuts-down-after-battling-worker-classification-lawsuits/"
-  ]
+   "https://web.archive.org/web/20160426222250/http://recode.net/2015/07/17/cleaning-services-startup-homejoy-shuts-down-after-battling-worker-classification-lawsuits/",
+   "https://en.wikipedia.org/wiki/Homejoy"
+  ],
+  "verified": false
  },
  {
   "name": "Friendster",
@@ -244,6 +271,10 @@
   "opportunity": "Reliability is a feature. Fast, simple community tools for niche groups still win users from bloated platforms.",
   "sources": [
    "https://en.wikipedia.org/wiki/Friendster"
+  ],
+  "verified": true,
+  "founders": [
+   "Jonathan Abrams"
   ]
  },
  {
@@ -263,6 +294,11 @@
   "opportunity": "Prepared-meal businesses need tight demand forecasting to cut waste. Pre-order and subscription models help.",
   "sources": [
    "https://en.wikipedia.org/wiki/Munchery"
+  ],
+  "verified": true,
+  "founders": [
+   "Tri Tran",
+   "Conrad Chu"
   ]
  },
  {
@@ -280,6 +316,11 @@
   "opportunity": "Short-term credit is still needed. Fair, transparent products such as earned-wage access or credit-union partners fit regulators.",
   "sources": [
    "https://en.wikipedia.org/wiki/Wonga.com"
+  ],
+  "verified": false,
+  "founders": [
+   "Errol Damelin",
+   "Jonty Hurwitz"
   ]
  },
  {
@@ -299,7 +340,8 @@
   "opportunity": "Build for your users' actual devices and connections. Launch in one market first.",
   "sources": [
    "https://en.wikipedia.org/wiki/Boo.com"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "eToys.com",
@@ -318,7 +360,8 @@
   "opportunity": "Seasonal businesses need flexible costs: rented logistics and year-round products like subscriptions or educational kits.",
   "sources": [
    "https://en.wikipedia.org/wiki/EToys.com"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Better Place",
@@ -337,6 +380,10 @@
   "opportunity": "Battery swapping later worked for two- and three-wheelers in Asia, where batteries are small and standard.",
   "sources": [
    "https://en.wikipedia.org/wiki/Better_Place_(company)"
+  ],
+  "verified": true,
+  "founders": [
+   "Shai Agassi"
   ]
  },
  {
@@ -356,6 +403,10 @@
   "opportunity": "In commodity markets, bet on cost curves, not on today's prices. Software and services around solar avoid commodity risk.",
   "sources": [
    "https://en.wikipedia.org/wiki/Solyndra"
+  ],
+  "verified": true,
+  "founders": [
+   "Christian Gronet"
   ]
  },
  {
@@ -374,6 +425,11 @@
   "opportunity": "Trust is the product. Exchanges and wallets with provable reserves and segregated customer funds are a real selling point.",
   "sources": [
    "https://en.wikipedia.org/wiki/FTX"
+  ],
+  "verified": true,
+  "founders": [
+   "Sam Bankman-Fried",
+   "Gary Wang"
   ]
  },
  {
@@ -393,6 +449,12 @@
   "opportunity": "Yield products need honest risk disclosure and regulation. Simple, transparent savings tools are a safer path.",
   "sources": [
    "https://en.wikipedia.org/wiki/Celsius_Network"
+  ],
+  "verified": false,
+  "founders": [
+   "Alex Mashinsky",
+   "Daniel Leon",
+   "Nuke Goldstein"
   ]
  },
  {
@@ -411,6 +473,11 @@
   "opportunity": "Event businesses succeed on operations. Tools that help organizers plan logistics are a real need.",
   "sources": [
    "https://en.wikipedia.org/wiki/Fyre_Festival"
+  ],
+  "verified": false,
+  "founders": [
+   "Billy McFarland",
+   "Ja Rule"
   ]
  },
  {
@@ -429,6 +496,10 @@
   "opportunity": "Generic fashion stores struggle against giants. Niche brands and regional or vernacular commerce have room.",
   "sources": [
    "https://en.wikipedia.org/wiki/Jabong.com"
+  ],
+  "verified": false,
+  "founders": [
+   "Manu Kumar Jain"
   ]
  },
  {
@@ -448,7 +519,8 @@
   "opportunity": "In food delivery, winning one city first beats being average in many.",
   "sources": [
    "https://techcrunch.com/2016/05/22/india-based-food-delivery-startup-tinyowl-reportedly-shuts-down-in-all-cities-except-mumbai/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Napster",
@@ -465,7 +537,8 @@
   "opportunity": "Napster proved demand for digital music; Spotify won by licensing it. Find what users clearly want and find a legal model for it.",
   "sources": [
    "https://en.wikipedia.org/wiki/Napster"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Aereo",
@@ -482,7 +555,8 @@
   "opportunity": "Businesses built on legal loopholes are fragile. Licensing deals are slower but last.",
   "sources": [
    "https://en.wikipedia.org/wiki/Aereo"
-  ]
+  ],
+  "verified": true
  },
  {
   "name": "Grooveshark",
@@ -499,7 +573,8 @@
   "opportunity": "Music discovery is still loved; build on licensed catalogs or independent artists.",
   "sources": [
    "https://en.wikipedia.org/wiki/Grooveshark"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Path",
@@ -517,6 +592,12 @@
   "opportunity": "Private sharing with close friends remains popular, now in group chats. Small-group tools still find users.",
   "sources": [
    "https://en.wikipedia.org/wiki/Path_(social_network)"
+  ],
+  "verified": false,
+  "founders": [
+   "Dave Morin",
+   "Shawn Fanning",
+   "Dustin Mierau"
   ]
  },
  {
@@ -535,7 +616,8 @@
   "opportunity": "Local community apps need strong moderation from day one; safety is part of the product.",
   "sources": [
    "https://en.wikipedia.org/wiki/Yik_Yak"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Secret",
@@ -553,7 +635,8 @@
   "opportunity": "Anonymous apps spike and crash. Lasting products give a reason to return beyond novelty.",
   "sources": [
    "https://en.wikipedia.org/wiki/Secret_(app)"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Meerkat",
@@ -571,7 +654,8 @@
   "opportunity": "Building on another company's platform is risky; own your users and distribution.",
   "sources": [
    "https://en.wikipedia.org/wiki/Meerkat_(app)"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Everpix",
@@ -590,7 +674,8 @@
   "sources": [
    "https://techcrunch.com/2013/11/05/everpix-shutting-down/",
    "https://www.theverge.com/2013/11/5/5039216/everpix-life-and-death-inside-the-worlds-best-photo-startup"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Clinkle",
@@ -609,6 +694,10 @@
   "opportunity": "Launching early and learning beats years of secret building.",
   "sources": [
    "https://en.wikipedia.org/wiki/Clinkle"
+  ],
+  "verified": true,
+  "founders": [
+   "Lucas Duplan"
   ]
  },
  {
@@ -628,7 +717,8 @@
   "opportunity": "Companion devices may win in specific niches such as elder care, where they solve one clear problem.",
   "sources": [
    "https://en.wikipedia.org/wiki/Jibo"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Fisker Automotive",
@@ -646,6 +736,11 @@
   "opportunity": "Hardware supply chains need backups for key suppliers.",
   "sources": [
    "https://en.wikipedia.org/wiki/Fisker_Automotive"
+  ],
+  "verified": true,
+  "founders": [
+   "Henrik Fisker",
+   "Bernhard Koehler"
   ]
  },
  {
@@ -665,6 +760,10 @@
   "opportunity": "Electric fleets are real; conversion kits or fleet software have lower capital needs.",
   "sources": [
    "https://en.wikipedia.org/wiki/Arrival_Ltd"
+  ],
+  "verified": true,
+  "founders": [
+   "Denis Sverdlov"
   ]
  },
  {
@@ -684,6 +783,11 @@
   "opportunity": "Infrastructure needs a buyer; secure a government partner before building.",
   "sources": [
    "https://en.wikipedia.org/wiki/Hyperloop_One"
+  ],
+  "verified": true,
+  "founders": [
+   "Brogan BamBrogan",
+   "Shervin Pishevar"
   ]
  },
  {
@@ -702,6 +806,10 @@
   "opportunity": "Telehealth survives with simple, profitable services first: one condition or one niche.",
   "sources": [
    "https://en.wikipedia.org/wiki/Babylon_Health"
+  ],
+  "verified": true,
+  "founders": [
+   "Ali Parsa"
   ]
  },
  {
@@ -719,6 +827,11 @@
   "opportunity": "Audience measurement and honest metrics are a real need for media buyers.",
   "sources": [
    "https://en.wikipedia.org/wiki/Ozy_Media"
+  ],
+  "verified": true,
+  "founders": [
+   "Carlos Watson",
+   "Samir Rao"
   ]
  },
  {
@@ -737,7 +850,8 @@
   "opportunity": "Students still need simple help with aid forms; a truthful product with modest metrics is valuable.",
   "sources": [
    "https://en.wikipedia.org/wiki/Charlie_Javice"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Zilingo",
@@ -756,6 +870,11 @@
   "opportunity": "Small manufacturers still need better software; strong governance builds investor trust.",
   "sources": [
    "https://en.wikipedia.org/wiki/Zilingo"
+  ],
+  "verified": false,
+  "founders": [
+   "Ankiti Bose",
+   "Dhruv Kapoor"
   ]
  },
  {
@@ -775,6 +894,10 @@
   "opportunity": "Truthful demand signals matter. Fleet electrification support services are steadier businesses.",
   "sources": [
    "https://en.wikipedia.org/wiki/Lordstown_Motors"
+  ],
+  "verified": false,
+  "founders": [
+   "Steve Burns"
   ]
  },
  {
@@ -794,6 +917,10 @@
   "opportunity": "Hydrogen and electric trucking need refueling networks; infrastructure may be the better business.",
   "sources": [
    "https://en.wikipedia.org/wiki/Nikola_Corporation"
+  ],
+  "verified": false,
+  "founders": [
+   "Trevor Milton"
   ]
  },
  {
@@ -811,7 +938,14 @@
   ],
   "opportunity": "Laundry works better with route density: apartment buildings, offices or lockers instead of one-off pickups.",
   "sources": [
-   "http://dcinno.streetwise.co/2016/08/30/washio-shuts-down-on-demand-dry-cleaning-service-app/"
+   "http://dcinno.streetwise.co/2016/08/30/washio-shuts-down-on-demand-dry-cleaning-service-app/",
+   "https://en.wikipedia.org/wiki/Washio_(company)"
+  ],
+  "verified": true,
+  "founders": [
+   "Jordan Metzner",
+   "Bob Wall",
+   "Juan Dulanto"
   ]
  },
  {
@@ -830,7 +964,8 @@
   "opportunity": "Owning the kitchen and fleet is costly; virtual brands on existing delivery networks cut risk.",
   "sources": [
    "http://www.pymnts.com/whats-hot-2/2017/sprig-couldnt-cut-it-in-food-delivery-space/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Beepi",
@@ -848,7 +983,8 @@
   "opportunity": "Used car sales are huge; lighter models like inspection-as-a-service for private sellers need less cash.",
   "sources": [
    "https://techcrunch.com/2017/02/16/car-startup-beepi-sold-for-parts-after-potential-exits-to-fair-and-then-dgdg-broke-down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Zume Pizza",
@@ -866,7 +1002,13 @@
   ],
   "opportunity": "Automate tasks that are expensive or dangerous for humans, not cheap ones.",
   "sources": [
-   "https://www.businessinsider.com/robot-pizza-startup-zume-shutting-down-raised-500-million-softban-2023-6"
+   "https://www.businessinsider.com/robot-pizza-startup-zume-shutting-down-raised-500-million-softban-2023-6",
+   "https://en.wikipedia.org/wiki/Zume"
+  ],
+  "verified": true,
+  "founders": [
+   "Alex Garden",
+   "Julia Collins"
   ]
  },
  {
@@ -884,7 +1026,13 @@
   ],
   "opportunity": "Driver assistance and narrow autonomy (yards, mines, warehouses) make money sooner than robotaxis.",
   "sources": [
-   "https://techcrunch.com/2022/10/26/ford-vw-backed-argo-ai-is-shutting-down/"
+   "https://techcrunch.com/2022/10/26/ford-vw-backed-argo-ai-is-shutting-down/",
+   "https://en.wikipedia.org/wiki/Argo_AI"
+  ],
+  "verified": true,
+  "founders": [
+   "Bryan Salesky",
+   "Peter Rander"
   ]
  },
  {
@@ -904,7 +1052,8 @@
   "opportunity": "Drones for delivery and inspection reached customers first; start where rules already allow flight.",
   "sources": [
    "https://www.engadget.com/kittyhawk-is-shutting-down-214542598.html"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Essential Products",
@@ -921,7 +1070,13 @@
   ],
   "opportunity": "Phones are a giants' game; accessories and software for niche users are more open.",
   "sources": [
-   "https://www.theverge.com/2020/2/12/21134985/essential-phone-shutting-down-andy-rubin-startup"
+   "https://www.theverge.com/2020/2/12/21134985/essential-phone-shutting-down-andy-rubin-startup",
+   "https://en.wikipedia.org/wiki/Essential_Products"
+  ],
+  "verified": true,
+  "founders": [
+   "Andy Rubin",
+   "Matt Hershenson"
   ]
  },
  {
@@ -940,7 +1095,8 @@
   "opportunity": "Educational robotics may work better via schools with year-round budgets.",
   "sources": [
    "https://venturebeat.com/2019/04/29/robotics-startup-anki-shuts-down-after-burning-through-almost-200-million/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Starsky Robotics",
@@ -958,7 +1114,8 @@
   "opportunity": "Teleoperation for yards or ports is a near-term business.",
   "sources": [
    "https://medium.com/starsky-robotics-blog/the-end-of-starsky-robotics-acb8a6a8a5f5"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Kite",
@@ -977,7 +1134,8 @@
   "opportunity": "AI coding tools now sell well; target teams or companies who pay, not individual developers.",
   "sources": [
    "https://www.kite.com/blog/product/kite-is-saying-farewell/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Houseparty",
@@ -995,7 +1153,8 @@
   "opportunity": "Pandemic spikes fade; tie social features to a lasting habit like gaming or study.",
   "sources": [
    "https://techcrunch.com/2021/09/09/epic-games-to-shut-down-houseparty-in-october-including-the-video-chat-fortnite-mode-feature/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Periscope",
@@ -1013,7 +1172,8 @@
   "opportunity": "Standalone apps get absorbed when the feature is easy to copy; focus on a specific audience.",
   "sources": [
    "https://periscope.medium.com/farewell-periscope-164db2742b7c"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Doppler Labs",
@@ -1030,7 +1190,14 @@
   ],
   "opportunity": "Hearing tech is now a big market (over-the-counter hearing aids).",
   "sources": [
-   "https://www.forbes.com/sites/amyfeldman/2017/11/01/once-a-unicorn-to-be-smart-earbud-startup-doppler-labs-to-shut-down/"
+   "https://www.forbes.com/sites/amyfeldman/2017/11/01/once-a-unicorn-to-be-smart-earbud-startup-doppler-labs-to-shut-down/",
+   "https://en.wikipedia.org/wiki/Doppler_Labs"
+  ],
+  "verified": true,
+  "founders": [
+   "Noah Kraft",
+   "Fritz Lanman",
+   "Dan Wiggins"
   ]
  },
  {
@@ -1048,8 +1215,10 @@
   ],
   "opportunity": "Sleep health remains big; products tied to medical outcomes like sleep apnea have a clearer reason to pay.",
   "sources": [
-   "https://medium.com/@hello/goodbye-hello-c62ea1f58d13"
-  ]
+   "https://medium.com/@hello/goodbye-hello-c62ea1f58d13",
+   "https://en.wikipedia.org/wiki/Hello_(company)"
+  ],
+  "verified": true
  },
  {
   "name": "Lily Robotics",
@@ -1067,7 +1236,8 @@
   "opportunity": "Preorders are not proof you can build; prototype for manufacturing early.",
   "sources": [
    "https://www.lily.camera/adventure-comes-end/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Skully",
@@ -1085,7 +1255,8 @@
   "opportunity": "Rider safety tech is still wanted; ship small, then add features.",
   "sources": [
    "http://lanesplitter.jalopnik.com/failed-hud-helmet-maker-skully-spent-r-d-money-on-strip-1785093398"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Karhoo",
@@ -1104,7 +1275,8 @@
   "opportunity": "Aggregators need clear cost control; B2B APIs for taxi fleets are leaner.",
   "sources": [
    "https://techcrunch.com/2016/11/08/uber-competitor-karhoo-shuts-down-after-blowing-through-250m/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Coolest Cooler",
@@ -1122,7 +1294,8 @@
   "opportunity": "Price crowdfunded products with real manufacturing costs.",
   "sources": [
    "https://www.theverge.com/2019/12/9/21003445/coolest-cooler-update-business-tariffs-kickstarter"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "uBiome",
@@ -1139,7 +1312,13 @@
   ],
   "opportunity": "Health testing needs clean billing; direct-to-consumer cash pricing avoids insurance risk.",
   "sources": [
-   "https://www.forbes.com/sites/alexknapp/2019/10/02/health-testing-startup-ubiome-files-for-chapter-7-with-plans-to-shut-down"
+   "https://www.forbes.com/sites/alexknapp/2019/10/02/health-testing-startup-ubiome-files-for-chapter-7-with-plans-to-shut-down",
+   "https://en.wikipedia.org/wiki/UBiome"
+  ],
+  "verified": true,
+  "founders": [
+   "Zachary Apte",
+   "Jessica Richman"
   ]
  },
  {
@@ -1157,7 +1336,8 @@
   "opportunity": "Personalized health might work with employers or insurers paying.",
   "sources": [
    "https://www.geekwire.com/2019/scientific-wellness-startup-arivale-closes-abruptly-tragic-end-vision-transform-personal-health/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Stockwell (Bodega)",
@@ -1174,7 +1354,13 @@
   ],
   "opportunity": "Unattended retail in apartments and hospitals with steady traffic.",
   "sources": [
-   "https://techcrunch.com/2020/06/15/stockwell-the-ai-vending-machine-startup-formerly-known-as-bodega-is-shutting-down-july-1/"
+   "https://techcrunch.com/2020/06/15/stockwell-the-ai-vending-machine-startup-formerly-known-as-bodega-is-shutting-down-july-1/",
+   "https://en.wikipedia.org/wiki/Stockwell_(company)"
+  ],
+  "verified": true,
+  "founders": [
+   "Paul McDonald",
+   "Ashwath Rajan"
   ]
  },
  {
@@ -1192,7 +1378,8 @@
   "opportunity": "Daytime use of idle space is still a smart asset-light idea.",
   "sources": [
    "https://www.vox.com/recode/2019/12/12/21012723/wework-spacious-shutting-down-adam-neumann-coworking"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Hipmunk",
@@ -1210,7 +1397,8 @@
   "opportunity": "Niche travel tools such as business travel policy or group travel are less crowded.",
   "sources": [
    "https://techcrunch.com/2020/01/14/four-years-after-being-acquired-hipmunk-is-shutting-down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Juno",
@@ -1229,7 +1417,8 @@
   "opportunity": "Driver-owned cooperatives and specialty rides (medical, kids) avoid head-on competition.",
   "sources": [
    "https://www.prnewswire.com/news-releases/gett-announces-closure-of-juno-and-strategic-partnership-with-lyft-300960004.html"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Chariot",
@@ -1246,8 +1435,10 @@
   ],
   "opportunity": "Employer-paid shuttles give guaranteed riders.",
   "sources": [
-   "https://web.archive.org/web/20190212110627/https://blog.chariot.com/2019/01/10/important-update-from-chariot/"
-  ]
+   "https://web.archive.org/web/20190212110627/https://blog.chariot.com/2019/01/10/important-update-from-chariot/",
+   "https://en.wikipedia.org/wiki/Chariot_(company)"
+  ],
+  "verified": true
  },
  {
   "name": "Stayzilla",
@@ -1265,7 +1456,8 @@
   "opportunity": "Homestays in small towns are growing; local trust and verified hosts matter.",
   "sources": [
    "https://techcrunch.com/2017/02/23/stayzilla-gonezilla/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "PepperTap",
@@ -1283,7 +1475,8 @@
   "opportunity": "Grocery winners later built dark stores with high order density.",
   "sources": [
    "https://yourstory.com/2016/04/peppertap-journey-navneet-singh/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "TaskBob",
@@ -1301,7 +1494,8 @@
   "opportunity": "Quality training of service workers is what made the winner stand out.",
   "sources": [
    "https://web.archive.org/web/20200927164402/http://tech.economictimes.indiatimes.com/news/startups/home-services-startup-taskbob-shuts-shop/56683800"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Rdio",
@@ -1319,7 +1513,8 @@
   "opportunity": "Licensing costs crush generic streaming; niche catalogs like classical or regional music have room.",
   "sources": [
    "http://www.theverge.com/2015/11/17/9750890/rdio-shutdown-pandora"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "IRL",
@@ -1336,7 +1531,8 @@
   "opportunity": "Event planning with friends is still messy; honest growth metrics matter.",
   "sources": [
    "https://techcrunch.com/2023/06/26/irl-shut-down-fake-users/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Fuzzy",
@@ -1353,7 +1549,8 @@
   "opportunity": "Pet owners spend a lot; partnering with existing vets lowers cost.",
   "sources": [
    "https://coverager.com/san-francisco-startup-fuzzy-shuts-down-after-raising-80-million/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Cana",
@@ -1372,7 +1569,8 @@
   "opportunity": "Drink customization sells better in offices and cafes.",
   "sources": [
    "https://thespoon.tech/cana-the-startup-building-a-make-any-drink-beverage-printer-shuts-down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Food Rocket",
@@ -1390,7 +1588,8 @@
   "opportunity": "Fast delivery works only with large baskets or high density.",
   "sources": [
    "https://www.pymnts.com/news/delivery/2023/food-rocket-shuts-down-as-ultrafast-delivery-faces-reckoning/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "CommonBond",
@@ -1407,8 +1606,10 @@
   ],
   "opportunity": "Businesses relying on one government policy need a backup plan.",
   "sources": [
-   "https://www.businessinsider.com/student-loan-startup-commonbond-shutting-down-after-payments-pause-2022-9"
-  ]
+   "https://www.businessinsider.com/student-loan-startup-commonbond-shutting-down-after-payments-pause-2022-9",
+   "https://en.wikipedia.org/wiki/CommonBond"
+  ],
+  "verified": false
  },
  {
   "name": "Modsy",
@@ -1426,7 +1627,8 @@
   "opportunity": "AI room design tools now make this cheaper.",
   "sources": [
    "https://techcrunch.com/2022/07/17/modsy-quietly-shut-down-while-some-customers-were-still-awaiting-refunds/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Bolt Mobility",
@@ -1444,7 +1646,8 @@
   "opportunity": "Scooter sharing needs durable vehicles and city partnerships.",
   "sources": [
    "https://www.morningbrew.com/daily/stories/micromobility-startup-bolt-abruptly-shuts-down"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Airlift",
@@ -1462,7 +1665,8 @@
   "opportunity": "Emerging-market delivery needs careful cost structure.",
   "sources": [
    "https://techcrunch.com/2022/07/12/airlift-shutdown/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Fast",
@@ -1481,7 +1685,8 @@
   "opportunity": "Checkout is crowded; payments for specific verticals have room.",
   "sources": [
    "https://techcrunch.com/2022/04/05/fast-shuts-doors-after-slow-growth-high-burn-precluded-fundraising-options/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Butler Hospitality",
@@ -1499,7 +1704,8 @@
   "opportunity": "B2B food services can spread risk across hotels, hospitals and offices.",
   "sources": [
    "https://techcrunch.com/2022/07/08/butler-shows-hundreds-of-employees-the-door-after-raising-50m-for-room-service-delivery/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Udayy",
@@ -1517,7 +1723,8 @@
   "opportunity": "Hybrid learning tied to schools lasts longer.",
   "sources": [
    "https://economictimes.indiatimes.com/tech/startups/edtech-startup-udayy-shuts-down-lays-off-entire-staff/articleshow/91943698.cms"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Crejo.Fun",
@@ -1535,7 +1742,8 @@
   "opportunity": "After-school activities work best in hybrid or offline form.",
   "sources": [
    "https://inc42.com/buzz/exclusive-matrix-backed-edtech-startup-crejo-fun-shuts-down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Lido Learning",
@@ -1553,7 +1761,8 @@
   "opportunity": "Tutoring is evergreen; profitable unit economics before scale.",
   "sources": [
    "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/edtech-startup-lido-learning-shuts-shop/89745903"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "SuperLearn",
@@ -1571,7 +1780,8 @@
   "opportunity": "Course businesses with employer partnerships have more stable revenue.",
   "sources": [
    "https://www.vccircle.com/another-edtech-firm-superlearn-shuts-shop-as-capital-dries-out"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "WanderJaunt",
@@ -1589,7 +1799,8 @@
   "opportunity": "Flexible leases or revenue-share deals with owners reduce risk.",
   "sources": [
    "https://www.sfgate.com/bayarea/article/airbnb-rival-wanderjaunt-shutters-17288277.php"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Zero Grocery",
@@ -1607,7 +1818,8 @@
   "opportunity": "Reusable packaging can work as a service to existing grocers.",
   "sources": [
    "https://sf.eater.com/2022/3/28/23000037/zero-grovery-delivery-startup-close-unpaid-bills"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Fridge No More",
@@ -1625,7 +1837,8 @@
   "opportunity": "Never bet survival on a single acquisition deal.",
   "sources": [
    "https://www.bloomberg.com/news/articles/2022-03-10/grocery-startup-fridge-no-more-shutters-in-failed-doordash-deal"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "1520",
@@ -1643,7 +1856,8 @@
   "opportunity": "Crowded copycat markets reward only the best-funded; find an underserved angle.",
   "sources": [
    "https://www.grocerydive.com/news/instant-delivery-startup-1520-reportedly-closes-its-doors/610939/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Munchies",
@@ -1661,7 +1875,8 @@
   "opportunity": "Kirana (local store) partnerships beat dark stores in price-sensitive markets.",
   "sources": [
    "https://web.archive.org/web/20250813153547/https://profit.pakistantoday.com.pk/2022/03/01/unilever-backed-quick-commerce-startup-munchies-shuts-operations/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Kune",
@@ -1679,7 +1894,8 @@
   "opportunity": "Affordable meals via pickup points can cut delivery costs.",
   "sources": [
    "https://qz.com/africa/2181358/kenya-food-delivery-startup-kune-shuts-down-after-a-year/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "YCloset",
@@ -1697,7 +1913,8 @@
   "opportunity": "Rental works for high-value occasions like wedding wear.",
   "sources": [
    "https://technode.com/2021/07/14/alibaba-backed-fashion-rental-app-ycloset-shuts-down-after-five-years/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Katerra",
@@ -1714,8 +1931,10 @@
   ],
   "opportunity": "Construction tech wins with single, sharp tools contractors adopt easily.",
   "sources": [
-   "https://web.archive.org/web/20210813150710/https://katerra.com/2021/06/06/katerra-commences-u-s-court-supervised-process-to-implement-financial-restructuring/"
-  ]
+   "https://web.archive.org/web/20210813150710/https://katerra.com/2021/06/06/katerra-commences-u-s-court-supervised-process-to-implement-financial-restructuring/",
+   "https://en.wikipedia.org/wiki/Katerra"
+  ],
+  "verified": false
  },
  {
   "name": "Aerion Supersonic",
@@ -1732,7 +1951,8 @@
   "opportunity": "Aviation parts and software need less capital than full aircraft.",
   "sources": [
    "https://www.cnbc.com/2021/05/21/aerion-supersonic-shuts-down-ending-plans-for-silent-business-jets.html"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Beam",
@@ -1750,7 +1970,8 @@
   "opportunity": "Fintech trust depends on keeping promises about money.",
   "sources": [
    "https://www.cnbc.com/2021/03/29/ftc-shuts-down-savings-app-beam-under-tentative-settlement.html"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Xinja",
@@ -1768,7 +1989,8 @@
   "opportunity": "Banking needs both deposits and lending; partner banks reduce capital needs.",
   "sources": [
    "https://www.finextra.com/newsarticle/37167/australian-neobank-xinja-throws-in-the-towel"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Volt Bank",
@@ -1785,8 +2007,10 @@
   ],
   "opportunity": "Banking-as-a-service lets startups use another bank's license.",
   "sources": [
-   "https://www.reuters.com/business/finance/australias-first-neobank-volt-shut-deposit-taking-business-return-licence-2022-06-29/"
-  ]
+   "https://www.reuters.com/business/finance/australias-first-neobank-volt-shut-deposit-taking-business-return-licence-2022-06-29/",
+   "https://en.wikipedia.org/wiki/Volt_Bank"
+  ],
+  "verified": true
  },
  {
   "name": "GoBear",
@@ -1804,7 +2028,8 @@
   "opportunity": "Comparison works best in one market with deep partner integrations.",
   "sources": [
    "https://www.straitstimes.com/business/financial-services-firm-gobear-closing-business"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Quantopian",
@@ -1821,8 +2046,10 @@
   ],
   "opportunity": "Education and tools for retail quants are smaller but steadier.",
   "sources": [
-   "https://www.bloomberg.com/news/articles/2020-12-16/quant-trading-platform-quantopian-closes-down"
-  ]
+   "https://www.bloomberg.com/news/articles/2020-12-16/quant-trading-platform-quantopian-closes-down",
+   "https://en.wikipedia.org/wiki/Quantopian"
+  ],
+  "verified": true
  },
  {
   "name": "HubHaus",
@@ -1840,7 +2067,8 @@
   "opportunity": "Co-living with owner revenue-share deals reduces lease risk.",
   "sources": [
    "https://www.sfchronicle.com/business/article/Bay-Area-co-living-startup-HubHaus-implodes-15617470.php"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Atrium",
@@ -1858,7 +2086,8 @@
   "opportunity": "Legal tech wins with focused software that lawyers use, not replacing firms.",
   "sources": [
    "https://techcrunch.com/2020/03/03/atrium-shuts-down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "ScaleFactor",
@@ -1876,7 +2105,8 @@
   "opportunity": "Bookkeeping still needs humans; be honest about it and price accordingly.",
   "sources": [
    "https://www.forbes.com/sites/davidjeans/2020/07/20/scalefactor-raised-100-million-in-a-year-then-blamed-covid-19-for-its-demise-employees-say-it-had-much-bigger-problems/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Hollar",
@@ -1893,7 +2123,8 @@
   "opportunity": "Low-price goods work in physical stores or as add-ons to bigger orders.",
   "sources": [
    "https://www.axios.com/online-dollar-store-hollar-wind-down-2b5a47bd-88c3-4e61-8251-fc1ab7c0fecc.html"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "The Outline",
@@ -1910,7 +2141,8 @@
   "opportunity": "Reader-funded newsletters can support small media teams.",
   "sources": [
    "https://www.niemanlab.org/2020/04/the-outline-an-attempt-to-build-a-bolder-kind-of-news-site-appears-to-have-met-its-end/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Stay Alfred",
@@ -1928,7 +2160,8 @@
   "opportunity": "Asset-light management contracts survive downturns better than leases.",
   "sources": [
    "https://shorttermrentalz.com/news/stay-alfred-closure-permanent/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "VICIS",
@@ -1946,7 +2179,8 @@
   "opportunity": "Safety tech for youth sports may sell via leagues or insurers.",
   "sources": [
    "https://www.nytimes.com/2019/12/17/sports/football/football-helmet-vicis.html"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Omni",
@@ -1963,7 +2197,14 @@
   ],
   "opportunity": "Rental marketplaces work for high-value items rarely used.",
   "sources": [
-   "https://techcrunch.com/2019/11/25/omni-shuts-down/"
+   "https://techcrunch.com/2019/11/25/omni-shuts-down/",
+   "https://en.wikipedia.org/wiki/Omni_(company)"
+  ],
+  "verified": true,
+  "founders": [
+   "Tom McLeod",
+   "Aaron Wiener",
+   "Adam Dexter"
   ]
  },
  {
@@ -1981,7 +2222,8 @@
   "opportunity": "Gym partnerships are a smart low-cost channel.",
   "sources": [
    "https://thespoon.tech/kettlebell-kitchen-shuts-down-its-prepared-meal-delivery-service/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Inboard Technology",
@@ -1999,7 +2241,8 @@
   "opportunity": "Hardware brands need cost-resilient supply chains.",
   "sources": [
    "https://www.theverge.com/2019/11/1/20943500/inboard-technology-electric-skateboard-scooters-layoffs-sale-liquidation"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "8tracks",
@@ -2017,7 +2260,8 @@
   "opportunity": "Curation communities can thrive around licensed platforms.",
   "sources": [
    "https://blog.8tracks.com/2019/12/26/to-everything-there-is-a-season/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Homepolish",
@@ -2035,7 +2279,8 @@
   "opportunity": "Design marketplaces should pay providers promptly to keep trust.",
   "sources": [
    "http://nymag.com/intelligencer/2019/09/interior-design-startup-homepolish-company-is-out-of-money.html"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Laundroid (Seven Dreamers)",
@@ -2053,7 +2298,8 @@
   "opportunity": "Laundry folding may work commercially in hotels first.",
   "sources": [
    "https://www.engadget.com/2019/04/23/laundroid-robot-seven-dreamers-bankruptcy/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Lesara",
@@ -2070,7 +2316,12 @@
   ],
   "opportunity": "Fast fashion faces giants; sustainable niche brands have room.",
   "sources": [
-   "https://web.archive.org/web/20240227074430/https://neuhandeln.de/kein-investor-gefunden-online-shop-von-lesara-ist-jetzt-offline/"
+   "https://web.archive.org/web/20240227074430/https://neuhandeln.de/kein-investor-gefunden-online-shop-von-lesara-ist-jetzt-offline/",
+   "https://en.wikipedia.org/wiki/Lesara"
+  ],
+  "verified": false,
+  "founders": [
+   "Roman Kirsch"
   ]
  },
  {
@@ -2089,7 +2340,8 @@
   "opportunity": "Customization appeals to a niche; serve that niche profitably.",
   "sources": [
    "https://medium.com/@mmmichaelfox/the-shoes-of-prey-journey-ends-34634925f1f"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Arrivo",
@@ -2106,8 +2358,10 @@
   ],
   "opportunity": "Big infrastructure ideas need government backers.",
   "sources": [
-   "https://www.theverge.com/2018/12/14/18128848/hyperloop-arrivo-furloughs-layoffs-money-trouble"
-  ]
+   "https://www.theverge.com/2018/12/14/18128848/hyperloop-arrivo-furloughs-layoffs-money-trouble",
+   "https://en.wikipedia.org/wiki/Arrivo"
+  ],
+  "verified": true
  },
  {
   "name": "Naya Health",
@@ -2125,7 +2379,8 @@
   "opportunity": "Maternal health products are underserved; reliability is vital.",
   "sources": [
    "https://www.cnbc.com/2019/01/03/naya-health-the-breast-pump-company-that-went-dark-has-officially-shut-down.html"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Poppy",
@@ -2142,7 +2397,8 @@
   "opportunity": "Employers paying for backup care is a stronger model.",
   "sources": [
    "https://web.archive.org/web/20190610200611/https://blog.meetpoppy.com/2018/12/03/discontinuing-poppy/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Airware",
@@ -2159,8 +2415,10 @@
   ],
   "opportunity": "Drone analytics for specific industries is more focused.",
   "sources": [
-   "https://techcrunch.com/2018/09/14/airware-shuts-down/"
-  ]
+   "https://techcrunch.com/2018/09/14/airware-shuts-down/",
+   "https://en.wikipedia.org/wiki/Airware"
+  ],
+  "verified": false
  },
  {
   "name": "Alta Motors",
@@ -2176,8 +2434,10 @@
   ],
   "opportunity": "Electric off-road bikes are now growing; partner diversification helps.",
   "sources": [
-   "https://electrek.co/2018/10/18/alta-motors-closing-operations/"
-  ]
+   "https://electrek.co/2018/10/18/alta-motors-closing-operations/",
+   "https://en.wikipedia.org/wiki/Alta_Motors"
+  ],
+  "verified": true
  },
  {
   "name": "Defy Media",
@@ -2193,8 +2453,10 @@
   ],
   "opportunity": "Creators owning their channels avoid network collapse.",
   "sources": [
-   "https://www.theverge.com/2018/11/7/18072756/smosh-defy-media-closure-youtube-clevver-smosh-games"
-  ]
+   "https://www.theverge.com/2018/11/7/18072756/smosh-defy-media-closure-youtube-clevver-smosh-games",
+   "https://en.wikipedia.org/wiki/Defy_Media"
+  ],
+  "verified": true
  },
  {
   "name": "Wimdu",
@@ -2212,7 +2474,8 @@
   "opportunity": "Clones rarely beat the original; local niches can.",
   "sources": [
    "https://techcrunch.com/2018/09/27/wimdu-rocket-internets-airbnb-clone-to-shut-down-this-year-facing-significant-business-challenges/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Yogome",
@@ -2229,7 +2492,8 @@
   "opportunity": "Kids' learning games remain loved; good governance matters.",
   "sources": [
    "https://www.edsurge.com/news/2018-10-24-months-after-raising-27m-education-startup-yogome-shuts-down-amid-fraud-allegations"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Chef'd",
@@ -2247,7 +2511,8 @@
   "opportunity": "Meal kits sold in grocery stores reduce shipping cost.",
   "sources": [
    "https://www.businessinsider.com/chefd-shuts-down-2018-7"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Bluesmart",
@@ -2263,7 +2528,14 @@
   ],
   "opportunity": "Check regulations that could ban your product's core design.",
   "sources": [
-   "https://web.archive.org/web/20190529034427/http://oooo.bluesmart.com/"
+   "https://web.archive.org/web/20190529034427/http://oooo.bluesmart.com/",
+   "https://en.wikipedia.org/wiki/Bluesmart"
+  ],
+  "verified": true,
+  "founders": [
+   "Tomi Pierucci",
+   "Diego Saez-Gil",
+   "Alejo Verlini"
   ]
  },
  {
@@ -2281,7 +2553,8 @@
   "opportunity": "Local craft marketplaces win with community and events.",
   "sources": [
    "https://investors.etsy.com/news-events/press-releases/detail/136/etsy-to-expand-its-community-across-central-europe"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Fieldbook",
@@ -2299,7 +2572,8 @@
   "opportunity": "No-code databases grew big; distribution and templates make the difference.",
   "sources": [
    "https://medium.com/the-fieldbook-blog/fieldbook-is-shutting-down-db4d2b3eec2d"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Kuvée",
@@ -2317,7 +2591,8 @@
   "opportunity": "Locking users into consumables only works if the consumables are great.",
   "sources": [
    "http://www.businessinsider.com/kuvee-touchscreen-keurig-for-wine-bottle-startup-shutting-down-email-2018-3"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Chorus",
@@ -2334,7 +2609,8 @@
   "opportunity": "Accountability fitness works with real-world groups.",
   "sources": [
    "http://www.businessinsider.com/dick-costolo-explains-shut-down-fitness-startup-chorus-2018-2"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Baroo",
@@ -2352,7 +2628,8 @@
   "opportunity": "Building-based services have good density; partner with landlords.",
   "sources": [
    "https://www.americaninno.com/boston/inno-news-boston/pet-care-startup-baroo-shuts-down-as-competitors-raise-hundreds-of-millions/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Vidme",
@@ -2370,7 +2647,8 @@
   "opportunity": "Creator platforms need a niche audience YouTube underserves.",
   "sources": [
    "https://medium.com/vidme/goodbye-for-now-120b40becafa"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Pearl Automation",
@@ -2387,7 +2665,14 @@
   ],
   "opportunity": "Aftermarket car tech must beat built-in features on price.",
   "sources": [
-   "https://www.axios.com/automotive-startup-pearl-is-shutting-down-2448087174.html"
+   "https://www.axios.com/automotive-startup-pearl-is-shutting-down-2448087174.html",
+   "https://en.wikipedia.org/wiki/Pearl_Automation"
+  ],
+  "verified": false,
+  "founders": [
+   "Bryson Gardner",
+   "Joseph Fisher",
+   "Brian Sander"
   ]
  },
  {
@@ -2404,7 +2689,13 @@
   ],
   "opportunity": "Package lockers solved this cheaply.",
   "sources": [
-   "https://techcrunch.com/2017/09/25/package-delivery-startup-doorman-is-shutting-down/"
+   "https://techcrunch.com/2017/09/25/package-delivery-startup-doorman-is-shutting-down/",
+   "https://en.wikipedia.org/wiki/Doorman_(company)"
+  ],
+  "verified": true,
+  "founders": [
+   "Zander Adell",
+   "Kapil Israni"
   ]
  },
  {
@@ -2422,7 +2713,13 @@
   ],
   "opportunity": "Online auctions for specialist niches can be profitable with lean teams.",
   "sources": [
-   "https://news.artnet.com/market/auctionata-closes-insolvency-proceedings-874583"
+   "https://news.artnet.com/market/auctionata-closes-insolvency-proceedings-874583",
+   "https://en.wikipedia.org/wiki/Auctionata"
+  ],
+  "verified": true,
+  "founders": [
+   "Alexander Zacke",
+   "Susanne Zacke"
   ]
  },
  {
@@ -2441,7 +2738,8 @@
   "opportunity": "Communities move for tools, not niceness: offer moderation tools or monetization.",
   "sources": [
    "https://thenextweb.com/insider/2017/05/24/imzy-nicer-reddit-shutting/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "BTCJam",
@@ -2457,7 +2755,12 @@
   ],
   "opportunity": "Crypto lending needs compliance built in from day one.",
   "sources": [
-   "https://www.crowdfundinsider.com/2017/05/101108-btcjam-sets-closing-date-users-may-withdraw-stored-bitcoin-july/"
+   "https://www.crowdfundinsider.com/2017/05/101108-btcjam-sets-closing-date-users-may-withdraw-stored-bitcoin-july/",
+   "https://en.wikipedia.org/wiki/BTCJam"
+  ],
+  "verified": true,
+  "founders": [
+   "Celso Pitta"
   ]
  },
  {
@@ -2476,7 +2779,8 @@
   "opportunity": "Music licensing makes small streaming players fragile; serve artists instead.",
   "sources": [
    "https://web.archive.org/web/20210804202358/https://www.businessinsider.com.au/australian-streaming-startup-guvera-has-shut-down-after-taking-185-million-from-investors-2017-5"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Plastc",
@@ -2494,7 +2798,8 @@
   "opportunity": "Phone wallets solved this; don't fight a platform shift.",
   "sources": [
    "https://bwdisrupt.businessworld.in/article/Fintech-Plastc-Shuts-Down-After-Cancelling-All-80-000-Pre-Orders/01-05-2017"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "App.net",
@@ -2511,7 +2816,8 @@
   "opportunity": "People pay for creators they love, not for networks.",
   "sources": [
    "https://web.archive.org/web/20170304171621/http://blog.app.net/2017/01/12/app-net-is-shutting-down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "ChangeTip",
@@ -2528,7 +2834,8 @@
   "opportunity": "Tipping works when built into a creator platform.",
   "sources": [
    "https://www.reddit.com/r/changetip/comments/5dn3rc/changetip_shutting_down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "VidAngel",
@@ -2544,8 +2851,10 @@
   ],
   "opportunity": "Family-friendly content can be licensed or created originally.",
   "sources": [
-   "https://www.crowdfundinsider.com/2016/12/93666-vidangel-just-crowdfunded-10m-using-reg-now-court-orders-video-streaming-business-shut/"
-  ]
+   "https://www.crowdfundinsider.com/2016/12/93666-vidangel-just-crowdfunded-10m-using-reg-now-court-orders-video-streaming-business-shut/",
+   "https://en.wikipedia.org/wiki/VidAngel"
+  ],
+  "verified": false
  },
  {
   "name": "Kitchensurfing",
@@ -2562,7 +2871,8 @@
   "opportunity": "Private chefs for events have higher order values.",
   "sources": [
    "https://web.archive.org/web/20180316165036/https://www.recode.net/2016/4/15/11586178/on-demand-chef-service-kitchensurfing-shuts-down"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "BlackJet",
@@ -2579,7 +2889,8 @@
   "opportunity": "Shared jets work with fixed routes and guaranteed demand.",
   "sources": [
    "http://fortune.com/2016/05/05/blackjet-grounded/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Dinner Lab",
@@ -2596,7 +2907,8 @@
   "opportunity": "Pop-ups work as a test kitchen for chefs, not a large company.",
   "sources": [
    "http://www.forbes.com/sites/forbestreptalks/2016/05/24/how-dinner-lab-blew-through-10-million-on-a-failed-restaurant-startup/2/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Shuddle",
@@ -2613,7 +2925,8 @@
   "opportunity": "Kids' transport is a real need; school or carpool partnerships help.",
   "sources": [
    "https://www.engadget.com/2016/04/15/shuddle-ride-sharing-service-shuts-down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Leap Transit",
@@ -2629,8 +2942,10 @@
   ],
   "opportunity": "Work with city transit authorities rather than around them.",
   "sources": [
-   "https://www.nytimes.com/2015/10/15/technology/behind-the-failure-of-leap-transits-gentrified-buses-in-san-francisco.html"
-  ]
+   "https://www.nytimes.com/2015/10/15/technology/behind-the-failure-of-leap-transits-gentrified-buses-in-san-francisco.html",
+   "https://en.wikipedia.org/wiki/Leap_Transit"
+  ],
+  "verified": true
  },
  {
   "name": "Prismatic",
@@ -2648,7 +2963,8 @@
   "opportunity": "Personalized feeds are now inside platforms; B2B content discovery is open.",
   "sources": [
    "http://blog.getprismatic.com/next-chapter/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Wyre",
@@ -2667,7 +2983,8 @@
   "sources": [
    "https://www.axios.com/2023/01/03/wyre-shutdown-crypto-winter",
    "https://siliconangle.com/2023/01/04/report-crypto-payments-company-wyre-shut/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Tessera",
@@ -2684,7 +3001,8 @@
   "opportunity": "Fractional ownership of real assets like art has longer-lasting demand.",
   "sources": [
    "https://www.coindesk.com/web3/2023/05/12/paradigm-backed-nft-ownership-platform-tessera-is-shutting-down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Formfunction",
@@ -2701,7 +3019,8 @@
   "opportunity": "Artist tools that work across platforms survive market swings.",
   "sources": [
    "https://cointelegraph.com/news/formfunction-to-shutter-marketplace-amid-solana-nft-slump"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Nuri",
@@ -2718,7 +3037,14 @@
   ],
   "opportunity": "Crypto features are a risky core for consumer banking.",
   "sources": [
-   "https://blockworks.co/news/german-crypto-exchange-nuri-shuts-down"
+   "https://blockworks.co/news/german-crypto-exchange-nuri-shuts-down",
+   "https://en.wikipedia.org/wiki/Bitwala"
+  ],
+  "verified": false,
+  "founders": [
+   "Jörg von Minckwitz",
+   "Jan Goslicki",
+   "Benjamin P. Jones"
   ]
  },
  {
@@ -2737,7 +3063,8 @@
   "opportunity": "A political identity is not a product; banking needs solid execution.",
   "sources": [
    "https://www.bankingdive.com/news/neobank-glorifi-shuts-down-anti-woke-conservative-bank-esg/637197/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Clim8",
@@ -2754,7 +3081,8 @@
   "opportunity": "Green investing may work as a feature in existing platforms.",
   "sources": [
    "https://www.fintechfutures.com/2023/03/sustainable-investment-fintech-clim8-shutters/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "WingoCard",
@@ -2771,7 +3099,8 @@
   "opportunity": "Teen finance tools can be sold through schools.",
   "sources": [
    "https://www.fintechfutures.com/2022/05/teen-financial-literacy-app-wingocard-shuts-down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Gavelytics",
@@ -2789,7 +3118,8 @@
   "opportunity": "Legal analytics in under-covered courts or countries.",
   "sources": [
    "https://www.lawnext.com/2022/06/litigation-analytics-company-gavelytics-is-shutting-down-tomorrow.html"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Chisel AI",
@@ -2806,7 +3136,8 @@
   "opportunity": "Enterprise AI needs pilots that convert fast.",
   "sources": [
    "https://coverager.com/ai-software-startup-chisel-ai-shuts-down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "OnwardMobility",
@@ -2824,7 +3155,8 @@
   "opportunity": "Nostalgia alone does not sell phones.",
   "sources": [
    "https://www.itpro.com/mobile/mobile-phones/362724/blackberry-revival-dead-onwardmobility-shuts-down"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Brideside",
@@ -2840,8 +3172,10 @@
   ],
   "opportunity": "Event-driven businesses need flexible costs.",
   "sources": [
-   "https://www.retaildive.com/news/wedding-apparel-retailer-brideside-abruptly-shuts-down/589286/"
-  ]
+   "https://www.retaildive.com/news/wedding-apparel-retailer-brideside-abruptly-shuts-down/589286/",
+   "https://en.wikipedia.org/wiki/Brideside"
+  ],
+  "verified": false
  },
  {
   "name": "Trover",
@@ -2858,7 +3192,8 @@
   "opportunity": "Travel inspiration now lives on Instagram and TikTok.",
   "sources": [
    "https://www.geekwire.com/2020/photo-sharing-startup-trover-started-rich-barton-acquired-expedia-closing/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Rubica",
@@ -2875,7 +3210,8 @@
   "opportunity": "Small businesses still need simple, affordable security.",
   "sources": [
    "https://www.geekwire.com/2020/seattle-cybersecurity-startup-rubica-shuts-running-cash/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Sorabel",
@@ -2893,7 +3229,8 @@
   "opportunity": "Local fashion brands selling via social commerce are leaner.",
   "sources": [
    "https://www.dealstreetasia.com/stories/sorabel-close-down-198688/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Vaniday",
@@ -2911,7 +3248,8 @@
   "opportunity": "Salon software (SaaS) often makes more money than consumer booking.",
   "sources": [
    "https://www.dealstreetasia.com/stories/rocket-internet-vaniday-166128/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Quixey",
@@ -2928,8 +3266,10 @@
   ],
   "opportunity": "Search within apps became an OS feature; avoid features platforms will build.",
   "sources": [
-   "https://web.archive.org/web/20180828003236/http://www.globalcorporateventuring.com/article.php/16602/quixey-closure-reportedly-due-to-alibaba-debt-deal"
-  ]
+   "https://web.archive.org/web/20180828003236/http://www.globalcorporateventuring.com/article.php/16602/quixey-closure-reportedly-due-to-alibaba-debt-deal",
+   "https://en.wikipedia.org/wiki/Quixey"
+  ],
+  "verified": true
  },
  {
   "name": "Quidsi (Diapers.com)",
@@ -2946,7 +3286,13 @@
   ],
   "opportunity": "Subscription baby supplies still work for brands with own products.",
   "sources": [
-   "http://www.pymnts.com/amazon/2017/amazon-pulls-quidsi-apps-after-announcing-plan-to-shut-down-all-quidsi-sites/"
+   "http://www.pymnts.com/amazon/2017/amazon-pulls-quidsi-apps-after-announcing-plan-to-shut-down-all-quidsi-sites/",
+   "https://en.wikipedia.org/wiki/Diapers.com"
+  ],
+  "verified": true,
+  "founders": [
+   "Marc Lore",
+   "Vinit Bharara"
   ]
  },
  {
@@ -2965,7 +3311,8 @@
   "opportunity": "Storage niches where lithium is unsafe are still open.",
   "sources": [
    "https://cleantechnica.com/2017/03/15/aquion-energy-files-chapter-11-bankruptcy/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Loyal3",
@@ -2983,7 +3330,8 @@
   "opportunity": "Free trading needs another revenue stream.",
   "sources": [
    "https://www.benzinga.com/fintech/17/04/9323918/discount-brokerage-loyal3-shutting-down"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "ChaCha",
@@ -3001,7 +3349,8 @@
   "opportunity": "Human expert answers still sell in paid niches.",
   "sources": [
    "http://www.ibj.com/articles/61651-chacha-unable-to-find-financial-answers-shuts-down-operations"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Picturelife",
@@ -3018,7 +3367,8 @@
   "opportunity": "Photo services for professionals or families with privacy needs.",
   "sources": [
    "http://www.theverge.com/2016/8/22/12587656/picturelife-shutdown-streamnation-jonathan-benassaya"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Electroloom",
@@ -3035,7 +3385,8 @@
   "opportunity": "Textile tech may suit industrial customers.",
   "sources": [
    "https://medium.com/electroloom-blog/thanks-and-farewell-b0c128c3043f"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "HealthSpot",
@@ -3053,7 +3404,8 @@
   "opportunity": "Phone-first telemedicine won; hardware adds costs.",
   "sources": [
    "http://medcitynews.com/2016/01/healthspot-fail-telemedicine/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Flytenow",
@@ -3069,7 +3421,15 @@
   ],
   "opportunity": "Check regulations first for any aviation idea.",
   "sources": [
-   "http://blog.flytenow.com/the-beginning-of-the-end"
+   "http://blog.flytenow.com/the-beginning-of-the-end",
+   "https://en.wikipedia.org/wiki/Flytenow"
+  ],
+  "verified": true,
+  "founders": [
+   "Matt Voska",
+   "Alan Guichard",
+   "Aakash Patel",
+   "Andrew Mass"
   ]
  },
  {
@@ -3087,7 +3447,8 @@
   "opportunity": "B2B construction supply later grew in India with credit offerings.",
   "sources": [
    "http://techcircle.vccircle.com/2016/12/19/exclusive-building-materials-marketplace-buildzar-shuts-down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "WhatsOnRent",
@@ -3104,7 +3465,8 @@
   "opportunity": "Furniture rental succeeded in India with a focused model.",
   "sources": [
    "http://techcircle.vccircle.com/2016/11/14/exclusive-online-rental-marketplace-whatsonrent-shuts-shop-returns-50-funding/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Gozoomo",
@@ -3122,7 +3484,8 @@
   "opportunity": "Used car financing is a profitable add-on.",
   "sources": [
    "https://www.techinasia.com/millions-bank-saif-partnersbacked-gozoomo-shuts-shop-heres-happened"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Kaodim",
@@ -3139,7 +3502,8 @@
   "opportunity": "Home service marketplaces need repeat customers.",
   "sources": [
    "https://www.thestar.com.my/tech/tech-news/2022/06/02/malaysian-startup-kaodim-to-shut-down-on-july-1-cites-rising-costs-among-challenges"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Protonn",
@@ -3156,7 +3520,8 @@
   "opportunity": "Creator tools need a clear paying user.",
   "sources": [
    "https://web.archive.org/web/20230205172423/https://www.startupnews.fyi/post/digital-solutions-startup-protonn-shutdown-in-less-than-a-year-after-raising-9-million-in-seed-fund"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Local Motors",
@@ -3173,8 +3538,10 @@
   ],
   "opportunity": "Autonomous shuttles for closed campuses are a nearer market.",
   "sources": [
-   "https://techcrunch.com/2022/01/13/local-motors-the-startup-that-created-the-olli-autonomous-shuttle-has-shutdown/"
-  ]
+   "https://techcrunch.com/2022/01/13/local-motors-the-startup-that-created-the-olli-autonomous-shuttle-has-shutdown/",
+   "https://en.wikipedia.org/wiki/Local_Motors"
+  ],
+  "verified": true
  },
  {
   "name": "Yelo",
@@ -3191,7 +3558,8 @@
   "opportunity": "Workers' banking may work via employer payroll.",
   "sources": [
    "https://entrackr.com/2021/07/exclusive-matrix-backed-neo-banking-app-yelo-shuts-down/"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "Mastree",
@@ -3208,7 +3576,8 @@
   "opportunity": "Kids' learning niche remains.",
   "sources": [
    "https://economictimes.indiatimes.com/industry/services/education/unacademy-shuts-mastree-after-a-year-of-acquisition/articleshow/85909207.cms"
-  ]
+  ],
+  "verified": false
  },
  {
   "name": "KupiVIP",
@@ -3225,6 +3594,7 @@
   "opportunity": "Flash sales work better as a channel than a company.",
   "sources": [
    "https://www.themoscowtimes.com/2021/09/08/russian-online-retail-pioneer-kupivip-shuts-down-a75026"
-  ]
+  ],
+  "verified": false
  }
 ]
