@@ -28,6 +28,7 @@ export const INDUSTRIES = [
   "Mobility",
   "Crypto",
   "B2B / SaaS",
+  "Cybersecurity",
   "Media & entertainment",
   "Social",
   "Real estate",
