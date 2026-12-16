@@ -4428,7 +4428,10 @@
   "sources": [
    "https://www.dealstreetasia.com/stories/sorabel-close-down-198688/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Online fashion in Indonesia now sells mainly through big marketplaces and live shopping.",
+  "successors": []
  },
  {
   "name": "Vaniday",
@@ -4447,7 +4450,12 @@
   "sources": [
    "https://www.dealstreetasia.com/stories/rocket-internet-vaniday-166128/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Salon booking works when the software is free and paid for by payment fees.",
+  "successors": [
+   "Fresha: free salon booking software paid for by payment fees"
+  ]
  },
  {
   "name": "Quixey",
@@ -4467,7 +4475,16 @@
    "https://web.archive.org/web/20180828003236/http://www.globalcorporateventuring.com/article.php/16602/quixey-closure-reportedly-due-to-alibaba-debt-deal",
    "https://en.wikipedia.org/wiki/Quixey"
   ],
-  "verified": true
+  "verified": true,
+  "founders": [
+   "Tomer Kagan",
+   "Liron Shapira"
+  ],
+  "investors": [
+   "Alibaba"
+  ],
+  "why_now": "AI assistants can now act inside apps, the goal Quixey's deep app search aimed at.",
+  "successors": []
  },
  {
   "name": "Quidsi (Diapers.com)",
@@ -4491,6 +4508,11 @@
   "founders": [
    "Marc Lore",
    "Vinit Bharara"
+  ],
+  "investors": [],
+  "why_now": "Bulky household goods ship profitably through subscriptions and big marketplaces.",
+  "successors": [
+   "Jet.com: the same founders' next store, sold to Walmart"
   ]
  },
  {
@@ -4510,7 +4532,16 @@
   "sources": [
    "https://cleantechnica.com/2017/03/15/aquion-energy-files-chapter-11-bankruptcy/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Jay Whitacre"
+  ],
+  "investors": [
+   "Kleiner Perkins",
+   "Bill Gates"
+  ],
+  "why_now": "Demand for long-duration grid storage has grown with solar and wind.",
+  "successors": []
  },
  {
   "name": "Loyal3",
@@ -4529,7 +4560,12 @@
   "sources": [
    "https://www.benzinga.com/fintech/17/04/9323918/discount-brokerage-loyal3-shutting-down"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Commission-free trading is now standard, so brokers make money from interest and premium plans.",
+  "successors": [
+   "Robinhood: commission-free trading for everyone"
+  ]
  },
  {
   "name": "ChaCha",
@@ -4548,7 +4584,13 @@
   "sources": [
    "http://www.ibj.com/articles/61651-chacha-unable-to-find-financial-answers-shuts-down-operations"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Scott Jones"
+  ],
+  "investors": [],
+  "why_now": "AI chatbots now answer questions instantly and almost free.",
+  "successors": []
  },
  {
   "name": "Picturelife",
@@ -4566,7 +4608,12 @@
   "sources": [
    "http://www.theverge.com/2016/8/22/12587656/picturelife-shutdown-streamnation-jonathan-benassaya"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Photo storage is a commodity; niche apps win on family sharing or privacy.",
+  "successors": [
+   "Google Photos: free storage with automatic curation"
+  ]
  },
  {
   "name": "Electroloom",
@@ -4584,7 +4631,10 @@
   "sources": [
    "https://medium.com/electroloom-blog/thanks-and-farewell-b0c128c3043f"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "3D-printed textiles are progressing in labs; consumer products are still far off.",
+  "successors": []
  },
  {
   "name": "HealthSpot",
@@ -4603,7 +4653,12 @@
   "sources": [
    "http://medcitynews.com/2016/01/healthspot-fail-telemedicine/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Phones replaced the kiosk; telehealth now happens from home.",
+  "successors": [
+   "Teladoc: telehealth visits from your own phone"
+  ]
  },
  {
   "name": "Flytenow",
@@ -4628,7 +4683,10 @@
    "Alan Guichard",
    "Aakash Patel",
    "Andrew Mass"
-  ]
+  ],
+  "investors": [],
+  "why_now": "Flight-sharing is still restricted for private pilots in the US; legal charter booking is the open path.",
+  "successors": []
  },
  {
   "name": "Buildzar",
@@ -4646,7 +4704,12 @@
   "sources": [
    "http://techcircle.vccircle.com/2016/12/19/exclusive-building-materials-marketplace-buildzar-shuts-down/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Construction materials sell online as B2B supply with credit and their own brands.",
+  "successors": [
+   "Infra.Market: B2B building-materials supplier with its own brands"
+  ]
  },
  {
   "name": "WhatsOnRent",
@@ -4664,7 +4727,12 @@
   "sources": [
    "http://techcircle.vccircle.com/2016/11/14/exclusive-online-rental-marketplace-whatsonrent-shuts-shop-returns-50-funding/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Renting works when the company owns and maintains the items, like furniture and appliances.",
+  "successors": [
+   "Furlenco and Rentomojo: furniture rental from their own inventory"
+  ]
  },
  {
   "name": "Gozoomo",
@@ -4683,7 +4751,12 @@
   "sources": [
    "https://www.techinasia.com/millions-bank-saif-partnersbacked-gozoomo-shuts-shop-heres-happened"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Used cars sell online when the company inspects and owns the cars and offers a warranty.",
+  "successors": [
+   "Cars24 and Spinny: inspected used cars with warranties"
+  ]
  },
  {
   "name": "Kaodim",
@@ -4701,7 +4774,10 @@
   "sources": [
    "https://www.thestar.com.my/tech/tech-news/2022/06/02/malaysian-startup-kaodim-to-shut-down-on-july-1-cites-rising-costs-among-challenges"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Home services in Southeast Asia now sell through super-apps with built-in payments.",
+  "successors": []
  },
  {
   "name": "Protonn",
@@ -4719,7 +4795,10 @@
   "sources": [
    "https://web.archive.org/web/20230205172423/https://www.startupnews.fyi/post/digital-solutions-startup-protonn-shutdown-in-less-than-a-year-after-raising-9-million-in-seed-fund"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Creator tools win when they help creators earn money, not just look professional.",
+  "successors": []
  },
  {
   "name": "Local Motors",
@@ -4739,7 +4818,13 @@
    "https://techcrunch.com/2022/01/13/local-motors-the-startup-that-created-the-olli-autonomous-shuttle-has-shutdown/",
    "https://en.wikipedia.org/wiki/Local_Motors"
   ],
-  "verified": true
+  "verified": true,
+  "founders": [
+   "John B. Rogers Jr."
+  ],
+  "investors": [],
+  "why_now": "Autonomous shuttles now run in controlled places like campuses and airports.",
+  "successors": []
  },
  {
   "name": "Yelo",
@@ -4757,7 +4842,10 @@
   "sources": [
    "https://entrackr.com/2021/07/exclusive-matrix-backed-neo-banking-app-yelo-shuts-down/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "UPI and cheap digital KYC make banking for blue-collar workers far cheaper to offer in India.",
+  "successors": []
  },
  {
   "name": "Mastree",
@@ -4775,7 +4863,10 @@
   "sources": [
    "https://economictimes.indiatimes.com/industry/services/education/unacademy-shuts-mastree-after-a-year-of-acquisition/articleshow/85909207.cms"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Kids' live classes need very low acquisition costs, often through schools.",
+  "successors": []
  },
  {
   "name": "KupiVIP",
@@ -4793,6 +4884,11 @@
   "sources": [
    "https://www.themoscowtimes.com/2021/09/08/russian-online-retail-pioneer-kupivip-shuts-down-a75026"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Flash sales lost to marketplaces offering full catalogs with fast delivery.",
+  "successors": [
+   "Wildberries: full-catalog marketplace with its own pickup points"
+  ]
  }
 ]
