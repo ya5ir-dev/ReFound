@@ -8382,7 +8382,9 @@
   "verified": false
  },
  {
-  "founders": [],
+  "founders": [
+   "Dick Batenburg"
+  ],
   "investors": [],
   "successors": [
    "Let's Encrypt: free automated certificates"
@@ -8403,9 +8405,10 @@
   "why_now": "Free automated certificates and public certificate logs now make fake certificates easier to catch.",
   "sources": [
    "https://blog.mozilla.org/security/2011/09/02/diginotar-removal-follow-up",
-   "https://www.sec.gov/Archives/edgar/data/1044777/000119312511251822/d234320dex991.htm"
+   "https://www.sec.gov/Archives/edgar/data/1044777/000119312511251822/d234320dex991.htm",
+   "https://en.wikipedia.org/wiki/DigiNotar"
   ],
-  "verified": false
+  "verified": true
  },
  {
   "founders": [],
