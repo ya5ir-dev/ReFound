@@ -7523,5 +7523,284 @@
   ],
   "why_now": "AI language models can read medical records and paperwork far better than older tools.",
   "verified": false
+ },
+ {
+  "founders": [
+   "Corey McCann"
+  ],
+  "investors": [
+   "5AM Ventures",
+   "Temasek"
+  ],
+  "successors": [],
+  "name": "Pear Therapeutics",
+  "founded_year": 2013,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": null,
+  "what_it_did": "Prescription apps approved by the FDA to treat addiction and insomnia.",
+  "why_it_failed": "It won FDA approval, but insurers were slow to pay for app-based treatment. Revenue stayed small while costs were high. It filed for bankruptcy in 2023.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Digital health products need a clear payer, such as employers or a direct-to-patient price.",
+  "sources": [
+   "https://www.mobihealthnews.com/news/pear-therapeutics-files-bankruptcy"
+  ],
+  "why_now": "Some countries and insurers have started paying for digital therapies.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Adrian Aoun"
+  ],
+  "investors": [
+   "Khosla Ventures",
+   "Founders Fund",
+   "SoftBank"
+  ],
+  "successors": [
+   "One Medical: membership primary care, bought by Amazon"
+  ],
+  "name": "Forward",
+  "founded_year": 2016,
+  "shutdown_year": 2024,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": 400000000,
+  "what_it_did": "High-tech primary-care clinics by subscription, and later self-service 'CarePod' kiosks.",
+  "why_it_failed": "It raised about $400M, but clinics were costly, and its CarePods had technical problems. It shut down suddenly in November 2024.",
+  "reasons": [
+   "product-flaws",
+   "ran-out-of-cash",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Primary care by subscription can work in partnership with employers or insurers who pay.",
+  "sources": [
+   "https://www.fiercehealthcare.com/health-tech/primary-care-player-forward-shutters-after-raising-400m-rolling-out-carepods"
+  ],
+  "why_now": "People want convenient, continuous care, and AI can cut admin costs.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Andrew Thompson"
+  ],
+  "investors": [
+   "Novartis"
+  ],
+  "successors": [],
+  "name": "Proteus Digital Health",
+  "founded_year": 2001,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": null,
+  "what_it_did": "Pills with tiny sensors that tracked whether patients took their medicine.",
+  "why_it_failed": "It raised hundreds of millions and was valued at $1.5B, but doctors and insurers saw little benefit for the high cost. It filed for bankruptcy in 2020.",
+  "reasons": [
+   "no-market-need",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Medication-tracking only sells if it clearly saves money or improves health for someone who pays.",
+  "sources": [
+   "https://www.mobihealthnews.com/news/digital-pill-maker-proteus-digital-health-files-bankruptcy"
+  ],
+  "why_now": "Cheaper sensors and phone-based reminders make adherence tools cheaper.",
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [],
+  "name": "Cue Health",
+  "founded_year": 2010,
+  "shutdown_year": 2024,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": null,
+  "what_it_did": "At-home molecular COVID-19 test reader with an app.",
+  "why_it_failed": "COVID testing boomed in 2020-21, then demand collapsed. Its plans for other tests did not grow fast enough, and the FDA raised issues with its tests. It shut down in 2024.",
+  "reasons": [
+   "bad-timing",
+   "regulation-legal",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Home testing has a future, built around common, repeat conditions rather than one emergency.",
+  "sources": [
+   "https://www.statnews.com/2024/05/22/cue-health-covid-19-test-maker-layoffs/"
+  ],
+  "why_now": "People got used to testing at home during the pandemic.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "John Hayes",
+   "Volkmar Uhlig"
+  ],
+  "investors": [
+   "OpenAI Startup Fund",
+   "Founders Fund"
+  ],
+  "successors": [
+   "Mobileye: driver-assistance chips sold to carmakers"
+  ],
+  "name": "Ghost Autonomy",
+  "founded_year": 2017,
+  "shutdown_year": 2024,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": 220000000,
+  "what_it_did": "Self-driving software for ordinary cars, backed by OpenAI's fund.",
+  "why_it_failed": "It raised about $220M, but carmakers were slow to buy self-driving software from a startup. It could not secure enough funding and shut in 2024.",
+  "reasons": [
+   "ran-out-of-cash",
+   "no-market-need"
+  ],
+  "opportunity": "Car software startups do best selling one narrow, proven feature to carmakers.",
+  "sources": [
+   "https://techcrunch.com/2024/04/03/openai-backed-ghost-autonomy-shuts-down/"
+  ],
+  "why_now": "AI models are getting better at understanding driving scenes.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Amol Sarva",
+   "Edward Shenderovich"
+  ],
+  "investors": [],
+  "successors": [
+   "Industrious: manages flexible offices for landlords"
+  ],
+  "name": "Knotel",
+  "founded_year": 2016,
+  "shutdown_year": 2021,
+  "country": "USA",
+  "industry": "Real estate",
+  "funding_usd": null,
+  "what_it_did": "Flexible, custom headquarters offices for growing companies.",
+  "why_it_failed": "It took on long leases and spent heavily, valued at $1.6B. When the pandemic emptied offices in 2020, clients left. It filed for bankruptcy in 2021 and sold its assets to Newmark.",
+  "reasons": [
+   "bad-timing",
+   "scaled-too-fast",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Flexible offices work best managed for landlords on a revenue share, without long leases.",
+  "sources": [
+   "https://techcrunch.com/2021/02/05/a-look-at-how-proptech-startup-knotel-went-from-a-1-6b-valuation-to-filing-for-bankruptcy/"
+  ],
+  "why_now": "Hybrid work means companies want flexible, smaller offices.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Alex Rodrigues",
+   "Brandon Moak"
+  ],
+  "investors": [
+   "Y Combinator",
+   "Sequoia Capital"
+  ],
+  "successors": [
+   "Aurora: launched driverless trucks on a fixed Texas route"
+  ],
+  "name": "Embark Trucks",
+  "founded_year": 2016,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Self-driving trucks for highway freight.",
+  "why_it_failed": "It went public through a SPAC in 2021, but self-driving trucks were years from profit. When capital dried up, it chose to wind down in 2023.",
+  "reasons": [
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Autonomous trucks may start on fixed routes like ports and yards before open highways.",
+  "sources": [
+   "https://news.crunchbase.com/transportation/embark-trucks-closes-autonomous-vehicles/"
+  ],
+  "why_now": "Some driverless trucks now run on fixed Texas routes.",
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [],
+  "name": "Buyk",
+  "founded_year": 2021,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "15-minute grocery delivery in New York and Chicago.",
+  "why_it_failed": "Like other quick-delivery startups it lost money per order. When Russia invaded Ukraine in 2022, sanctions cut off its Russian-linked funding, and it shut down and filed for bankruptcy.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash",
+   "regulation-legal"
+  ],
+  "opportunity": "Quick commerce needs stable funding and strong margins on each order.",
+  "sources": [
+   "https://www.pymnts.com/news/delivery/2022/instant-grocery-delivery-service-buyk-closes-files-bankruptcy-over-russian-sanctions/"
+  ],
+  "why_now": "Grocery chains now offer fast delivery from their own stores.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Ralf Wenzel"
+  ],
+  "investors": [],
+  "successors": [
+   "Gopuff: survived in the US by owning stock and adding margin"
+  ],
+  "name": "Jokr",
+  "founded_year": 2021,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "15-minute grocery delivery from dark stores in US cities.",
+  "why_it_failed": "It raised hundreds of millions but faced high costs and fierce rivals in New York. As funding dried up, it pulled out of the US in 2022 to focus on Latin America.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition"
+  ],
+  "opportunity": "Quick commerce may work better in cities with low labour costs and dense housing.",
+  "sources": [
+   "https://www.grocerydive.com/news/instant-delivery-firm-jokr-leaving-us/625636/"
+  ],
+  "why_now": "Quick commerce works in dense Latin American and Indian cities.",
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [
+   "BigBasket: scaled with big funding and warehouses"
+  ],
+  "name": "Localbanya",
+  "founded_year": 2012,
+  "shutdown_year": 2015,
+  "country": "India",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Online grocery delivery in Mumbai.",
+  "why_it_failed": "Grocery margins were thin and delivery costs high. Bigger rivals like BigBasket raised far more money. It ran out of cash and its website went down in 2015.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Indian grocery delivery worked for players that scaled with dense warehouses and big funding.",
+  "sources": [
+   "https://www.indiatimes.com/news/india/another-indian-start-up-hits-turbulence-grocery-delivery-service-localbanyas-website-taken-down-as-crisis-grows/articleshow/129364654.html"
+  ],
+  "why_now": "Indian quick commerce is now huge and growing.",
+  "verified": false
  }
 ]
