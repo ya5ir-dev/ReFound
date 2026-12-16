@@ -6938,5 +6938,300 @@
   ],
   "why_now": "AR headsets are much cheaper and lighter now.",
   "verified": false
+ },
+ {
+  "founders": [
+   "Meron Gribetz"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Meta (AR company)",
+  "founded_year": 2012,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Augmented-reality headset maker (not related to Facebook's later name).",
+  "why_it_failed": "It raised over $70M but its headsets were bulky and tied to a PC. Developers did not adopt them, and a funding deal fell through. It went insolvent in 2019.",
+  "reasons": [
+   "product-flaws",
+   "ran-out-of-cash",
+   "bad-timing"
+  ],
+  "opportunity": "AR hardware is a game for patient, huge players; startups do better building apps on top.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Meta_(augmented_reality_company)"
+  ],
+  "why_now": "Big tech now sells AR and mixed-reality headsets that apps can target.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "W.S. Sampath",
+   "Al Enzenroth",
+   "Kurt Barth"
+  ],
+  "investors": [],
+  "successors": [
+   "First Solar: thin-film panels at enormous scale"
+  ],
+  "name": "Abound Solar",
+  "founded_year": 2007,
+  "shutdown_year": 2012,
+  "country": "USA",
+  "industry": "Other",
+  "funding_usd": null,
+  "what_it_did": "Thin-film cadmium telluride solar panel manufacturer in Colorado.",
+  "why_it_failed": "Cheap Chinese silicon panels drove prices down faster than Abound could cut costs. Despite a US government loan guarantee, it went bankrupt in 2012.",
+  "reasons": [
+   "competition",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Solar hardware is a cost race; startups do better in software, installation and financing.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abound_Solar"
+  ],
+  "why_now": "Solar is now cheap, so the money is in installation, storage and software.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Ning Li",
+   "Brent Hoberman",
+   "Julien Callede",
+   "Chloe Macintosh"
+  ],
+  "investors": [],
+  "successors": [
+   "Next plc: kept the Made brand within an established retailer"
+  ],
+  "name": "Made.com",
+  "founded_year": 2010,
+  "shutdown_year": 2022,
+  "country": "UK",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online furniture store selling designer pieces made to order.",
+  "why_it_failed": "It boomed during lockdowns and went public in 2021. Then shipping costs from Asia soared, delivery times stretched and demand fell. It entered administration in 2022 and Next bought its brand.",
+  "reasons": [
+   "bad-timing",
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Furniture online works with nearby production or stock, so delivery is fast and costs stay predictable.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Made.com"
+  ],
+  "why_now": "Shoppers are used to buying furniture online, and nearshoring cuts shipping risk.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Peter Carlsson",
+   "Paolo Cerruti"
+  ],
+  "investors": [
+   "Volkswagen",
+   "Goldman Sachs",
+   "BMW"
+  ],
+  "successors": [
+   "CATL: makes batteries at huge scale, including factories in Europe"
+  ],
+  "name": "Northvolt",
+  "founded_year": 2015,
+  "shutdown_year": 2025,
+  "country": "Sweden",
+  "industry": "Other",
+  "funding_usd": null,
+  "what_it_did": "European lithium-ion battery maker for electric cars.",
+  "why_it_failed": "It raised billions and signed huge orders, but struggled to make good batteries at scale in its factory. BMW cancelled a big order in 2024. It filed for bankruptcy and stopped operations in 2025.",
+  "reasons": [
+   "product-flaws",
+   "scaled-too-fast",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Battery manufacturing needs production quality first; expansion only after the first line works.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northvolt"
+  ],
+  "why_now": "Europe still wants local batteries, and new chemistries are emerging.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Alex Chesterman"
+  ],
+  "investors": [
+   "DMG Ventures",
+   "General Catalyst"
+  ],
+  "successors": [
+   "Carvana: survived by cutting costs and focusing on profit per car"
+  ],
+  "name": "Cazoo",
+  "founded_year": 2018,
+  "shutdown_year": 2024,
+  "country": "UK",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Online used-car retailer delivering cars to your door.",
+  "why_it_failed": "It spent heavily on ads, football sponsorships and expansion across Europe, and went public via SPAC. Each car sold lost money. It entered administration in 2024 and its brand was sold.",
+  "reasons": [
+   "scaled-too-fast",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Online car sales work as a channel for existing dealers, who already own the stock and service centres.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cazoo"
+  ],
+  "why_now": "Buyers are comfortable buying cars online.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Irving Fain"
+  ],
+  "investors": [
+   "General Catalyst",
+   "GGV Capital"
+  ],
+  "successors": [],
+  "name": "Bowery Farming",
+  "founded_year": 2015,
+  "shutdown_year": 2024,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Indoor vertical farms growing leafy greens near cities.",
+  "why_it_failed": "Lighting and cooling indoor farms costs a lot, while lettuce sells cheaply. When energy prices rose and investors pulled back, it could not reach profit. It shut down in 2024.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Indoor farming pays for high-value crops like berries, herbs or medicine, not cheap lettuce.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bowery_Farming"
+  ],
+  "why_now": "Cheaper LEDs and better automation may make some indoor crops viable.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Jonathan Webb"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "AppHarvest",
+  "founded_year": 2017,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Giant high-tech greenhouses in Kentucky growing tomatoes.",
+  "why_it_failed": "It went public via SPAC in 2021, but yields were lower and costs higher than planned. Tomato quality problems and debt piled up. It filed for bankruptcy in 2023.",
+  "reasons": [
+   "product-flaws",
+   "bad-unit-economics",
+   "scaled-too-fast"
+  ],
+  "opportunity": "Greenhouse farming should start small and prove yields before building huge sites.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AppHarvest"
+  ],
+  "why_now": "Demand for local, climate-resilient food keeps rising.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Orral Nadjari",
+   "Lars Carlstrom"
+  ],
+  "investors": [],
+  "successors": [
+   "AESC: battery maker that built UK factories with Nissan as the customer"
+  ],
+  "name": "Britishvolt",
+  "founded_year": 2019,
+  "shutdown_year": 2023,
+  "country": "UK",
+  "industry": "Other",
+  "funding_usd": null,
+  "what_it_did": "Planned a huge UK battery factory for electric cars.",
+  "why_it_failed": "It had no proven battery and no firm customers, yet planned a multi-billion-pound factory. Without new investment it collapsed into administration in January 2023 (formal liquidation came later).",
+  "reasons": [
+   "ran-out-of-cash",
+   "no-market-need"
+  ],
+  "opportunity": "Battery startups need a carmaker customer and a proven cell before building a factory.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Britishvolt"
+  ],
+  "why_now": "Carmakers still need local battery supply to meet trade rules.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Kağan Sümer",
+   "Jörg Kattner",
+   "Ronny Shibley"
+  ],
+  "investors": [
+   "Delivery Hero",
+   "Tencent",
+   "Coatue"
+  ],
+  "successors": [
+   "Blinkit and Zepto: quick commerce in dense Indian cities"
+  ],
+  "name": "Gorillas",
+  "founded_year": 2020,
+  "shutdown_year": 2024,
+  "country": "Germany",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Grocery delivery in about 10 minutes from dark stores.",
+  "why_it_failed": "It became a unicorn in under a year, but every order lost money. Rider strikes and city rules on dark stores added problems. Getir bought it in 2022, then pulled out of most markets; the brand ended in 2024.",
+  "reasons": [
+   "bad-unit-economics",
+   "scaled-too-fast",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Quick commerce works in dense cities where basket sizes and fees cover the cost.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gorillas_(company)"
+  ],
+  "why_now": "In India, quick commerce works because of dense cities and low delivery costs.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Joshua Hoffman",
+   "Zach Serber",
+   "Jed Dean"
+  ],
+  "investors": [
+   "SoftBank Vision Fund",
+   "Data Collective"
+  ],
+  "successors": [],
+  "name": "Zymergen",
+  "founded_year": 2013,
+  "shutdown_year": 2024,
+  "country": "USA",
+  "industry": "Other",
+  "funding_usd": null,
+  "what_it_did": "Used robots and machine learning to engineer microbes that make new materials.",
+  "why_it_failed": "Its first product, a film for foldable phones, failed to sell after its 2021 IPO. Revenue was almost nothing and the stock collapsed. Ginkgo bought it in 2022 and shut it down in 2024.",
+  "reasons": [
+   "no-market-need",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Synthetic biology works when you start from a buyer's need, not from the technology.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zymergen"
+  ],
+  "why_now": "AI protein design is speeding up biology work.",
+  "verified": false
  }
 ]
