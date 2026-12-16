@@ -2934,7 +2934,12 @@
   "sources": [
    "https://www.sfchronicle.com/business/article/Bay-Area-co-living-startup-HubHaus-implodes-15617470.php"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Co-living survives as a management service for property owners, not as a business that signs leases.",
+  "successors": [
+   "Common: co-living run as a management service for property owners"
+  ]
  },
  {
   "name": "Atrium",
@@ -2953,7 +2958,18 @@
   "sources": [
    "https://techcrunch.com/2020/03/03/atrium-shuts-down/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Justin Kan"
+  ],
+  "investors": [
+   "Andreessen Horowitz",
+   "General Catalyst"
+  ],
+  "why_now": "AI now automates real legal work, and law firms buy software rather than startups replacing law firms.",
+  "successors": [
+   "Clio: software for law firms rather than a law firm itself"
+  ]
  },
  {
   "name": "ScaleFactor",
@@ -2972,7 +2988,18 @@
   "sources": [
    "https://www.forbes.com/sites/davidjeans/2020/07/20/scalefactor-raised-100-million-in-a-year-then-blamed-covid-19-for-its-demise-employees-say-it-had-much-bigger-problems/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Kurt Rathmann"
+  ],
+  "investors": [
+   "Coatue",
+   "Bessemer Venture Partners"
+  ],
+  "why_now": "AI bookkeeping is finally improving, but successful firms still keep humans checking the books.",
+  "successors": [
+   "Pilot: bookkeeping done by humans using software"
+  ]
  },
  {
   "name": "Hollar",
@@ -2990,7 +3017,12 @@
   "sources": [
    "https://www.axios.com/online-dollar-store-hollar-wind-down-2b5a47bd-88c3-4e61-8251-fc1ab7c0fecc.html"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Ultra-cheap online shopping works when goods ship straight from factories in huge volume.",
+  "successors": [
+   "Temu: ultra-cheap goods shipped direct from manufacturers"
+  ]
  },
  {
   "name": "The Outline",
@@ -3008,7 +3040,13 @@
   "sources": [
    "https://www.niemanlab.org/2020/04/the-outline-an-attempt-to-build-a-bolder-kind-of-news-site-appears-to-have-met-its-end/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Joshua Topolsky"
+  ],
+  "investors": [],
+  "why_now": "Independent media now grows through paid subscriptions and newsletters rather than ads alone.",
+  "successors": []
  },
  {
   "name": "Stay Alfred",
@@ -3027,7 +3065,10 @@
   "sources": [
    "https://shorttermrentalz.com/news/stay-alfred-closure-permanent/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Apartment-hotels survive with flexible revenue-share deals with landlords instead of fixed leases.",
+  "successors": []
  },
  {
   "name": "VICIS",
@@ -3046,7 +3087,15 @@
   "sources": [
    "https://www.nytimes.com/2019/12/17/sports/football/football-helmet-vicis.html"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Sam Browd",
+   "Per Reinhall",
+   "Dave Marver"
+  ],
+  "investors": [],
+  "why_now": "Safety ratings for helmets now reward better designs, giving a measurable selling point.",
+  "successors": []
  },
  {
   "name": "Omni",
@@ -3071,6 +3120,13 @@
    "Tom McLeod",
    "Aaron Wiener",
    "Adam Dexter"
+  ],
+  "investors": [
+   "Founders Fund"
+  ],
+  "why_now": "Storage pickup works as a logistics business at scale; rental marketplaces on top are a separate, harder business.",
+  "successors": [
+   "Clutter: storage pickup company that took over Omni's storage customers"
   ]
  },
  {
@@ -3089,7 +3145,12 @@
   "sources": [
    "https://thespoon.tech/kettlebell-kitchen-shuts-down-its-prepared-meal-delivery-service/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Fitness meal companies now ship nationally from central kitchens instead of delivering locally.",
+  "successors": [
+   "Factor: prepared meals shipped nationally from central kitchens"
+  ]
  },
  {
   "name": "Inboard Technology",
@@ -3108,7 +3169,10 @@
   "sources": [
    "https://www.theverge.com/2019/11/1/20943500/inboard-technology-electric-skateboard-scooters-layoffs-sale-liquidation"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Electric boards and scooters are cheap commodities now; brands win on service and repairs.",
+  "successors": []
  },
  {
   "name": "8tracks",
@@ -3127,7 +3191,15 @@
   "sources": [
    "https://blog.8tracks.com/2019/12/26/to-everything-there-is-a-season/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "David Porter"
+  ],
+  "investors": [],
+  "why_now": "User-made playlists won once they lived inside licensed streaming apps.",
+  "successors": [
+   "Spotify: user-made playlists inside a licensed catalog"
+  ]
  },
  {
   "name": "Homepolish",
@@ -3146,7 +3218,15 @@
   "sources": [
    "http://nymag.com/intelligencer/2019/09/interior-design-startup-homepolish-company-is-out-of-money.html"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Noa Santos"
+  ],
+  "investors": [],
+  "why_now": "Matching clients with designers works as a lightweight marketplace without carrying designers' pay.",
+  "successors": [
+   "Havenly: online interior design with simpler, cheaper deliverables"
+  ]
  },
  {
   "name": "Laundroid (Seven Dreamers)",
@@ -3165,7 +3245,13 @@
   "sources": [
    "https://www.engadget.com/2019/04/23/laundroid-robot-seven-dreamers-bankruptcy/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Shin Sakane"
+  ],
+  "investors": [],
+  "why_now": "Robotics for laundry is moving to commercial laundries, where volume justifies the cost.",
+  "successors": []
  },
  {
   "name": "Lesara",
@@ -3188,6 +3274,11 @@
   "verified": false,
   "founders": [
    "Roman Kirsch"
+  ],
+  "investors": [],
+  "why_now": "Fast fashion online is now won by tiny test batches and data-driven reordering.",
+  "successors": [
+   "Shein: makes tiny batches and reorders only what sells"
   ]
  },
  {
@@ -3207,7 +3298,15 @@
   "sources": [
    "https://medium.com/@mmmichaelfox/the-shoes-of-prey-journey-ends-34634925f1f"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Jodie Fox",
+   "Michael Fox",
+   "Mike Knapp"
+  ],
+  "investors": [],
+  "why_now": "Custom products sell when the customer gets a strong default design and only a few choices.",
+  "successors": []
  },
  {
   "name": "Arrivo",
@@ -3227,7 +3326,13 @@
    "https://www.theverge.com/2018/12/14/18128848/hyperloop-arrivo-furloughs-layoffs-money-trouble",
    "https://en.wikipedia.org/wiki/Arrivo"
   ],
-  "verified": true
+  "verified": true,
+  "founders": [
+   "Brogan BamBrogan"
+  ],
+  "investors": [],
+  "why_now": "New transport ideas need a government partner and a funded corridor before building.",
+  "successors": []
  },
  {
   "name": "Naya Health",
@@ -3246,7 +3351,15 @@
   "sources": [
    "https://www.cnbc.com/2019/01/03/naya-health-the-breast-pump-company-that-went-dark-has-officially-shut-down.html"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Janica Alvarez"
+  ],
+  "investors": [],
+  "why_now": "Wearable breast pumps proved mothers pay for comfort and freedom of movement.",
+  "successors": [
+   "Willow: wearable, quiet breast pump"
+  ]
  },
  {
   "name": "Poppy",
@@ -3264,7 +3377,15 @@
   "sources": [
    "https://web.archive.org/web/20190610200611/https://blog.meetpoppy.com/2018/12/03/discontinuing-poppy/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Avni Patel Thompson"
+  ],
+  "investors": [],
+  "why_now": "Backup childcare sells best to employers as a benefit, where the employer pays.",
+  "successors": [
+   "Bright Horizons: employer-paid backup childcare"
+  ]
  },
  {
   "name": "Airware",
@@ -3284,7 +3405,18 @@
    "https://techcrunch.com/2018/09/14/airware-shuts-down/",
    "https://en.wikipedia.org/wiki/Airware"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Jonathan Downey"
+  ],
+  "investors": [
+   "Andreessen Horowitz",
+   "Kleiner Perkins"
+  ],
+  "why_now": "Drone software succeeds by working with cheap off-the-shelf drones rather than custom hardware.",
+  "successors": [
+   "DroneDeploy: mapping software for off-the-shelf DJI drones"
+  ]
  },
  {
   "name": "Alta Motors",
@@ -3303,7 +3435,10 @@
    "https://electrek.co/2018/10/18/alta-motors-closing-operations/",
    "https://en.wikipedia.org/wiki/Alta_Motors"
   ],
-  "verified": true
+  "verified": true,
+  "investors": [],
+  "why_now": "Electric off-road bikes are now made by large makers with dealer networks.",
+  "successors": []
  },
  {
   "name": "Defy Media",
