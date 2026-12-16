@@ -594,7 +594,7 @@
  },
  {
   "name": "Clinkle",
-  "founded_year": 2011,
+  "founded_year": 2012,
   "shutdown_year": 2016,
   "country": "USA",
   "industry": "Fintech",
@@ -707,12 +707,12 @@
  {
   "name": "Ozy Media",
   "founded_year": 2013,
-  "shutdown_year": 2021,
+  "shutdown_year": 2023,
   "country": "USA",
   "industry": "Media & entertainment",
   "funding_usd": null,
   "what_it_did": "Digital media brand with newsletters, shows and events.",
-  "why_it_failed": "Reporting revealed inflated audience numbers and an executive impersonating a YouTube employee on an investor call. Advertisers and investors pulled away and the founder was later convicted of fraud.",
+  "why_it_failed": "Reporting revealed inflated audience numbers and an executive impersonating a YouTube employee on an investor call. Advertisers and investors pulled away; it briefly tried to reopen, closed for good in 2023, and the founder was later convicted of fraud.",
   "reasons": [
    "fraud"
   ],
@@ -779,7 +779,7 @@
  },
  {
   "name": "Nikola",
-  "founded_year": 2015,
+  "founded_year": 2014,
   "shutdown_year": 2025,
   "country": "USA",
   "industry": "Mobility",
@@ -3058,7 +3058,7 @@
  {
   "name": "Flytenow",
   "founded_year": 2013,
-  "shutdown_year": 2016,
+  "shutdown_year": 2015,
   "country": "USA",
   "industry": "Travel",
   "funding_usd": null,
