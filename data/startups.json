@@ -3967,7 +3967,16 @@
    "https://www.crowdfundinsider.com/2016/12/93666-vidangel-just-crowdfunded-10m-using-reg-now-court-orders-video-streaming-business-shut/",
    "https://en.wikipedia.org/wiki/VidAngel"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Neal Harmon",
+   "Jeffrey Harmon"
+  ],
+  "investors": [],
+  "why_now": "Family-friendly viewers pay for original content made for them, avoiding fights over others' films.",
+  "successors": [
+   "Angel Studios: VidAngel's own pivot to original family content"
+  ]
  },
  {
   "name": "Kitchensurfing",
@@ -3985,7 +3994,10 @@
   "sources": [
    "https://web.archive.org/web/20180316165036/https://www.recode.net/2016/4/15/11586178/on-demand-chef-service-kitchensurfing-shuts-down"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Private chef bookings work as a premium, occasional service rather than everyday dinners.",
+  "successors": []
  },
  {
   "name": "BlackJet",
@@ -4003,7 +4015,12 @@
   "sources": [
    "http://fortune.com/2016/05/05/blackjet-grounded/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Semi-private jet flights on fixed routes from private terminals fill planes reliably.",
+  "successors": [
+   "JSX: semi-private flights on fixed routes from private terminals"
+  ]
  },
  {
   "name": "Dinner Lab",
@@ -4021,7 +4038,10 @@
   "sources": [
    "http://www.forbes.com/sites/forbestreptalks/2016/05/24/how-dinner-lab-blew-through-10-million-on-a-failed-restaurant-startup/2/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Pop-up dining works as ticketed events sold through existing booking platforms.",
+  "successors": []
  },
  {
   "name": "Shuddle",
@@ -4039,7 +4059,12 @@
   "sources": [
    "https://www.engadget.com/2016/04/15/shuddle-ride-sharing-service-shuts-down/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Kids' transport sells to school districts that need to fill driver shortages.",
+  "successors": [
+   "HopSkipDrive: kids' rides sold to school districts"
+  ]
  },
  {
   "name": "Leap Transit",
@@ -4058,7 +4083,12 @@
    "https://www.nytimes.com/2015/10/15/technology/behind-the-failure-of-leap-transits-gentrified-buses-in-san-francisco.html",
    "https://en.wikipedia.org/wiki/Leap_Transit"
   ],
-  "verified": true
+  "verified": true,
+  "investors": [],
+  "why_now": "Private shuttles work best as software and services for cities and employers.",
+  "successors": [
+   "Via: on-demand shuttle software sold to cities and transit agencies"
+  ]
  },
  {
   "name": "Prismatic",
@@ -4077,7 +4107,10 @@
   "sources": [
    "http://blog.getprismatic.com/next-chapter/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Personalised feeds are now built into big platforms; standalone readers win on a niche.",
+  "successors": []
  },
  {
   "name": "Wyre",
@@ -4097,7 +4130,16 @@
    "https://www.axios.com/2023/01/03/wyre-shutdown-crypto-winter",
    "https://siliconangle.com/2023/01/04/report-crypto-payments-company-wyre-shut/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Michael Dunworth",
+   "Ioannis Giannaros"
+  ],
+  "investors": [],
+  "why_now": "Stablecoin payments are growing fast as rules become clearer.",
+  "successors": [
+   "MoonPay: crypto buying built into other apps"
+  ]
  },
  {
   "name": "Tessera",
@@ -4115,7 +4157,10 @@
   "sources": [
    "https://www.coindesk.com/web3/2023/05/12/paradigm-backed-nft-ownership-platform-tessera-is-shutting-down/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Fractional ownership is shifting to assets with steady value, like art and real estate.",
+  "successors": []
  },
  {
   "name": "Formfunction",
@@ -4133,7 +4178,10 @@
   "sources": [
    "https://cointelegraph.com/news/formfunction-to-shutter-marketplace-amid-solana-nft-slump"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Digital art sales now rely on artists' own audiences more than on NFT marketplaces.",
+  "successors": []
  },
  {
   "name": "Nuri",
@@ -4158,7 +4206,10 @@
    "Jörg von Minckwitz",
    "Jan Goslicki",
    "Benjamin P. Jones"
-  ]
+  ],
+  "investors": [],
+  "why_now": "Crypto features are now added to established banking apps instead of offered by small banks.",
+  "successors": []
  },
  {
   "name": "GloriFi",
@@ -4177,7 +4228,13 @@
   "sources": [
    "https://www.bankingdive.com/news/neobank-glorifi-shuts-down-anti-woke-conservative-bank-esg/637197/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Toby Neugebauer"
+  ],
+  "investors": [],
+  "why_now": "Values-based banks still need a strong core product and cost control, not just a brand message.",
+  "successors": []
  },
  {
   "name": "Clim8",
@@ -4195,7 +4252,10 @@
   "sources": [
    "https://www.fintechfutures.com/2023/03/sustainable-investment-fintech-clim8-shutters/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Green investing is now offered as an option inside big investing platforms.",
+  "successors": []
  },
  {
   "name": "WingoCard",
@@ -4213,7 +4273,10 @@
   "sources": [
    "https://www.fintechfutures.com/2022/05/teen-financial-literacy-app-wingocard-shuts-down/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Teen money apps win through parent-paid plans and partnerships with banks.",
+  "successors": []
  },
  {
   "name": "Gavelytics",
@@ -4232,7 +4295,12 @@
   "sources": [
    "https://www.lawnext.com/2022/06/litigation-analytics-company-gavelytics-is-shutting-down-tomorrow.html"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Legal analytics sells best bundled into the research tools lawyers already pay for.",
+  "successors": [
+   "Lex Machina: litigation analytics bundled with LexisNexis"
+  ]
  },
  {
   "name": "Chisel AI",
@@ -4250,7 +4318,10 @@
   "sources": [
    "https://coverager.com/ai-software-startup-chisel-ai-shuts-down/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Large language models now read insurance documents well, making this cheaper to build.",
+  "successors": []
  },
  {
   "name": "OnwardMobility",
@@ -4269,7 +4340,10 @@
   "sources": [
    "https://www.itpro.com/mobile/mobile-phones/362724/blackberry-revival-dead-onwardmobility-shuts-down"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Physical-keyboard phones remain a small niche served by small makers.",
+  "successors": []
  },
  {
   "name": "Brideside",
@@ -4288,7 +4362,12 @@
    "https://www.retaildive.com/news/wedding-apparel-retailer-brideside-abruptly-shuts-down/589286/",
    "https://en.wikipedia.org/wiki/Brideside"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Bridesmaid dresses sell online when made to order with free samples.",
+  "successors": [
+   "Azazie: made-to-order bridesmaid dresses sold online"
+  ]
  },
  {
   "name": "Trover",
@@ -4306,7 +4385,10 @@
   "sources": [
    "https://www.geekwire.com/2020/photo-sharing-startup-trover-started-rich-barton-acquired-expedia-closing/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Travel inspiration now comes from short video and maps apps.",
+  "successors": []
  },
  {
   "name": "Rubica",
@@ -4324,7 +4406,10 @@
   "sources": [
    "https://www.geekwire.com/2020/seattle-cybersecurity-startup-rubica-shuts-running-cash/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Consumer security sells through bundles with phone carriers, banks or insurers.",
+  "successors": []
  },
  {
   "name": "Sorabel",
