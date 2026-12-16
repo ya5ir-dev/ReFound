@@ -5469,5 +5469,293 @@
   ],
   "investors": [],
   "verified": false
+ },
+ {
+  "name": "Turntable.fm",
+  "founded_year": 2011,
+  "shutdown_year": 2013,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Online rooms where friends took turns as DJs and played music for each other.",
+  "why_it_failed": "It went viral, but every song streamed cost licensing fees and the site earned almost nothing. Licensing limits also blocked it outside the US. It shut down in 2013.",
+  "reasons": [
+   "regulation-legal",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Social listening works inside services that already have music licences.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turntable.fm"
+  ],
+  "why_now": "Big streaming apps now offer group listening, showing the demand was real.",
+  "successors": [
+   "Spotify Jam: group listening inside a licensed app"
+  ],
+  "founders": [
+   "Billy Chasen",
+   "Joseph Perla"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Pono",
+  "founded_year": 2012,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": 6200000,
+  "what_it_did": "High-resolution portable music player and download store backed by Neil Young.",
+  "why_it_failed": "Most listeners could not hear the difference from good streaming, and few wanted to carry a second device. Phones and streaming won. The store closed in 2017.",
+  "reasons": [
+   "no-market-need",
+   "competition"
+  ],
+  "opportunity": "Audiophiles pay for quality as a premium tier inside the apps they already use.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pono_(digital_music_service)"
+  ],
+  "why_now": "Lossless audio is now included in mainstream streaming apps.",
+  "successors": [
+   "Apple Music and Tidal lossless: high-res audio with no extra device"
+  ],
+  "founders": [
+   "Neil Young"
+  ],
+  "investors": [
+   "Kickstarter backers"
+  ],
+  "verified": false
+ },
+ {
+  "name": "Ouya",
+  "founded_year": 2012,
+  "shutdown_year": 2015,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Cheap Android-based home game console funded on Kickstarter.",
+  "why_it_failed": "Its 2012 Kickstarter raised about $8.6M, but the console had laggy controls and few great games. Players already gamed on phones and bigger consoles. Razer bought its assets in 2015 and later shut the store.",
+  "reasons": [
+   "product-flaws",
+   "no-market-need",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Indie games found their audience on PCs and phones; a store for great curation still matters.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ouya"
+  ],
+  "why_now": "Cloud gaming lets cheap devices play big games without special hardware.",
+  "successors": [
+   "Steam Deck: handheld that plays an existing huge game library"
+  ],
+  "founders": [
+   "Julie Uhrman"
+  ],
+  "investors": [
+   "Kickstarter backers"
+  ],
+  "verified": false
+ },
+ {
+  "name": "Lytro",
+  "founded_year": 2006,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Light-field cameras that let you refocus a photo after taking it.",
+  "why_it_failed": "The feature was clever but most people did not need it, and image quality was low. Phone cameras kept improving. A later pivot to film and VR cameras did not pay off, and it closed in 2018.",
+  "reasons": [
+   "no-market-need",
+   "pivot-failed",
+   "competition"
+  ],
+  "opportunity": "Computational photography won once it was built into phones people already carry.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lytro"
+  ],
+  "why_now": "Phones now offer portrait refocus using software, proving the idea in a different form.",
+  "successors": [
+   "Smartphone portrait modes: refocus after shooting using software"
+  ],
+  "founders": [
+   "Ren Ng"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Boosted",
+  "founded_year": 2012,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Popular electric skateboards and, later, an electric scooter.",
+  "why_it_failed": "The boards were loved but costly to build and repair. A push into scooters drained cash just as cheap competitors flooded the market. It ran out of money in 2020 and sold its assets.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-unit-economics",
+   "competition"
+  ],
+  "opportunity": "Electric personal transport is a lasting market; brands that own service and repairs keep customers.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boosted_(company)"
+  ],
+  "why_now": "Cities have built more bike lanes, and batteries are cheaper.",
+  "successors": [
+   "Onewheel: niche electric boards with a loyal following"
+  ],
+  "founders": [
+   "John Ulmen",
+   "Sanjay Dastoor",
+   "Matthew Tran"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Rethink Robotics",
+  "founded_year": 2008,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Friendly factory robots, Baxter and Sawyer, designed to work safely next to people.",
+  "why_it_failed": "Baxter was not precise or fast enough for many factory jobs. Rival Universal Robots sold arms that did the job better. A planned sale fell through and it closed in 2018.",
+  "reasons": [
+   "product-flaws",
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Collaborative robots are now common; the winners focused on precision and easy setup.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rethink_Robotics"
+  ],
+  "why_now": "AI vision and cheaper arms make robots easier to set up for small factories.",
+  "successors": [
+   "Universal Robots: precise, easy-to-program collaborative arms"
+  ],
+  "founders": [
+   "Rodney Brooks",
+   "Ann Whittaker"
+  ],
+  "investors": [
+   "Bezos Expeditions",
+   "Charles River Ventures"
+  ],
+  "verified": false
+ },
+ {
+  "name": "Zano",
+  "founded_year": 2014,
+  "shutdown_year": 2015,
+  "country": "UK",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Palm-sized selfie drone that became one of Europe's biggest Kickstarter campaigns.",
+  "why_it_failed": "It raised over $3M from backers before the product was ready. The team could not make the drone work as promised, and the company was liquidated in 2015 with most backers getting nothing.",
+  "reasons": [
+   "product-flaws",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Hardware crowdfunding works when there is a working prototype and a costed factory plan.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Torquing_Zano"
+  ],
+  "why_now": "Small folding drones from big makers now do what Zano promised.",
+  "successors": [
+   "DJI Mini: small, reliable camera drones"
+  ],
+  "founders": [],
+  "investors": [
+   "Kickstarter backers"
+  ],
+  "verified": false
+ },
+ {
+  "name": "Sidecar",
+  "founded_year": 2011,
+  "shutdown_year": 2015,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "One of the first apps for ordinary drivers to give paid rides.",
+  "why_it_failed": "It helped invent ridesharing, but Uber and Lyft raised far more money and outspent it on drivers and riders. A pivot to delivery did not save it. It shut down at the end of 2015.",
+  "reasons": [
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "In winner-take-most markets, pick a niche you can dominate rather than fight head-on.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sidecar_(company)"
+  ],
+  "why_now": "Niche transport, like kids' rides or medical trips, still has room for focused players.",
+  "successors": [
+   "Uber and Lyft: raised far more and scaled nationally"
+  ],
+  "founders": [
+   "Sunil Paul",
+   "Jahan Khanna"
+  ],
+  "investors": [
+   "Union Square Ventures",
+   "Lightspeed Venture Partners"
+  ],
+  "verified": false
+ },
+ {
+  "name": "Shyp",
+  "founded_year": 2013,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": 62000000,
+  "what_it_did": "App that picked up, packed and shipped your items for you.",
+  "why_it_failed": "Cheap pickups for single items lost money, and expanding to new cities multiplied losses. A pivot to small businesses came too late. It shut down in 2018.",
+  "reasons": [
+   "bad-unit-economics",
+   "scaled-too-fast"
+  ],
+  "opportunity": "Shipping help sells to small online sellers who ship often, not to occasional consumers.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shyp"
+  ],
+  "why_now": "Online sellers have grown, and they need cheap, simple shipping.",
+  "successors": [
+   "ShipBob: fulfilment for online sellers who ship every day"
+  ],
+  "founders": [
+   "Kevin Gibbon",
+   "Joshua Scott",
+   "Jack Smith"
+  ],
+  "investors": [
+   "Kleiner Perkins"
+  ],
+  "verified": false
+ },
+ {
+  "name": "Luxe",
+  "founded_year": 2013,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "On-demand valet app: a driver met you and parked your car.",
+  "why_it_failed": "Each valet trip needed paid staff, so costs stayed high. It shifted to car-care services for businesses, then Volvo bought it in 2017 and closed the consumer app.",
+  "reasons": [
+   "bad-unit-economics",
+   "pivot-failed",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Car services work when bundled with something the customer already pays for, like a car subscription.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luxe_(company)"
+  ],
+  "why_now": "Carmakers now sell service subscriptions where pickup and delivery are included.",
+  "successors": [],
+  "verified": false
  }
 ]
