@@ -13,5 +13,20 @@
   "name": "eToys.com",
   "page": "https://en.wikipedia.org/wiki/EToys.com",
   "problem": "shut down 2001, Wikipedia says 2009"
+ },
+ {
+  "name": "theGlobe.com",
+  "page": "https://en.wikipedia.org/wiki/TheGlobe.com",
+  "problem": "shut down 2001, Wikipedia says 2008"
+ },
+ {
+  "name": "Coda Automotive",
+  "page": "https://en.wikipedia.org/wiki/Coda_Automotive",
+  "problem": "shut down 2013, Wikipedia says 2016"
+ },
+ {
+  "name": "Britishvolt",
+  "page": "https://en.wikipedia.org/wiki/Britishvolt",
+  "problem": "shut down 2023, Wikipedia says 2024"
  }
 ]

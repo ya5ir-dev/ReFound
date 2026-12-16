@@ -5038,7 +5038,7 @@
    "Robert Levitan"
   ],
   "investors": [],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Beenz.com",
@@ -5066,7 +5066,7 @@
    "Charles Cohen"
   ],
   "investors": [],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Pseudo.com",
@@ -5152,7 +5152,7 @@
    "Chad Shackley"
   ],
   "investors": [],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Value America",
@@ -5184,7 +5184,7 @@
    "Vulcan Ventures (Paul Allen)",
    "FedEx"
   ],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Urbanfetch",
@@ -5212,7 +5212,7 @@
    "Ross Stevens"
   ],
   "investors": [],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Lernout & Hauspie",
@@ -5273,7 +5273,7 @@
    "Comcast",
    "Cox Communications"
   ],
-  "verified": false
+  "verified": true
  },
  {
   "name": "LimeWire",
@@ -5325,7 +5325,7 @@
    "Kim Dotcom"
   ],
   "investors": [],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Wesabe",
@@ -5356,7 +5356,7 @@
   "investors": [
    "Union Square Ventures"
   ],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Pownce",
@@ -5413,7 +5413,7 @@
    "Petteri Koponen"
   ],
   "investors": [],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Posterous",
@@ -5646,7 +5646,7 @@
    "Ren Ng"
   ],
   "investors": [],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Boosted",
@@ -5676,7 +5676,7 @@
    "Matthew Tran"
   ],
   "investors": [],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Rethink Robotics",
@@ -5708,7 +5708,7 @@
    "Bezos Expeditions",
    "Charles River Ventures"
   ],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Zano",
@@ -5797,7 +5797,7 @@
   "investors": [
    "Kleiner Perkins"
   ],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Luxe",
@@ -5819,8 +5819,11 @@
   ],
   "why_now": "Carmakers now sell service subscriptions where pickup and delivery are included.",
   "successors": [],
-  "verified": false,
-  "founders": [],
+  "verified": true,
+  "founders": [
+   "Curtis Lee",
+   "Craig Martin"
+  ],
   "investors": []
  },
  {
@@ -5880,7 +5883,7 @@
    "Mike Hanrahan"
   ],
   "investors": [],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Ofo",
@@ -5911,7 +5914,7 @@
    "Alibaba",
    "Didi Chuxing"
   ],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Byton",
@@ -5932,8 +5935,11 @@
   ],
   "why_now": "Contract manufacturers now build cars for brands that don't own factories.",
   "successors": [],
-  "verified": false,
-  "founders": [],
+  "verified": true,
+  "founders": [
+   "Carsten Breitfeld",
+   "Daniel Kirchert"
+  ],
   "investors": []
  },
  {
@@ -5962,7 +5968,7 @@
    "Ulrich Kranz"
   ],
   "investors": [],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Fisker Inc.",
@@ -5990,7 +5996,7 @@
    "Geeta Gupta-Fisker"
   ],
   "investors": [],
-  "verified": false
+  "verified": true
  },
  {
   "name": "Lilium",
@@ -6011,7 +6017,12 @@
   "why_now": "Battery energy density keeps improving, which helps short electric flights.",
   "successors": [],
   "verified": false,
-  "founders": [],
+  "founders": [
+   "Sebastian Born",
+   "Matthias Meiner",
+   "Patrick Nathen",
+   "Daniel Wiegand"
+  ],
   "investors": []
  },
  {
@@ -6100,10 +6111,13 @@
    "Richard Tom"
   ],
   "investors": [],
-  "verified": false
+  "verified": true
  },
  {
-  "founders": [],
+  "founders": [
+   "Sankaet Pathak",
+   "Bryan Keltner"
+  ],
   "investors": [],
   "successors": [],
   "name": "Synapse",
@@ -6124,7 +6138,7 @@
    "https://en.wikipedia.org/wiki/Synapse_Financial_Technologies"
   ],
   "why_now": "Regulators now push banks to check their fintech partners' records closely, rewarding careful providers.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [],
@@ -6148,7 +6162,7 @@
    "https://en.wikipedia.org/wiki/Wirecard"
   ],
   "why_now": "Regulators and investors now scrutinise payment companies' cash far more closely.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6176,7 +6190,7 @@
    "https://en.wikipedia.org/wiki/Greensill_Capital"
   ],
   "why_now": "Invoice data from accounting software makes lending to small suppliers easier to price.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6205,7 +6219,7 @@
    "https://en.wikipedia.org/wiki/Simple_(bank)"
   ],
   "why_now": "Neobanks like Chime and Monzo grew large by earning money from card fees and lending.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6285,7 +6299,7 @@
    "https://en.wikipedia.org/wiki/Voyager_Digital"
   ],
   "why_now": "Regulators now require clear risk disclosures for crypto lending products.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6314,7 +6328,7 @@
    "https://en.wikipedia.org/wiki/BlockFi"
   ],
   "why_now": "Clearer crypto rules make compliant lending products possible.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6340,7 +6354,7 @@
    "https://en.wikipedia.org/wiki/Three_Arrows_Capital"
   ],
   "why_now": "On-chain data makes it easier to track a fund's positions and debts.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6365,7 +6379,7 @@
    "https://en.wikipedia.org/wiki/Quadriga_(cryptocurrency_exchange)"
   ],
   "why_now": "Multi-party custody tools make one-person control unnecessary.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6664,7 +6678,7 @@
    "https://en.wikipedia.org/wiki/Edmodo"
   ],
   "why_now": "Schools now buy edtech centrally, and AI can save teachers real grading time.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [],
@@ -6693,7 +6707,7 @@
    "https://en.wikipedia.org/wiki/Haven_Healthcare"
   ],
   "why_now": "Employers face rising health costs and are open to direct-contract health plans.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6726,7 +6740,7 @@
    "https://en.wikipedia.org/wiki/Convoy_(company)"
   ],
   "why_now": "AI can automate freight paperwork and quoting for existing brokers.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6757,7 +6771,7 @@
    "https://en.wikipedia.org/wiki/Hopin_(company)"
   ],
   "why_now": "Companies still run webinars and hybrid events, but buy cheaper, simpler tools.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6789,7 +6803,7 @@
    "https://en.wikipedia.org/wiki/Humane_Inc."
   ],
   "why_now": "AI models are now fast enough for real voice assistants.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6818,7 +6832,7 @@
    "https://en.wikipedia.org/wiki/Builder.ai"
   ],
   "why_now": "AI coding assistants can now produce working apps from a description.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6848,7 +6862,7 @@
    "https://en.wikipedia.org/wiki/Sonder_(company)"
   ],
   "why_now": "Building owners want flexible income, and revenue-sharing management deals are common.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6908,7 +6922,7 @@
    "https://en.wikipedia.org/wiki/Deliv"
   ],
   "why_now": "Stores now use local branches as mini-warehouses for fast delivery.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -6963,7 +6977,7 @@
    "https://en.wikipedia.org/wiki/Meta_(augmented_reality_company)"
   ],
   "why_now": "Big tech now sells AR and mixed-reality headsets that apps can target.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -7023,7 +7037,7 @@
    "https://en.wikipedia.org/wiki/Made.com"
   ],
   "why_now": "Shoppers are used to buying furniture online, and nearshoring cuts shipping risk.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -7056,7 +7070,7 @@
    "https://en.wikipedia.org/wiki/Northvolt"
   ],
   "why_now": "Europe still wants local batteries, and new chemistries are emerging.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -7202,7 +7216,7 @@
    "https://en.wikipedia.org/wiki/Gorillas_(company)"
   ],
   "why_now": "In India, quick commerce works because of dense cities and low delivery costs.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -7232,7 +7246,7 @@
    "https://en.wikipedia.org/wiki/Zymergen"
   ],
   "why_now": "AI protein design is speeding up biology work.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -7324,7 +7338,7 @@
    "https://en.wikipedia.org/wiki/Koo_(social_network)"
   ],
   "why_now": "Hundreds of millions of Indians now go online in their own languages.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
@@ -7380,7 +7394,7 @@
    "https://en.wikipedia.org/wiki/Mixer_(service)"
   ],
   "why_now": "Streamers are spreading across platforms as they look for better revenue shares.",
-  "verified": false
+  "verified": true
  },
  {
   "founders": [
