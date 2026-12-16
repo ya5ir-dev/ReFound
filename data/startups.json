@@ -1290,7 +1290,13 @@
   "founders": [
    "Ankiti Bose",
    "Dhruv Kapoor"
-  ]
+  ],
+  "investors": [
+   "Sequoia Capital India",
+   "Temasek"
+  ],
+  "why_now": "Software and financing for small garment makers still has demand, with tighter governance and audited accounts.",
+  "successors": []
  },
  {
   "name": "Lordstown Motors",
@@ -1313,6 +1319,14 @@
   "verified": false,
   "founders": [
    "Steve Burns"
+  ],
+  "investors": [
+   "General Motors",
+   "Foxconn"
+  ],
+  "why_now": "Electric pickups reached the market through makers that already had factories and dealers.",
+  "successors": [
+   "Ford F-150 Lightning: an established maker's electric pickup"
   ]
  },
  {
@@ -1336,7 +1350,13 @@
   "verified": false,
   "founders": [
    "Trevor Milton"
-  ]
+  ],
+  "investors": [
+   "CNH Industrial",
+   "Bosch"
+  ],
+  "why_now": "Battery and hydrogen trucks are being proven with fleet pilots and published test data.",
+  "successors": []
  },
  {
   "name": "Washio",
@@ -1361,6 +1381,11 @@
    "Jordan Metzner",
    "Bob Wall",
    "Juan Dulanto"
+  ],
+  "investors": [],
+  "why_now": "Laundry pickup works with fixed delivery windows and dense routes rather than on-demand trips.",
+  "successors": [
+   "Rinse: scheduled laundry pickup that grew city by city"
   ]
  },
  {
@@ -1380,7 +1405,12 @@
   "sources": [
    "http://www.pymnts.com/whats-hot-2/2017/sprig-couldnt-cut-it-in-food-delivery-space/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Prepared-meal companies now ship from central kitchens or use existing restaurants rather than cooking and delivering on demand.",
+  "successors": [
+   "CookUnity: marketplace of chef-made prepared meals"
+  ]
  },
  {
   "name": "Beepi",
@@ -1399,7 +1429,16 @@
   "sources": [
    "https://techcrunch.com/2017/02/16/car-startup-beepi-sold-for-parts-after-potential-exits-to-fair-and-then-dgdg-broke-down/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Ale Resnik",
+   "Owen Savir"
+  ],
+  "investors": [],
+  "why_now": "Online car selling works when the company controls inspection, delivery and financing.",
+  "successors": [
+   "Carvana: owns its inventory and handles inspection and delivery itself"
+  ]
  },
  {
   "name": "Zume Pizza",
@@ -1424,7 +1463,12 @@
   "founders": [
    "Alex Garden",
    "Julia Collins"
-  ]
+  ],
+  "investors": [
+   "SoftBank Vision Fund"
+  ],
+  "why_now": "Kitchen robotics is improving, but the businesses that last sell equipment to restaurants instead of running their own.",
+  "successors": []
  },
  {
   "name": "Argo AI",
@@ -1448,6 +1492,14 @@
   "founders": [
    "Bryan Salesky",
    "Peter Rander"
+  ],
+  "investors": [
+   "Ford",
+   "Volkswagen"
+  ],
+  "why_now": "Robotaxis now run commercially in some cities, after years of patient testing in limited areas.",
+  "successors": [
+   "Waymo: driverless rides in a few cities, expanded slowly"
   ]
  },
  {
@@ -1468,7 +1520,15 @@
   "sources": [
    "https://www.engadget.com/kittyhawk-is-shutting-down-214542598.html"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Sebastian Thrun"
+  ],
+  "investors": [
+   "Larry Page"
+  ],
+  "why_now": "Electric aircraft makers are working through certification, and drones for delivery are an easier first market.",
+  "successors": []
  },
  {
   "name": "Essential Products",
@@ -1492,6 +1552,15 @@
   "founders": [
    "Andy Rubin",
    "Matt Hershenson"
+  ],
+  "investors": [
+   "Tencent",
+   "Foxconn",
+   "Redpoint Ventures"
+  ],
+  "why_now": "Design-led Android phones can still win fans with tight launches and strong carrier deals.",
+  "successors": [
+   "Nothing: design-led Android phones with focused launches"
   ]
  },
  {
@@ -1511,7 +1580,21 @@
   "sources": [
    "https://venturebeat.com/2019/04/29/robotics-startup-anki-shuts-down-after-burning-through-almost-200-million/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Boris Sofman",
+   "Mark Palatucci",
+   "Hanns Tappeiner"
+  ],
+  "investors": [
+   "Andreessen Horowitz",
+   "Index Ventures",
+   "JPMorgan Chase"
+  ],
+  "why_now": "Language models make small robot companions much smarter for the same hardware cost.",
+  "successors": [
+   "Digital Dream Labs: bought the Vector and Cozmo robots and kept them alive"
+  ]
  },
  {
   "name": "Starsky Robotics",
@@ -1530,7 +1613,20 @@
   "sources": [
    "https://medium.com/starsky-robotics-blog/the-end-of-starsky-robotics-acb8a6a8a5f5"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Stefan Seltz-Axmacher",
+   "Kartik Tiwari"
+  ],
+  "investors": [
+   "Y Combinator",
+   "Shasta Ventures",
+   "Trucks VC"
+  ],
+  "why_now": "Driverless trucks began running commercially on Texas highways in 2025.",
+  "successors": [
+   "Aurora: driverless freight trucks on Texas highways"
+  ]
  },
  {
   "name": "Kite",
@@ -1550,7 +1646,16 @@
   "sources": [
    "https://www.kite.com/blog/product/kite-is-saying-farewell/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Adam Smith"
+  ],
+  "investors": [],
+  "why_now": "AI coding assistants became a huge market once large models made suggestions good enough to pay for.",
+  "successors": [
+   "GitHub Copilot: AI code suggestions bundled with GitHub",
+   "Cursor: an editor built around an AI assistant"
+  ]
  },
  {
   "name": "Houseparty",
@@ -1569,7 +1674,19 @@
   "sources": [
    "https://techcrunch.com/2021/09/09/epic-games-to-shut-down-houseparty-in-october-including-the-video-chat-fortnite-mode-feature/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Ben Rubin",
+   "Sima Sistani"
+  ],
+  "investors": [
+   "Sequoia Capital",
+   "Greylock Partners"
+  ],
+  "why_now": "Group video and voice hangouts last when tied to a shared activity like gaming.",
+  "successors": [
+   "Discord: always-on voice rooms for groups and gamers"
+  ]
  },
  {
   "name": "Periscope",
@@ -1588,7 +1705,17 @@
   "sources": [
    "https://periscope.medium.com/farewell-periscope-164db2742b7c"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Kayvon Beykpour",
+   "Joe Bernstein"
+  ],
+  "investors": [],
+  "why_now": "Live streaming thrives with tipping and subscriptions that pay streamers.",
+  "successors": [
+   "Twitch: live streaming with subscriptions and tips",
+   "TikTok Live: live video with gifts inside a huge app"
+  ]
  },
  {
   "name": "Doppler Labs",
@@ -1613,6 +1740,11 @@
    "Noah Kraft",
    "Fritz Lanman",
    "Dan Wiggins"
+  ],
+  "investors": [],
+  "why_now": "Hearing features like noise control and hearing-aid modes are now built into mass-market earbuds.",
+  "successors": [
+   "Apple AirPods Pro: adaptive audio and a hearing-aid mode in mainstream earbuds"
   ]
  },
  {
@@ -1633,7 +1765,16 @@
    "https://medium.com/@hello/goodbye-hello-c62ea1f58d13",
    "https://en.wikipedia.org/wiki/Hello_(company)"
   ],
-  "verified": true
+  "verified": true,
+  "founders": [
+   "James Proud"
+  ],
+  "investors": [],
+  "why_now": "Sleep tracking sells when built into something people already use, with a subscription for insights.",
+  "successors": [
+   "Eight Sleep: sleep tracking built into a smart mattress cover",
+   "Oura: sleep tracking from a ring"
+  ]
  },
  {
   "name": "Lily Robotics",
@@ -1652,7 +1793,17 @@
   "sources": [
    "https://www.lily.camera/adventure-comes-end/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Antoine Balaresque",
+   "Henry Bradlow"
+  ],
+  "investors": [],
+  "why_now": "Self-flying camera drones work now, from makers that shipped hardware before taking preorders at scale.",
+  "successors": [
+   "Skydio: self-flying drones, later focused on business customers",
+   "DJI: reliable consumer drones shipped at scale"
+  ]
  },
  {
   "name": "Skully",
@@ -1671,7 +1822,14 @@
   "sources": [
    "http://lanesplitter.jalopnik.com/failed-hud-helmet-maker-skully-spent-r-d-money-on-strip-1785093398"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Marcus Weller",
+   "Mitch Weller"
+  ],
+  "investors": [],
+  "why_now": "Helmet add-ons with heads-up displays are cheaper to build than whole smart helmets.",
+  "successors": []
  },
  {
   "name": "Karhoo",
@@ -1691,7 +1849,15 @@
   "sources": [
    "https://techcrunch.com/2016/11/08/uber-competitor-karhoo-shuts-down-after-blowing-through-250m/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Daniel Ishag"
+  ],
+  "investors": [],
+  "why_now": "Taxi aggregation still works as a B2B service for airlines and travel companies rather than a consumer app.",
+  "successors": [
+   "Uber and Bolt: own both the riders and the drivers"
+  ]
  },
  {
   "name": "Coolest Cooler",
