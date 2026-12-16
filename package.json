@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "seed": "tsx --env-file=.env.local scripts/seed.mts",
-    "test": "tsx --test scripts/validate.test.ts"
+    "test": "tsx --test scripts/validate.test.ts",
+    "factcheck": "tsx scripts/factcheck.mts"
   },
   "dependencies": {
     "next": "16.5.1",
