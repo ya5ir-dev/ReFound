@@ -4890,5 +4890,292 @@
   "successors": [
    "Wildberries: full-catalog marketplace with its own pickup points"
   ]
+ },
+ {
+  "name": "theGlobe.com",
+  "founded_year": 1995,
+  "shutdown_year": 2001,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Early online community where users built personal pages and chatted around shared interests.",
+  "why_it_failed": "Its 1998 IPO jumped over 600% on the first day, but the business lived on banner ads. When the dot-com bubble burst, ad money vanished and it had no paid product to fall back on. It sold off its community and wound down.",
+  "reasons": [
+   "bad-unit-economics",
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Online communities make money when members pay or the community sells something, not from display ads alone.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/TheGlobe.com"
+  ],
+  "why_now": "Paid communities on platforms like Discord and Circle show members will pay to belong to the right group.",
+  "successors": [
+   "Facebook: grew with real identities and much better ad targeting"
+  ],
+  "founders": [
+   "Stephan Paternot",
+   "Todd Krizelman"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "GeoCities",
+  "founded_year": 1994,
+  "shutdown_year": 2009,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Free web hosting where anyone could build a homepage in themed 'neighborhoods'.",
+  "why_it_failed": "Yahoo bought it for about $3.6B in 1999, then struggled to make money from free pages. Users moved to blogs and social networks, which were easier to update. Yahoo shut it down in 2009.",
+  "reasons": [
+   "acquired-and-shut",
+   "competition"
+  ],
+  "opportunity": "Simple personal websites are still wanted, especially by creators who want a home they control.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/GeoCities"
+  ],
+  "why_now": "Link-in-bio pages and simple site builders show creators still want a personal page that is easy to update.",
+  "successors": [
+   "Linktree: one simple page that links to everything a creator does",
+   "Squarespace: easy personal websites paid for by subscription"
+  ],
+  "founders": [
+   "David Bohnett",
+   "John Rezner"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Flooz.com",
+  "founded_year": 1999,
+  "shutdown_year": 2001,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Online gift currency you could send by email and spend at partner stores.",
+  "why_it_failed": "Few stores accepted Flooz, so it was less useful than a gift card. Criminals bought large amounts of it with stolen credit cards, causing heavy losses. It closed in 2001 as funding dried up after the dot-com crash.",
+  "reasons": [
+   "no-market-need",
+   "fraud",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Digital gifting works when the gift can be spent almost anywhere and fraud checks are built in from day one.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flooz.com"
+  ],
+  "why_now": "Card networks and instant payments let digital gift cards be spent almost anywhere.",
+  "successors": [
+   "Digital gift cards from Visa and Amazon: spendable almost everywhere"
+  ],
+  "founders": [
+   "Robert Levitan"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Beenz.com",
+  "founded_year": 1998,
+  "shutdown_year": 2001,
+  "country": "UK",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Online points currency earned by visiting sites and shopping, spendable with partner merchants.",
+  "why_it_failed": "People earned beenz but had few good places to spend them, so the currency had little real value. Merchants paid to issue it and saw weak returns. The company was sold in 2001 after the dot-com crash.",
+  "reasons": [
+   "no-market-need",
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Loyalty points work when they can be redeemed for things people actually want, like cash back or travel.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beenz.com"
+  ],
+  "why_now": "Cash-back apps prove people engage with rewards that turn into real money.",
+  "successors": [
+   "Rakuten Rewards: cash back paid in real money"
+  ],
+  "founders": [
+   "Charles Cohen"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Pseudo.com",
+  "founded_year": 1993,
+  "shutdown_year": 2000,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Early internet TV network streaming live shows from a New York loft.",
+  "why_it_failed": "Most people still had slow dial-up connections, so streaming video was choppy and the audience was tiny. Costs were high and advertisers were not ready. It closed when the dot-com bubble burst.",
+  "reasons": [
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Live online shows now have the bandwidth and the audience; the hard part is a niche that pays.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pseudo.com"
+  ],
+  "why_now": "Fast connections and creator tipping made live streaming a mainstream business.",
+  "successors": [
+   "Twitch: live streaming with subscriptions and tips"
+  ],
+  "founders": [
+   "Josh Harris"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "govWorks",
+  "founded_year": 1998,
+  "shutdown_year": 2000,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "Website for paying parking tickets, taxes and other local government fees online.",
+  "why_it_failed": "Selling to many separate city governments was slow, while the company spent fast to grow. Conflict between the co-founders grew, and one was pushed out. It went bankrupt when the dot-com bubble burst; the story is told in the documentary Startup.com.",
+  "reasons": [
+   "team-conflict",
+   "ran-out-of-cash",
+   "bad-timing"
+  ],
+  "opportunity": "Government payments are now a solid business for firms that sell patiently, one agency at a time.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/GovWorks"
+  ],
+  "why_now": "Governments now buy cloud software, and online payment is expected by citizens.",
+  "successors": [
+   "Tyler Technologies: software and payments sold to local governments over decades"
+  ],
+  "founders": [
+   "Kaleil Isaza Tuzman",
+   "Tom Herman",
+   "Chieh Cheung"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Digital Entertainment Network",
+  "founded_year": 1998,
+  "shutdown_year": 2000,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Online video network making short web series for teenagers.",
+  "why_it_failed": "It spent heavily on production before most homes had broadband. Its planned IPO was withdrawn amid lawsuits and allegations against its founders, and the dot-com crash cut off funding. It closed in 2000.",
+  "reasons": [
+   "bad-timing",
+   "ran-out-of-cash",
+   "regulation-legal"
+  ],
+  "opportunity": "Short online series for young viewers now work, made cheaply by creators instead of big studios.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Digital_Entertainment_Network"
+  ],
+  "why_now": "Phones and fast internet made short video the main way young people watch.",
+  "successors": [
+   "YouTube creators: cheap, frequent shows built around a personality"
+  ],
+  "founders": [
+   "Marc Collins-Rector",
+   "Chad Shackley"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Value America",
+  "founded_year": 1996,
+  "shutdown_year": 2000,
+  "country": "USA",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online store selling computers and goods shipped straight from manufacturers.",
+  "why_it_failed": "It sold many items at or below cost and spent heavily on advertising, hoping manufacturers would pay for promotion. Losses grew with every sale. It filed for bankruptcy in 2000.",
+  "reasons": [
+   "bad-unit-economics",
+   "scaled-too-fast",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Drop-shipping from manufacturers works when each order is profitable on its own.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Value_America"
+  ],
+  "why_now": "Marketplace tools let sellers ship from suppliers without holding stock, at fair margins.",
+  "successors": [
+   "Amazon Marketplace: third parties sell and ship, Amazon takes a fee"
+  ],
+  "founders": [
+   "Craig Winn",
+   "Rex Scatena"
+  ],
+  "investors": [
+   "Vulcan Ventures (Paul Allen)",
+   "FedEx"
+  ],
+  "verified": false
+ },
+ {
+  "name": "Urbanfetch",
+  "founded_year": 1999,
+  "shutdown_year": 2000,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "One-hour delivery of DVDs, snacks and gifts by bike couriers in New York and London.",
+  "why_it_failed": "It charged no delivery fees, so most orders lost money. It fought a costly battle with rival Kozmo. It shut its consumer service in 2000.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Fast delivery works when fees and basket sizes cover the courier's cost.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Urbanfetch"
+  ],
+  "why_now": "Dark stores and dense demand let quick delivery work in the busiest cities.",
+  "successors": [
+   "Gopuff: owns its stock and earns retail margin on each order"
+  ],
+  "founders": [
+   "Ross Stevens"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Lernout & Hauspie",
+  "founded_year": 1987,
+  "shutdown_year": 2001,
+  "country": "Belgium",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "Speech-recognition and translation software company.",
+  "why_it_failed": "Its management inflated revenue using fake deals, especially in South Korea and Singapore. When reporters and auditors uncovered it, the stock collapsed and the company went bankrupt in 2001.",
+  "reasons": [
+   "fraud"
+  ],
+  "opportunity": "Speech recognition is now cheap and accurate; honest, specialised voice products for fields like medicine are valuable.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lernout_%26_Hauspie"
+  ],
+  "why_now": "AI speech models now make transcription and voice interfaces nearly free to build.",
+  "successors": [
+   "Nuance: bought L&H's speech assets and built medical dictation"
+  ],
+  "founders": [
+   "Jo Lernout",
+   "Pol Hauspie"
+  ],
+  "investors": [],
+  "verified": false
  }
 ]
