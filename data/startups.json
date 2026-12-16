@@ -2412,7 +2412,10 @@
   "sources": [
    "https://techcrunch.com/2022/07/12/airlift-shutdown/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Quick commerce in emerging markets needs a path to profit before funding runs out.",
+  "successors": []
  },
  {
   "name": "Fast",
@@ -2432,7 +2435,19 @@
   "sources": [
    "https://techcrunch.com/2022/04/05/fast-shuts-doors-after-slow-growth-high-burn-precluded-fundraising-options/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Domm Holland"
+  ],
+  "investors": [
+   "Stripe",
+   "Index Ventures",
+   "Addition"
+  ],
+  "why_now": "One-click checkout wins when it comes with a large merchant network that already has shoppers' details.",
+  "successors": [
+   "Shop Pay: one-click checkout across Shopify's merchant network"
+  ]
  },
  {
   "name": "Butler Hospitality",
@@ -2451,7 +2466,10 @@
   "sources": [
    "https://techcrunch.com/2022/07/08/butler-shows-hundreds-of-employees-the-door-after-raising-50m-for-room-service-delivery/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Hotels still want to outsource room service, but kitchens must be shared across many hotels to make money.",
+  "successors": []
  },
  {
   "name": "Udayy",
@@ -2470,7 +2488,14 @@
   "sources": [
    "https://economictimes.indiatimes.com/tech/startups/edtech-startup-udayy-shuts-down-lays-off-entire-staff/articleshow/91943698.cms"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Saumya Yadav",
+   "Mahak Garg"
+  ],
+  "investors": [],
+  "why_now": "Kids' online classes work best as a cheap add-on to school, not a replacement for it.",
+  "successors": []
  },
  {
   "name": "Crejo.Fun",
@@ -2489,7 +2514,10 @@
   "sources": [
    "https://inc42.com/buzz/exclusive-matrix-backed-edtech-startup-crejo-fun-shuts-down/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Extracurricular classes for kids are moving back offline; online versions need very low acquisition cost.",
+  "successors": []
  },
  {
   "name": "Lido Learning",
@@ -2508,7 +2536,18 @@
   "sources": [
    "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/edtech-startup-lido-learning-shuts-shop/89745903"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Sahil Sheth"
+  ],
+  "investors": [
+   "Unilazer Ventures (Ronnie Screwvala)",
+   "Mirae Asset"
+  ],
+  "why_now": "Indian edtech now wins with very low prices and free content as the marketing channel.",
+  "successors": [
+   "PhysicsWallah: low-priced courses sold through a huge free YouTube channel"
+  ]
  },
  {
   "name": "SuperLearn",
@@ -2527,7 +2566,10 @@
   "sources": [
    "https://www.vccircle.com/another-edtech-firm-superlearn-shuts-shop-as-capital-dries-out"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Cohort courses sell when tied to jobs or employer-paid training.",
+  "successors": []
  },
  {
   "name": "WanderJaunt",
@@ -2546,7 +2588,10 @@
   "sources": [
    "https://www.sfgate.com/bayarea/article/airbnb-rival-wanderjaunt-shutters-17288277.php"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Short-term rental management is a service business: profitable at small scale, hard to scale fast with leases.",
+  "successors": []
  },
  {
   "name": "Zero Grocery",
@@ -2565,7 +2610,13 @@
   "sources": [
    "https://sf.eater.com/2022/3/28/23000037/zero-grovery-delivery-startup-close-unpaid-bills"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Zuleyka Strasner"
+  ],
+  "investors": [],
+  "why_now": "Plastic-free packaging is spreading through big retailers and refill stations rather than separate delivery services.",
+  "successors": []
  },
  {
   "name": "Fridge No More",
@@ -2584,7 +2635,10 @@
   "sources": [
    "https://www.bloomberg.com/news/articles/2022-03-10/grocery-startup-fridge-no-more-shutters-in-failed-doordash-deal"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "15-minute delivery in New York only survived for players who merged into larger networks.",
+  "successors": []
  },
  {
   "name": "1520",
@@ -2625,7 +2679,10 @@
   "sources": [
    "https://web.archive.org/web/20250813153547/https://profit.pakistantoday.com.pk/2022/03/01/unilever-backed-quick-commerce-startup-munchies-shuts-operations/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Quick commerce in Pakistan needs strong unit economics before expanding to new cities.",
+  "successors": []
  },
  {
   "name": "Kune",
@@ -2644,7 +2701,10 @@
   "sources": [
    "https://qz.com/africa/2181358/kenya-food-delivery-startup-kune-shuts-down-after-a-year/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Affordable meals in African cities can work through kiosks and partner kitchens rather than central cooking plus delivery.",
+  "successors": []
  },
  {
   "name": "YCloset",
@@ -2663,7 +2723,10 @@
   "sources": [
    "https://technode.com/2021/07/14/alibaba-backed-fashion-rental-app-ycloset-shuts-down-after-five-years/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Fashion rental works best for special occasions and resale, where each item earns more per use.",
+  "successors": []
  },
  {
   "name": "Katerra",
@@ -2683,7 +2746,16 @@
    "https://web.archive.org/web/20210813150710/https://katerra.com/2021/06/06/katerra-commences-u-s-court-supervised-process-to-implement-financial-restructuring/",
    "https://en.wikipedia.org/wiki/Katerra"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Michael Marks",
+   "Fritz Wolff"
+  ],
+  "investors": [
+   "SoftBank Vision Fund"
+  ],
+  "why_now": "Factory-built building parts are gaining ground when sold to builders as components, not as a do-everything contractor.",
+  "successors": []
  },
  {
   "name": "Aerion Supersonic",
@@ -2701,7 +2773,15 @@
   "sources": [
    "https://www.cnbc.com/2021/05/21/aerion-supersonic-shuts-down-ending-plans-for-silent-business-jets.html"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Robert Bass"
+  ],
+  "investors": [
+   "Boeing"
+  ],
+  "why_now": "Supersonic flight is being tried again; Boom Supersonic's XB-1 demonstrator flew past the speed of sound in 2025.",
+  "successors": []
  },
  {
   "name": "Beam",
@@ -2720,7 +2800,10 @@
   "sources": [
    "https://www.cnbc.com/2021/03/29/ftc-shuts-down-savings-app-beam-under-tentative-settlement.html"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "High-yield savings are now offered openly by licensed banks, so fintech apps compete on product, not on rates they can't sustain.",
+  "successors": []
  },
  {
   "name": "Xinja",
@@ -2739,7 +2822,15 @@
   "sources": [
    "https://www.finextra.com/newsarticle/37167/australian-neobank-xinja-throws-in-the-towel"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Eric Wilson"
+  ],
+  "investors": [],
+  "why_now": "Australian neobanks that run on a partner bank's licence avoid the huge capital cost of becoming a bank.",
+  "successors": [
+   "Up: Australian neobank built on Bendigo Bank's licence"
+  ]
  },
  {
   "name": "Volt Bank",
@@ -2759,7 +2850,15 @@
    "https://www.reuters.com/business/finance/australias-first-neobank-volt-shut-deposit-taking-business-return-licence-2022-06-29/",
    "https://en.wikipedia.org/wiki/Volt_Bank"
   ],
-  "verified": true
+  "verified": true,
+  "founders": [
+   "Steve Weston"
+  ],
+  "investors": [],
+  "why_now": "Neobanks need a cheap source of deposits and a lending product that earns money from day one.",
+  "successors": [
+   "Up: Australian neobank built on Bendigo Bank's licence"
+  ]
  },
  {
   "name": "GoBear",
@@ -2778,7 +2877,12 @@
   "sources": [
    "https://www.straitstimes.com/business/financial-services-firm-gobear-closing-business"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Comparison sites in Asia grow when they earn commission on actual sales, not just clicks.",
+  "successors": [
+   "MoneyHero: comparison site in Asia that went public in 2023"
+  ]
  },
  {
   "name": "Quantopian",
@@ -2798,7 +2902,20 @@
    "https://www.bloomberg.com/news/articles/2020-12-16/quant-trading-platform-quantopian-closes-down",
    "https://en.wikipedia.org/wiki/Quantopian"
   ],
-  "verified": true
+  "verified": true,
+  "founders": [
+   "John Fawcett",
+   "Jean Bredeche"
+  ],
+  "investors": [
+   "Andreessen Horowitz",
+   "Bessemer Venture Partners",
+   "Point72 (Steve Cohen)"
+  ],
+  "why_now": "Algorithmic trading platforms survive by charging users for data and tools, not by depending on fund returns.",
+  "successors": [
+   "QuantConnect: algorithm platform that charges for data and computing"
+  ]
  },
  {
   "name": "HubHaus",
