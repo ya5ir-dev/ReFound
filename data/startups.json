@@ -679,7 +679,14 @@
    "Alex Mashinsky",
    "Daniel Leon",
    "Nuke Goldstein"
-  ]
+  ],
+  "investors": [
+   "Tether",
+   "WestCap",
+   "CDPQ"
+  ],
+  "why_now": "Crypto yield is now offered mostly through regulated products where risks are disclosed.",
+  "successors": []
  },
  {
   "name": "Fyre Festival",
@@ -702,7 +709,10 @@
   "founders": [
    "Billy McFarland",
    "Ja Rule"
-  ]
+  ],
+  "investors": [],
+  "why_now": "Small, premium events with escrowed ticket money and proven venues can deliver the luxury experience Fyre promised.",
+  "successors": []
  },
  {
   "name": "Jabong",
@@ -724,6 +734,15 @@
   "verified": false,
   "founders": [
    "Manu Kumar Jain"
+  ],
+  "investors": [
+   "Rocket Internet",
+   "Kinnevik"
+  ],
+  "why_now": "Indian online fashion now leans on private labels and quick returns rather than discount-driven traffic.",
+  "successors": [
+   "Myntra: absorbed Jabong and won through scale and private labels",
+   "Nykaa Fashion: curated fashion built on a profitable beauty business"
   ]
  },
  {
@@ -744,7 +763,23 @@
   "sources": [
    "https://techcrunch.com/2016/05/22/india-based-food-delivery-startup-tinyowl-reportedly-shuts-down-in-all-cities-except-mumbai/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Gaurav Choudhary",
+   "Harshvardhan Mandad",
+   "Saurabh Goyal",
+   "Sandeep Tandon",
+   "Tanuj Khandelwal"
+  ],
+  "investors": [
+   "Sequoia Capital",
+   "Matrix Partners India"
+  ],
+  "why_now": "Food delivery in India works at scale when the platform controls delivery quality; open networks like ONDC now lower the cost of entry.",
+  "successors": [
+   "Swiggy: built its own delivery fleet for reliable service",
+   "Zomato: grew from restaurant listings into delivery"
+  ]
  },
  {
   "name": "Napster",
@@ -762,7 +797,20 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Napster"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Shawn Fanning",
+   "Sean Parker"
+  ],
+  "investors": [
+   "Hummer Winblad Venture Partners",
+   "Bertelsmann"
+  ],
+  "why_now": "Licensed streaming showed people pay for convenience when the catalog is complete and legal.",
+  "successors": [
+   "Spotify: licensed catalog with a free tier",
+   "Apple iTunes: cheap legal downloads"
+  ]
  },
  {
   "name": "Aereo",
@@ -780,7 +828,19 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Aereo"
   ],
-  "verified": true
+  "verified": true,
+  "founders": [
+   "Chet Kanojia"
+  ],
+  "investors": [
+   "IAC (Barry Diller)",
+   "FirstMark Capital",
+   "Highland Capital Partners"
+  ],
+  "why_now": "Internet TV services that license channels instead of capturing broadcasts now serve millions.",
+  "successors": [
+   "YouTube TV: licensed live TV over the internet"
+  ]
  },
  {
   "name": "Grooveshark",
@@ -798,7 +858,18 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Grooveshark"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Sam Tarantino",
+   "Josh Greenberg",
+   "Andrés Barreto"
+  ],
+  "investors": [],
+  "why_now": "Music startups now build on licensed catalogs or on artist-uploaded music.",
+  "successors": [
+   "Spotify: licensed catalog from day one",
+   "SoundCloud: music uploaded by the artists themselves"
+  ]
  },
  {
   "name": "Path",
@@ -822,6 +893,15 @@
    "Dave Morin",
    "Shawn Fanning",
    "Dustin Mierau"
+  ],
+  "investors": [
+   "Index Ventures",
+   "Kleiner Perkins",
+   "Redpoint Ventures"
+  ],
+  "why_now": "Private sharing with a small circle now lives inside apps people already use, like group chats and close-friends lists.",
+  "successors": [
+   "WhatsApp groups and Instagram Close Friends: small-circle sharing inside big apps"
   ]
  },
  {
@@ -841,7 +921,20 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Yik_Yak"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Tyler Droll",
+   "Brooks Buffington"
+  ],
+  "investors": [
+   "Sequoia Capital",
+   "DCM Ventures"
+  ],
+  "why_now": "AI moderation is far cheaper and better, so anonymous local apps can remove abuse quickly.",
+  "successors": [
+   "Fizz: campus-only anonymous app with student moderators",
+   "Yik Yak itself: relaunched under new owners in 2021"
+  ]
  },
  {
   "name": "Secret",
@@ -860,7 +953,20 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Secret_(app)"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "David Byttow",
+   "Chrys Bader"
+  ],
+  "investors": [
+   "GV (Google Ventures)",
+   "Kleiner Perkins",
+   "Index Ventures"
+  ],
+  "why_now": "Anonymous apps last longer when tied to a verified community, like one campus or one employer.",
+  "successors": [
+   "Blind: anonymous chat for verified employees of the same company"
+  ]
  },
  {
   "name": "Meerkat",
@@ -879,7 +985,18 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Meerkat_(app)"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Ben Rubin"
+  ],
+  "investors": [
+   "Greylock Partners"
+  ],
+  "why_now": "Live video thrives inside big platforms with built-in audiences and tipping.",
+  "successors": [
+   "Twitch: live video centred on gaming communities",
+   "TikTok Live and Instagram Live: live video inside existing audiences"
+  ]
  },
  {
   "name": "Everpix",
@@ -899,7 +1016,17 @@
    "https://techcrunch.com/2013/11/05/everpix-shutting-down/",
    "https://www.theverge.com/2013/11/5/5039216/everpix-life-and-death-inside-the-worlds-best-photo-startup"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Pierre-Olivier Latour",
+   "Kevin Quennesson",
+   "Wayne Fan"
+  ],
+  "investors": [],
+  "why_now": "Storage is cheap and AI can curate photos, but free photo storage from big platforms is hard to beat; niches like family archives remain.",
+  "successors": [
+   "Google Photos: free storage with automatic curation"
+  ]
  },
  {
   "name": "Clinkle",
@@ -922,6 +1049,16 @@
   "verified": true,
   "founders": [
    "Lucas Duplan"
+  ],
+  "investors": [
+   "Accel",
+   "Andreessen Horowitz",
+   "Highland Capital Partners",
+   "Intel Capital"
+  ],
+  "why_now": "Payments startups now launch fast on top of banking APIs instead of spending years building infrastructure.",
+  "successors": [
+   "Venmo: simple social payments that launched early and iterated"
   ]
  },
  {
@@ -942,7 +1079,15 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Jibo"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Cynthia Breazeal"
+  ],
+  "investors": [],
+  "why_now": "Large language models give home robots real conversation, but they still need to beat a cheap smart speaker on usefulness.",
+  "successors": [
+   "Amazon Echo: a cheap voice assistant without a body"
+  ]
  },
  {
   "name": "Fisker Automotive",
@@ -965,6 +1110,14 @@
   "founders": [
    "Henrik Fisker",
    "Bernhard Koehler"
+  ],
+  "investors": [
+   "Kleiner Perkins",
+   "Qatar Investment Authority"
+  ],
+  "why_now": "EV parts and batteries are now widely available, but carmakers still need control over their supply chain.",
+  "successors": [
+   "Tesla: built its own drivetrain and supply chain"
   ]
  },
  {
@@ -988,6 +1141,15 @@
   "verified": true,
   "founders": [
    "Denis Sverdlov"
+  ],
+  "investors": [
+   "Hyundai",
+   "Kia",
+   "BlackRock"
+  ],
+  "why_now": "Electric delivery vans sell when there is a big anchor customer before the factory is built.",
+  "successors": [
+   "Rivian: electric delivery vans with Amazon as the anchor customer"
   ]
  },
  {
@@ -1012,7 +1174,14 @@
   "founders": [
    "Brogan BamBrogan",
    "Shervin Pishevar"
-  ]
+  ],
+  "investors": [
+   "DP World",
+   "Khosla Ventures",
+   "Virgin Group"
+  ],
+  "why_now": "Tunnelling, maglev and freight automation keep advancing, but projects need a government partner before building.",
+  "successors": []
  },
  {
   "name": "Babylon Health",
@@ -1034,6 +1203,14 @@
   "verified": true,
   "founders": [
    "Ali Parsa"
+  ],
+  "investors": [
+   "Saudi Public Investment Fund",
+   "Kinnevik"
+  ],
+  "why_now": "Online health businesses grow profitably when they focus on a few conditions with clear pricing.",
+  "successors": [
+   "Hims & Hers: focused on a handful of profitable conditions"
   ]
  },
  {
@@ -1056,6 +1233,14 @@
   "founders": [
    "Carlos Watson",
    "Samir Rao"
+  ],
+  "investors": [
+   "Emerson Collective",
+   "Axel Springer"
+  ],
+  "why_now": "Advertisers now demand verified audience numbers, which rewards honest, newsletter-first media.",
+  "successors": [
+   "Morning Brew: newsletter-first media with transparent open rates"
   ]
  },
  {
@@ -1075,7 +1260,13 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Charlie_Javice"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Charlie Javice"
+  ],
+  "investors": [],
+  "why_now": "Student-aid tools are useful, but buyers now verify user numbers independently before acquiring.",
+  "successors": []
  },
  {
   "name": "Zilingo",
