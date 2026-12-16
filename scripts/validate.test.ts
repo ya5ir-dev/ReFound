@@ -45,3 +45,21 @@ test("new research fields", () => {
   assert.ok(f.ok && f.value.verified === false && f.value.why_now === null);
   assert.ok(!validateStartup({ ...base, founders: Array(11).fill(0).map((_, i) => `F${i}`) }).ok);
 });
+
+test("wikitext helpers", async () => {
+  const { infobox, names, years } = await import("./wiki");
+  const text = `{{Infobox company
+| name = Quibi
+| founded = {{start date|2018|8}}<ref>x</ref>
+| defunct = December 1, 2020
+| founders = {{ubl|[[Jeffrey Katzenberg]]|[[Meg Whitman]]}}
+| website = {{URL|quibi.com}}
+}}
+'''Quibi''' was...`;
+  const b = infobox(text);
+  assert.deepEqual(years(b.founded), [2018]);
+  assert.deepEqual(years(b.defunct), [2020]);
+  assert.deepEqual(names(b.founders), ["Jeffrey Katzenberg", "Meg Whitman"]);
+  assert.deepEqual(names("* [[A Person]]\n* B Person and C Person"), ["A Person", "B Person", "C Person"]);
+  assert.deepEqual(infobox("no box here"), {});
+});
