@@ -1,7 +1,7 @@
 import { StartupForm } from "../startup-form";
 import { submitStartup } from "./actions";
 
-export const metadata = { title: "Submit a failed startup | Startup Graveyard" };
+export const metadata = { title: "Submit a failed startup | ReFound" };
 
 export default function SubmitPage() {
   return (

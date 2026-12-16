@@ -5,7 +5,7 @@ import { ReasonChip, money, years } from "../../ui";
 
 export async function generateMetadata({ params }: PageProps<"/startup/[slug]">) {
   const s = await getStartup((await params).slug);
-  return { title: s ? `${s.name} — why it failed | Startup Graveyard` : "Not found" };
+  return { title: s ? `${s.name} — why it failed | ReFound` : "Not found" };
 }
 
 export default async function StartupPage({ params }: PageProps<"/startup/[slug]">) {

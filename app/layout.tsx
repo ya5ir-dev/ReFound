@@ -6,7 +6,7 @@ import "./globals.css";
 const geist = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Startup Graveyard — learn why startups failed",
+  title: "ReFound — why startups failed, and what to build next",
   description: "A searchable library of failed startups, why they died, and the opportunities they left behind.",
 };
 
@@ -17,7 +17,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <header className="border-b border-stone-200 bg-white">
           <nav className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
             <Link href="/" className="text-lg font-bold">
-              🪦 Startup Graveyard
+              🌱 ReFound
             </Link>
             <Link href="/ideas" className="text-sm text-stone-600 hover:text-stone-900">
               Ideas

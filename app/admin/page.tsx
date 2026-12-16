@@ -5,7 +5,7 @@ import { ReasonChip, years } from "../ui";
 import { logout, review } from "./actions";
 import { LoginForm } from "./login-form";
 
-export const metadata = { title: "Moderation | Startup Graveyard", robots: { index: false } };
+export const metadata = { title: "Moderation | ReFound", robots: { index: false } };
 
 export default async function AdminPage() {
   if (!(await isAdmin())) return <LoginForm />;

@@ -3,7 +3,7 @@ import { connection } from "next/server";
 import { industryCounts, reasonCounts } from "@/lib/db";
 import { REASONS, isReason } from "@/lib/reasons";
 
-export const metadata = { title: "Failure patterns | Startup Graveyard" };
+export const metadata = { title: "Failure patterns | ReFound" };
 
 function Bars({ title, rows, href, label }: { title: string; rows: { key: string; n: number }[]; href: (k: string) => string; label: (k: string) => string }) {
   const max = Math.max(1, ...rows.map((r) => r.n));

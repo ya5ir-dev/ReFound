@@ -5,7 +5,7 @@ import { FilterForm, parseFilters } from "../filters";
 import { ReasonChip, years } from "../ui";
 
 export const metadata: Metadata = {
-  title: "Startup ideas from failed startups — Startup Graveyard",
+  title: "Startup ideas from failed startups — ReFound",
   description: "Opportunities left behind by startups that failed, filterable by industry and failure reason.",
 };
 
