@@ -5177,5 +5177,297 @@
   ],
   "investors": [],
   "verified": false
+ },
+ {
+  "name": "@Home Network",
+  "founded_year": 1996,
+  "shutdown_year": 2002,
+  "country": "USA",
+  "industry": "Other",
+  "funding_usd": null,
+  "what_it_did": "High-speed cable internet service, later merged with the Excite web portal.",
+  "why_it_failed": "In 1999 it merged with Excite for about $6.7B, betting on portal advertising. Ad revenue collapsed in the dot-com crash, and its cable-company partners moved to run internet service themselves. It went bankrupt in 2001 and shut down in 2002.",
+  "reasons": [
+   "pivot-failed",
+   "bad-timing",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Broadband was a huge business; the owners of the cables captured it. Partner with the asset owner, not against them.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%40Home_Network"
+  ],
+  "why_now": "New networks like satellite internet show there is still room in connectivity.",
+  "successors": [
+   "Comcast and other cable companies: ran broadband themselves"
+  ],
+  "founders": [
+   "Milo Medin",
+   "William Randolph Hearst III"
+  ],
+  "investors": [
+   "Kleiner Perkins",
+   "TCI",
+   "Comcast",
+   "Cox Communications"
+  ],
+  "verified": false
+ },
+ {
+  "name": "LimeWire",
+  "founded_year": 2000,
+  "shutdown_year": 2010,
+  "country": "USA",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "Free peer-to-peer file-sharing app, widely used for music downloads.",
+  "why_it_failed": "Most of what users shared was pirated music. Record labels sued, and in 2010 a court ordered it to stop distributing the software.",
+  "reasons": [
+   "regulation-legal"
+  ],
+  "opportunity": "Easy access to huge catalogs is what people wanted; licensed streaming delivered it legally.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/LimeWire"
+  ],
+  "why_now": "Licensed streaming made legal access as easy as piracy.",
+  "successors": [
+   "Spotify: licensed catalog with a free tier"
+  ],
+  "founders": [
+   "Mark Gorton"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Megaupload",
+  "founded_year": 2005,
+  "shutdown_year": 2012,
+  "country": "Hong Kong",
+  "industry": "Media & entertainment",
+  "funding_usd": null,
+  "what_it_did": "File-hosting site where users uploaded and shared large files.",
+  "why_it_failed": "Much of its traffic came from pirated movies and music, and it paid uploaders of popular files. In 2012 US authorities seized its domains and charged its operators with copyright crimes.",
+  "reasons": [
+   "regulation-legal"
+  ],
+  "opportunity": "Cloud storage is a big, legal business when it serves people's own files.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Megaupload"
+  ],
+  "why_now": "Cheap cloud storage made personal file sync a mass-market product.",
+  "successors": [
+   "Dropbox: file sync for people's own files"
+  ],
+  "founders": [
+   "Kim Dotcom"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Wesabe",
+  "founded_year": 2005,
+  "shutdown_year": 2010,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Personal finance website that analysed your spending and offered saving tips.",
+  "why_it_failed": "Wesabe made users upload bank data and cared about privacy, which added effort. Rival Mint connected to banks automatically and was much easier to use. Mint won the market and Wesabe closed in 2010.",
+  "reasons": [
+   "competition",
+   "product-flaws"
+  ],
+  "opportunity": "In personal finance, the product that needs the least effort usually wins.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wesabe"
+  ],
+  "why_now": "Open banking lets budgeting apps connect safely with little effort from the user.",
+  "successors": [
+   "Mint: automatic bank connections; bought by Intuit",
+   "YNAB: paid budgeting app with a loyal following"
+  ],
+  "founders": [
+   "Marc Hedlund",
+   "Jason Knight"
+  ],
+  "investors": [
+   "Union Square Ventures"
+  ],
+  "verified": false
+ },
+ {
+  "name": "Pownce",
+  "founded_year": 2007,
+  "shutdown_year": 2008,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Social site for sharing messages, files, links and events with friends.",
+  "why_it_failed": "It launched alongside Twitter, which grew faster with a simpler idea. Pownce never reached critical mass. It was bought by Six Apart and shut down in late 2008.",
+  "reasons": [
+   "competition",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Social apps win with one simple action people repeat every day.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pownce"
+  ],
+  "why_now": "People leaving big networks are trying new, simpler social apps.",
+  "successors": [
+   "Twitter: one simple action, short public posts"
+  ],
+  "founders": [
+   "Kevin Rose",
+   "Leah Culver",
+   "Daniel Burka"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Jaiku",
+  "founded_year": 2006,
+  "shutdown_year": 2012,
+  "country": "Finland",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Micro-blogging and lifestreaming service, launched before Twitter.",
+  "why_it_failed": "Google bought Jaiku in 2007, then spent a long time moving it to its own infrastructure while Twitter grew. Google stopped developing it and shut it down in 2012.",
+  "reasons": [
+   "acquired-and-shut",
+   "competition"
+  ],
+  "opportunity": "Being first is less important than shipping fast while the market forms.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaiku"
+  ],
+  "why_now": "Open social protocols let small teams build new feeds without owning the whole network.",
+  "successors": [
+   "Twitter: kept shipping while Jaiku was stuck in a migration"
+  ],
+  "founders": [
+   "Jyri Engeström",
+   "Petteri Koponen"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Posterous",
+  "founded_year": 2008,
+  "shutdown_year": 2013,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Simple blogging platform: post by sending an email.",
+  "why_it_failed": "Tumblr and WordPress grew faster. Twitter bought Posterous in 2012 to hire its team and shut the service down in 2013.",
+  "reasons": [
+   "competition",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Effortless publishing still sells, especially paired with a way to earn money.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Posterous"
+  ],
+  "why_now": "Newsletter platforms made writing online pay through subscriptions.",
+  "successors": [
+   "Substack: simple publishing plus paid subscriptions"
+  ],
+  "founders": [
+   "Sachin Agarwal",
+   "Garry Tan"
+  ],
+  "investors": [
+   "Y Combinator"
+  ],
+  "verified": false
+ },
+ {
+  "name": "FriendFeed",
+  "founded_year": 2007,
+  "shutdown_year": 2015,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Real-time feed combining your friends' posts from many social sites.",
+  "why_it_failed": "It was loved by tech insiders but never went mainstream. Facebook bought it in 2009, mainly for the team, and copied features like the 'like' button. It was shut down in 2015.",
+  "reasons": [
+   "acquired-and-shut",
+   "no-market-need"
+  ],
+  "opportunity": "Aggregating other services is fragile; owning the content or the relationship lasts longer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FriendFeed"
+  ],
+  "why_now": "Open protocols now let apps pull posts from many networks with permission.",
+  "successors": [
+   "Facebook News Feed: brought the same ideas to a huge audience"
+  ],
+  "founders": [
+   "Bret Taylor",
+   "Paul Buchheit",
+   "Jim Norris",
+   "Sanjeev Singh"
+  ],
+  "investors": [
+   "Benchmark"
+  ],
+  "verified": false
+ },
+ {
+  "name": "Formspring",
+  "founded_year": 2009,
+  "shutdown_year": 2013,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Anonymous question-and-answer social network popular with teenagers.",
+  "why_it_failed": "Anonymity led to bullying, which drew bad press and scared off advertisers. Usage dropped as teens moved to other apps. It rebranded as Spring.me but closed in 2013.",
+  "reasons": [
+   "product-flaws",
+   "no-market-need",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Anonymous apps need strong moderation and a safe default before they grow.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spring.me"
+  ],
+  "why_now": "AI moderation can catch abuse in real time at low cost.",
+  "successors": [
+   "NGL and similar apps: anonymous questions with filters, inside Instagram"
+  ],
+  "founders": [
+   "Ade Olonoh"
+  ],
+  "investors": [],
+  "verified": false
+ },
+ {
+  "name": "Klout",
+  "founded_year": 2008,
+  "shutdown_year": 2018,
+  "country": "USA",
+  "industry": "Social",
+  "funding_usd": null,
+  "what_it_did": "Scored people from 1 to 100 on their social media influence.",
+  "why_it_failed": "The score was easy to game and gave users little real value. Lithium bought Klout in 2014 and shut it down in 2018.",
+  "reasons": [
+   "no-market-need",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Brands still need to find the right creators; tools that measure real sales impact are valuable.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Klout"
+  ],
+  "why_now": "Creator marketing is a big industry that needs trustworthy performance data.",
+  "successors": [
+   "Creator marketplaces like CreatorIQ: measure campaign results, not a vanity score"
+  ],
+  "founders": [
+   "Joe Fernandez",
+   "Binh Tran"
+  ],
+  "investors": [],
+  "verified": false
  }
 ]
