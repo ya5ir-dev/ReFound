@@ -7802,5 +7802,252 @@
   ],
   "why_now": "Indian quick commerce is now huge and growing.",
   "verified": false
+ },
+ {
+  "founders": [
+   "Caleb Merkl",
+   "Akshay Navle"
+  ],
+  "investors": [
+   "David Chang"
+  ],
+  "successors": [
+   "Delivery apps' virtual brands: restaurants run extra menus from one kitchen"
+  ],
+  "name": "Maple",
+  "founded_year": 2015,
+  "shutdown_year": 2017,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Delivery-only kitchen in New York cooking a small daily menu, backed by chef David Chang.",
+  "why_it_failed": "Cooking and delivering its own meals meant paying for kitchens, chefs and couriers. It could not grow fast enough to cover those costs. It shut in 2017 and Deliveroo took over its technology.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition"
+  ],
+  "opportunity": "Delivery-only kitchens work best shared by many brands, so the kitchen stays busy all day.",
+  "sources": [
+   "https://www.vox.com/2017/5/8/15581880/maple-shuts-down-food-delivery-app-david-chang-deliveroo"
+  ],
+  "why_now": "Shared 'ghost kitchens' let restaurants start delivery brands cheaply.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Steven Hsiao",
+   "Anson Tsui"
+  ],
+  "investors": [],
+  "successors": [
+   "ezCater: catering orders for offices"
+  ],
+  "name": "SpoonRocket",
+  "founded_year": 2013,
+  "shutdown_year": 2016,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": 13500000,
+  "what_it_did": "Cheap meals delivered in about 10 minutes in the San Francisco Bay Area.",
+  "why_it_failed": "Low prices and fast delivery left almost no margin. Bigger apps like DoorDash and UberEATS offered far more choice. After failing to raise more money, it shut down in 2016.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Cheap, fast meals work for groups ordered in bulk, such as offices.",
+  "sources": [
+   "https://techcrunch.com/2016/03/15/spoonrocket-shuts-down/"
+  ],
+  "why_now": "Office meal programs are back as companies bring staff into offices.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Adrien Roose",
+   "Chloé Roose"
+  ],
+  "investors": [],
+  "successors": [
+   "Deliveroo: raised more and won European cities"
+  ],
+  "name": "Take Eat Easy",
+  "founded_year": 2013,
+  "shutdown_year": 2016,
+  "country": "Belgium",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Restaurant delivery service in European cities using bike couriers.",
+  "why_it_failed": "It expanded quickly but lost money on deliveries, competing with Deliveroo and Foodora. When a funding round failed, it went bankrupt in 2016, leaving many couriers and restaurants unpaid.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Delivery networks need density in each city before opening the next one.",
+  "sources": [
+   "https://www.brusselstimes.com/38440/take-eat-easy-files-for-bankruptcy"
+  ],
+  "why_now": "Delivery is now a consolidated market; niches like groceries or pharmacy remain open.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Louay Eldada"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Quanergy",
+  "founded_year": 2012,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Lidar sensors for cars, security and smart cities.",
+  "why_it_failed": "It once claimed a $1.5B+ valuation, but self-driving cars arrived far slower than expected. It went public by SPAC in early 2022 and filed for bankruptcy that December.",
+  "reasons": [
+   "bad-timing",
+   "ran-out-of-cash",
+   "competition"
+  ],
+  "opportunity": "Sensors sell when tied to an industry buying today, like warehouses and security.",
+  "sources": [
+   "https://www.axios.com/2022/12/14/quanergy-goes-bankrupt-less-than-a-year-after-going-public"
+  ],
+  "why_now": "Lidar prices have dropped sharply and some carmakers now include it.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Brynn Putnam"
+  ],
+  "investors": [
+   "Lululemon"
+  ],
+  "successors": [
+   "Apple Fitness+: classes on devices people own"
+  ],
+  "name": "Mirror",
+  "founded_year": 2016,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Wall mirror with a screen that streamed live fitness classes.",
+  "why_it_failed": "Lululemon bought it for $500M in 2020, during home-workout fever. When gyms reopened, sales fell sharply. Lululemon stopped selling it in 2023 and moved its content to Peloton.",
+  "reasons": [
+   "bad-timing",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Home fitness works best as software on screens people already own.",
+  "sources": [
+   "https://www.retaildive.com/news/lululemon-discontinues-mirror-peloton-apparel-fitness-content-partnership/694995/"
+  ],
+  "why_now": "Phones, TVs and smart watches can deliver guided workouts with no new hardware.",
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [
+   "Khosla Ventures"
+  ],
+  "successors": [],
+  "name": "KiOR",
+  "founded_year": 2007,
+  "shutdown_year": 2014,
+  "country": "USA",
+  "industry": "Other",
+  "funding_usd": null,
+  "what_it_did": "Turned wood chips into gasoline and diesel at a plant in Mississippi.",
+  "why_it_failed": "Backed by Vinod Khosla, it spent over $600M. Its plant made far less fuel than promised and at high cost. It went bankrupt in 2014; regulators later charged it with misleading investors.",
+  "reasons": [
+   "product-flaws",
+   "ran-out-of-cash",
+   "fraud"
+  ],
+  "opportunity": "Climate technology must prove costs at pilot scale before building big plants.",
+  "sources": [
+   "https://fortune.com/longform/kior-vinod-khosla-clean-tech/"
+  ],
+  "why_now": "Tax credits for clean fuels have improved the economics of biofuels.",
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [],
+  "name": "Fabelio",
+  "founded_year": 2015,
+  "shutdown_year": 2022,
+  "country": "Indonesia",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Online furniture brand and store in Indonesia.",
+  "why_it_failed": "It built factories, showrooms and stock as it grew, which used up cash. When funding dried up in 2022, it could not pay suppliers and staff, and a court declared it bankrupt.",
+  "reasons": [
+   "scaled-too-fast",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Furniture e-commerce can stay asset-light by working with local makers.",
+  "sources": [
+   "https://www.techinasia.com/fabelio-declares-bankruptcy-settle-debt"
+  ],
+  "why_now": "Southeast Asia's online shoppers keep growing.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Tracey Turner",
+   "Jonathan Lewis"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Copia Global",
+  "founded_year": 2013,
+  "shutdown_year": 2024,
+  "country": "Kenya",
+  "industry": "E-commerce",
+  "funding_usd": 123000000,
+  "what_it_did": "Online shopping for rural Kenyans, ordered through local shop agents.",
+  "why_it_failed": "It raised about $123M and expanded to Uganda, but each order earned little while delivery to rural areas was costly. It cut back sharply in 2023 and entered administration in 2024.",
+  "reasons": [
+   "bad-unit-economics",
+   "scaled-too-fast",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Rural commerce works with local shops holding stock, and digital tools for ordering.",
+  "sources": [
+   "https://impactalpha.com/african-e-commerce-darling-copia-files-for-administration-as-funding-dries-up/"
+  ],
+  "why_now": "Mobile money makes payments easy in rural Africa.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Abasi Ene-Obong"
+  ],
+  "investors": [
+   "Y Combinator",
+   "Adjuvant Capital"
+  ],
+  "successors": [],
+  "name": "54gene",
+  "founded_year": 2019,
+  "shutdown_year": 2023,
+  "country": "Nigeria",
+  "industry": "Health",
+  "funding_usd": 45000000,
+  "what_it_did": "Built a biobank of African genetic data for drug research.",
+  "why_it_failed": "It raised about $45M and grew quickly, including COVID testing labs. That business faded, research deals were slow, and leadership changed. It wound down in 2023.",
+  "reasons": [
+   "pivot-failed",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "African genetic data is valuable; partnerships with drug companies need years of patient funding.",
+  "sources": [
+   "https://techcabal.com/2023/09/27/54gene-shutting-down-operations/"
+  ],
+  "why_now": "Drug companies want more diverse genetic data.",
+  "verified": false
  }
 ]
