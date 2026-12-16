@@ -6366,5 +6366,275 @@
   ],
   "why_now": "Multi-party custody tools make one-person control unnecessary.",
   "verified": false
+ },
+ {
+  "founders": [
+   "Satish Kumbhani"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Bitconnect",
+  "founded_year": 2016,
+  "shutdown_year": 2018,
+  "country": null,
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Crypto 'lending program' promising huge daily returns.",
+  "why_it_failed": "It was a Ponzi scheme: early investors were paid with new investors' money. After regulators issued cease-and-desist orders in early 2018, it shut down and its token crashed. Its founder was later indicted in the US.",
+  "reasons": [
+   "fraud"
+  ],
+  "opportunity": "Tools that warn people about high-yield scams are valuable.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bitconnect"
+  ],
+  "why_now": "Blockchain analysis makes Ponzi patterns easier to detect early.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Jason Brown",
+   "Jasper Platz"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Tally",
+  "founded_year": 2015,
+  "shutdown_year": 2024,
+  "country": "USA",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "App that paid off high-interest credit cards with a cheaper line of credit.",
+  "why_it_failed": "Its lending business needed cheap capital, which became expensive when interest rates rose. It could not raise new funding and shut down in 2024.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-timing"
+  ],
+  "opportunity": "Debt help works when the lender has cheap, stable funding, such as deposits.",
+  "sources": [
+   "https://www.bankingdive.com/news/fintech-tally-closes-over-failure-to-raise-capital/724263/"
+  ],
+  "why_now": "Credit-card debt remains huge, and banks with cheap deposits can offer consolidation.",
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [
+   "Pilot: bookkeeping with software and human checks"
+  ],
+  "name": "Bench",
+  "founded_year": 2012,
+  "shutdown_year": 2024,
+  "country": "Canada",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "Online bookkeeping for small businesses, done by staff using its software.",
+  "why_it_failed": "Human bookkeepers kept costs high while prices stayed low. Unable to raise more money, it shut its platform abruptly in December 2024, leaving thousands of businesses without access to their records.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Bookkeeping services must let customers export their data at any time — and AI can now cut the labour cost.",
+  "sources": [
+   "https://techcrunch.com/2024/12/27/bench-shuts-down-leaving-thousands-of-businesses-without-access-to-accounting-and-tax-docs/"
+  ],
+  "why_now": "AI can now categorise transactions and draft reports, cutting bookkeeping labour.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Lizzie Chapman",
+   "Priya Sharma",
+   "Ashish Anantharaman"
+  ],
+  "investors": [
+   "Goldman Sachs"
+  ],
+  "successors": [],
+  "name": "ZestMoney",
+  "founded_year": 2015,
+  "shutdown_year": 2023,
+  "country": "India",
+  "industry": "Fintech",
+  "funding_usd": null,
+  "what_it_did": "Buy-now-pay-later loans for online shoppers in India.",
+  "why_it_failed": "New RBI rules in 2022 limited how fintechs could offer credit through prepaid cards. A planned sale to PhonePe fell through in 2023, the founders left, and the company shut down that year.",
+  "reasons": [
+   "regulation-legal",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Indian lending startups now partner with banks and NBFCs from the start to stay within RBI rules.",
+  "sources": [
+   "https://www.moneycontrol.com/news/technology/bnpl-startup-zestmoney-to-shut-down-to-let-go-of-remaining-150-employees-11859781.html"
+  ],
+  "why_now": "Credit on UPI lets banks offer small loans at checkout within clear rules.",
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [],
+  "name": "Koinex",
+  "founded_year": 2017,
+  "shutdown_year": 2019,
+  "country": "India",
+  "industry": "Crypto",
+  "funding_usd": null,
+  "what_it_did": "Popular Indian cryptocurrency exchange.",
+  "why_it_failed": "In 2018 the RBI barred banks from serving crypto businesses, so users could not easily move rupees in or out. Trading fell sharply and Koinex shut down in 2019.",
+  "reasons": [
+   "regulation-legal"
+  ],
+  "opportunity": "In regulated markets, policy risk is part of the business plan.",
+  "sources": [
+   "https://www.medianama.com/2019/06/223-crypto-exchange-koinex-shuts-down-after-months-of-uncertainty-and-disruption/"
+  ],
+  "why_now": "India's Supreme Court overturned the RBI banking ban in 2020, though crypto is still heavily taxed.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Prince Boakye Boampong"
+  ],
+  "investors": [
+   "Insight Partners",
+   "Global Founders Capital",
+   "4DX Ventures"
+  ],
+  "successors": [],
+  "name": "Dash",
+  "founded_year": 2019,
+  "shutdown_year": 2023,
+  "country": "Ghana",
+  "industry": "Fintech",
+  "funding_usd": 86100000,
+  "what_it_did": "App connecting mobile-money wallets and bank accounts across Africa.",
+  "why_it_failed": "It raised about $86M, including one of Africa's largest seed rounds. In 2023 its CEO was suspended after an audit found user numbers had been inflated. Investor trust collapsed and it shut down that October.",
+  "reasons": [
+   "fraud",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Payments between African wallets and banks is a real need; traction must be measured honestly.",
+  "sources": [
+   "https://techcabal.com/2023/10/06/ghanaian-fintech-dash-shuts-down-after-raising-86-1-milion/"
+  ],
+  "why_now": "Pan-African payment networks are growing as central banks link systems.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Amit Gudka",
+   "Hayden Wood"
+  ],
+  "investors": [
+   "DST Global",
+   "Magnetar Capital"
+  ],
+  "successors": [
+   "Octopus Energy: own technology platform and careful hedging"
+  ],
+  "name": "Bulb Energy",
+  "founded_year": 2013,
+  "shutdown_year": 2022,
+  "country": "UK",
+  "industry": "Other",
+  "funding_usd": null,
+  "what_it_did": "Renewable-energy supplier with simple, cheap tariffs.",
+  "why_it_failed": "It grew to about 1.7 million customers with low prices and little protection against price rises. When wholesale gas prices spiked in 2021, every customer became a loss. It entered special administration and was sold to Octopus Energy in 2022.",
+  "reasons": [
+   "bad-unit-economics",
+   "bad-timing",
+   "scaled-too-fast"
+  ],
+  "opportunity": "Energy retail rewards hedging and strong operations, not just low prices.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bulb_Energy"
+  ],
+  "why_now": "Smart meters and home batteries let suppliers offer cheaper flexible tariffs.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Albert Saniger"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Nate",
+  "founded_year": 2018,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "E-commerce",
+  "funding_usd": 40000000,
+  "what_it_did": "Shopping app claiming AI could buy from any online store with one tap.",
+  "why_it_failed": "US prosecutors say that instead of AI, most purchases were completed by hand by contract workers. The company ran out of money in 2023. In 2025 its founder was charged with defrauding investors of over $40M.",
+  "reasons": [
+   "fraud",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "One-tap checkout across stores is now possible with AI agents — if it really works.",
+  "sources": [
+   "https://www.justice.gov/usao-sdny/pr/tech-ceo-charged-artificial-intelligence-investment-fraud-scheme"
+  ],
+  "why_now": "AI agents can now fill in web forms and complete purchases for real.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Suhail Doshi"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Mighty",
+  "founded_year": 2019,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "A faster Chrome browser streamed from powerful cloud computers.",
+  "why_it_failed": "It made sense when laptops were slow, but Apple's M1 chips made ordinary laptops fast enough. The market turned out small, and the founder stopped work on it in 2022 to focus on AI image tools.",
+  "reasons": [
+   "no-market-need",
+   "bad-timing"
+  ],
+  "opportunity": "Cloud computing for heavy tasks, like AI and video, still beats local hardware for many users.",
+  "sources": [
+   "https://x.com/Suhail/status/1591813110230568963"
+  ],
+  "why_now": "Cloud GPUs make it practical to stream heavy AI and creative apps.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Sridhar Ramaswamy",
+   "Vivek Raghunathan"
+  ],
+  "investors": [
+   "Greylock",
+   "Sequoia Capital"
+  ],
+  "successors": [
+   "Perplexity: AI answer engine with a paid tier",
+   "Kagi: paid, ad-free search with a loyal niche"
+  ],
+  "name": "Neeva",
+  "founded_year": 2019,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Consumer apps",
+  "funding_usd": null,
+  "what_it_did": "Ad-free, private search engine paid for by subscription.",
+  "why_it_failed": "Few people would pay for search, and Google is the default on most phones and browsers. It shut its consumer search in 2023 and was bought by Snowflake.",
+  "reasons": [
+   "competition",
+   "no-market-need",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Search alternatives win through distribution deals or a niche audience that pays.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Neeva"
+  ],
+  "why_now": "AI answers are changing search, and antitrust rulings may open up default search deals.",
+  "verified": false
  }
 ]
