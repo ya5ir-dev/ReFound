@@ -6636,5 +6636,307 @@
   ],
   "why_now": "AI answers are changing search, and antitrust rulings may open up default search deals.",
   "verified": false
+ },
+ {
+  "founders": [
+   "Nic Borg",
+   "Jeff O'Hara"
+  ],
+  "investors": [],
+  "successors": [
+   "Google Classroom: free, bundled with tools schools already use"
+  ],
+  "name": "Edmodo",
+  "founded_year": 2008,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Edtech",
+  "funding_usd": null,
+  "what_it_did": "Free social learning platform where teachers shared assignments and talked with students and parents.",
+  "why_it_failed": "It reached tens of millions of users but never found a way to earn enough from free teachers. It was sold to NetDragon in 2018 and, facing competition from Google Classroom, shut down in 2022.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Teacher tools win by selling to school districts or charging for premium features teachers care about.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edmodo"
+  ],
+  "why_now": "Schools now buy edtech centrally, and AI can save teachers real grading time.",
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [
+   "Amazon",
+   "Berkshire Hathaway",
+   "JPMorgan Chase"
+  ],
+  "successors": [
+   "Amazon One Medical: Amazon went on alone with primary care"
+  ],
+  "name": "Haven Healthcare",
+  "founded_year": 2018,
+  "shutdown_year": 2021,
+  "country": "USA",
+  "industry": "Health",
+  "funding_usd": null,
+  "what_it_did": "Joint venture by Amazon, Berkshire Hathaway and JPMorgan to cut employee health costs.",
+  "why_it_failed": "The three giants never agreed on a clear plan, and each ran its own health projects. Leaders left, and the venture was disbanded in early 2021 without a launched product.",
+  "reasons": [
+   "team-conflict",
+   "no-market-need"
+  ],
+  "opportunity": "Employer health cost savings come from narrow, measurable programs like direct contracts with clinics.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haven_Healthcare"
+  ],
+  "why_now": "Employers face rising health costs and are open to direct-contract health plans.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Dan Lewis",
+   "Grant Goodale"
+  ],
+  "investors": [
+   "Greylock",
+   "Y Combinator",
+   "Jeff Bezos"
+  ],
+  "successors": [
+   "Flexport: took on Convoy's technology platform"
+  ],
+  "name": "Convoy",
+  "founded_year": 2015,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "Digital freight broker matching shippers with truck drivers through an app.",
+  "why_it_failed": "It grew fast during the 2021 freight boom, then freight prices crashed and margins disappeared. With interest rates up, investors would not fund more losses. It shut down in late 2023 and Flexport took its technology.",
+  "reasons": [
+   "bad-timing",
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Freight software works best sold to existing brokers and carriers, avoiding the cyclical broker business itself.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Convoy_(company)"
+  ],
+  "why_now": "AI can automate freight paperwork and quoting for existing brokers.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Johnny Boufarhat"
+  ],
+  "investors": [
+   "Accel",
+   "Tiger Global",
+   "Coatue"
+  ],
+  "successors": [
+   "StreamYard: simple live-streaming tool (sold by Hopin to Bending Spoons)"
+  ],
+  "name": "Hopin",
+  "founded_year": 2020,
+  "shutdown_year": 2024,
+  "country": "UK",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "Platform for hosting virtual events and conferences.",
+  "why_it_failed": "It became one of the fastest-growing startups ever during pandemic lockdowns, valued at $7.75B. When in-person events returned, demand fell. It sold its products off in pieces and the rest was wound down by 2024.",
+  "reasons": [
+   "bad-timing",
+   "scaled-too-fast"
+  ],
+  "opportunity": "Hybrid event tools work as add-ons to in-person events, not as replacements.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hopin_(company)"
+  ],
+  "why_now": "Companies still run webinars and hybrid events, but buy cheaper, simpler tools.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Imran Chaudhri",
+   "Bethany Bongiorno"
+  ],
+  "investors": [
+   "Sam Altman",
+   "Microsoft"
+  ],
+  "successors": [
+   "Ray-Ban Meta glasses: AI assistant in a device people already wear"
+  ],
+  "name": "Humane",
+  "founded_year": 2018,
+  "shutdown_year": 2025,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "AI Pin: a screenless wearable assistant clipped to your clothes.",
+  "why_it_failed": "The $699 Pin was slow, ran hot, had short battery life and did little a phone couldn't. Reviews were harsh and returns outpaced sales. HP bought its team and patents in 2025 and the Pins were switched off.",
+  "reasons": [
+   "product-flaws",
+   "no-market-need",
+   "acquired-and-shut"
+  ],
+  "opportunity": "AI assistants spread fastest through devices people already wear or carry, like phones, earbuds and glasses.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Humane_Inc."
+  ],
+  "why_now": "AI models are now fast enough for real voice assistants.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Sachin Dev Duggal"
+  ],
+  "investors": [
+   "Microsoft",
+   "Qatar Investment Authority",
+   "Insight Partners"
+  ],
+  "successors": [],
+  "name": "Builder.ai",
+  "founded_year": 2016,
+  "shutdown_year": 2025,
+  "country": "UK",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "Claimed to build custom apps quickly using AI.",
+  "why_it_failed": "It raised over $450M, including from Microsoft. In 2025 lenders found its revenue was far lower than reported, and reports said much of the 'AI' work was done by human engineers. It went bankrupt that year.",
+  "reasons": [
+   "fraud",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "AI coding tools now really can build simple apps; honest pricing and results are what customers want.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Builder.ai"
+  ],
+  "why_now": "AI coding assistants can now produce working apps from a description.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Francis Davidson",
+   "Lucas Pellan",
+   "Martin Picard"
+  ],
+  "investors": [],
+  "successors": [
+   "Airbnb: marketplace that never holds leases"
+  ],
+  "name": "Sonder",
+  "founded_year": 2014,
+  "shutdown_year": 2025,
+  "country": "USA",
+  "industry": "Travel",
+  "funding_usd": null,
+  "what_it_did": "Hotel-style short-term rental apartments, booked through an app.",
+  "why_it_failed": "It leased whole buildings on long-term contracts and rented units by the night, so it carried huge fixed rent. Travel dips and high costs meant constant losses. A deal with Marriott ended in 2025 and it filed for liquidation.",
+  "reasons": [
+   "bad-unit-economics",
+   "scaled-too-fast",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Short-term rentals work best with asset-light deals like revenue sharing with property owners.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sonder_(company)"
+  ],
+  "why_now": "Building owners want flexible income, and revenue-sharing management deals are common.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Jason Goldberg",
+   "Bradford Shellhammer"
+  ],
+  "investors": [],
+  "successors": [
+   "Etsy: marketplace for independent makers, no inventory"
+  ],
+  "name": "Fab",
+  "founded_year": 2010,
+  "shutdown_year": 2015,
+  "country": "USA",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Flash-sale site for design products, once valued at over $1B.",
+  "why_it_failed": "It pivoted from a gay social network to design flash sales, grew fast, then expanded into Europe and its own inventory. Costs ran far ahead of sales. It sold its assets cheaply in 2015.",
+  "reasons": [
+   "scaled-too-fast",
+   "pivot-failed",
+   "bad-unit-economics"
+  ],
+  "opportunity": "Curated design shops work at a sustainable pace, often with a creator or brand at the centre.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fab_(website)"
+  ],
+  "why_now": "Social media lets small design brands find buyers cheaply.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Daphne Carmeli"
+  ],
+  "investors": [
+   "General Electric",
+   "UPS"
+  ],
+  "successors": [
+   "Shipt: Target-owned same-day delivery"
+  ],
+  "name": "Deliv",
+  "founded_year": 2012,
+  "shutdown_year": 2020,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Same-day delivery service for shopping malls and retailers using crowd-sourced drivers.",
+  "why_it_failed": "Retailers wanted same-day delivery but not at a price that covered drivers. Amazon raised expectations, and gig-worker lawsuits added cost. Target bought it in 2020 and folded it into Shipt.",
+  "reasons": [
+   "bad-unit-economics",
+   "competition",
+   "acquired-and-shut"
+  ],
+  "opportunity": "Same-day delivery works when the retailer owns dense local demand and stock, like supermarket chains.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Deliv"
+  ],
+  "why_now": "Stores now use local branches as mini-warehouses for fast delivery.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Brian Mullins",
+   "Gaia Dempsey"
+  ],
+  "investors": [],
+  "successors": [
+   "TeamViewer Frontline: AR remote-help software for standard devices"
+  ],
+  "name": "Daqri",
+  "founded_year": 2010,
+  "shutdown_year": 2019,
+  "country": "USA",
+  "industry": "Hardware",
+  "funding_usd": null,
+  "what_it_did": "Augmented-reality smart helmet and glasses for industrial workers.",
+  "why_it_failed": "Its helmet cost about $15,000, and factories were slow to adopt AR. Big companies like Microsoft entered with HoloLens. It ran out of money and closed in 2019.",
+  "reasons": [
+   "bad-timing",
+   "competition",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Industrial AR works as software on cheap headsets or phones, for one narrow job like remote assistance.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daqri"
+  ],
+  "why_now": "AR headsets are much cheaper and lighter now.",
+  "verified": false
  }
 ]
