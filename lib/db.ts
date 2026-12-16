@@ -15,7 +15,7 @@ export async function listStartups(f: { q?: string; industry?: string; reason?: 
   const args: unknown[] = [];
   if (f.q) {
     args.push(`%${f.q}%`);
-    where.push(`(name ILIKE $${args.length} OR what_it_did ILIKE $${args.length} OR why_it_failed ILIKE $${args.length} OR opportunity ILIKE $${args.length})`);
+    where.push(`(name ILIKE $${args.length} OR what_it_did ILIKE $${args.length} OR why_it_failed ILIKE $${args.length} OR opportunity ILIKE $${args.length} OR why_now ILIKE $${args.length} OR array_to_string(founders || investors || successors, ' ') ILIKE $${args.length})`);
   }
   if (f.industry) {
     args.push(f.industry);
@@ -52,7 +52,7 @@ export async function industryCounts() {
   return rows;
 }
 
-const COLS = ["slug", "name", "founded_year", "shutdown_year", "country", "industry", "funding_usd", "what_it_did", "why_it_failed", "reasons", "opportunity", "sources"] as const;
+const COLS = ["slug", "name", "founded_year", "shutdown_year", "country", "industry", "funding_usd", "what_it_did", "why_it_failed", "reasons", "opportunity", "sources", "why_now", "successors", "founders", "investors", "verified"] as const;
 const vals = (s: StartupInput) => COLS.map((c) => s[c]);
 const ph = COLS.map((_, i) => `$${i + 1}`).join(", ");
 
@@ -89,9 +89,9 @@ export async function setStatus(id: number, status: "approved" | "rejected") {
   await pool.query("UPDATE startups SET status = $2 WHERE id = $1", [id, status]);
 }
 
-/** Admin edit. Keeps the existing slug so links don't break. */
+/** Admin edit. Keeps the existing slug so links don't break, and the verified mark, which only the seed sets. */
 export async function updateStartup(id: number, s: StartupInput) {
-  const cols = COLS.filter((c) => c !== "slug");
+  const cols = COLS.filter((c) => c !== "slug" && c !== "verified");
   await pool.query(`UPDATE startups SET ${cols.map((c, i) => `${c} = $${i + 2}`).join(", ")} WHERE id = $1`, [id, ...cols.map((c) => s[c])]);
 }
 
