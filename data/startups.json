@@ -8049,5 +8049,237 @@
   ],
   "why_now": "Drug companies want more diverse genetic data.",
   "verified": false
+ },
+ {
+  "founders": [
+   "Sara Menker"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Gro Intelligence",
+  "founded_year": 2014,
+  "shutdown_year": 2024,
+  "country": "USA",
+  "industry": "B2B / SaaS",
+  "funding_usd": null,
+  "what_it_did": "AI platform forecasting crops, food prices and climate risk.",
+  "why_it_failed": "It raised an $85M Series B but sales to companies and governments were slow. It laid off most staff, the founder was replaced as CEO, and it shut down in 2024.",
+  "reasons": [
+   "no-market-need",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Climate and crop data sells best embedded in tools that traders and insurers already use.",
+  "sources": [
+   "https://agfundernews.com/breaking-ag-insights-platform-gro-intelligence-is-closing-down"
+  ],
+  "why_now": "Climate risk is now a board-level issue for food companies.",
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [],
+  "name": "Veev",
+  "founded_year": 2008,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Real estate",
+  "funding_usd": null,
+  "what_it_did": "Factory-built homes using its own panel system.",
+  "why_it_failed": "It became a unicorn in 2022, but factory homebuilding needs lots of cash and steady orders. When a new funding round fell through in late 2023, it shut down.",
+  "reasons": [
+   "ran-out-of-cash",
+   "scaled-too-fast"
+  ],
+  "opportunity": "Prefab building works best with a big homebuilder as partner and steady orders.",
+  "sources": [
+   "https://techcrunch.com/2023/11/27/prefab-home-builder-veev-reportedly-shutting-down-after-reaching-unicorn-status-last-year/"
+  ],
+  "why_now": "Housing shortages push governments to back faster building methods.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Çetin Meriçli"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Locomation",
+  "founded_year": 2018,
+  "shutdown_year": 2023,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Truck convoys where a self-driving truck followed one driven by a human.",
+  "why_it_failed": "It had customers but needed much more money to make its system ready for commercial use. With funding hard to find, it shut down in 2023.",
+  "reasons": [
+   "ran-out-of-cash",
+   "bad-timing"
+  ],
+  "opportunity": "Driver-assist features for trucks can be sold today, before full autonomy.",
+  "sources": [
+   "https://technical.ly/startups/locomation-shutdown-autonomous-trucking-pittsburgh/"
+  ],
+  "why_now": "Truck driver shortages keep freight companies interested in automation.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Shai Magzimof"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Phantom Auto",
+  "founded_year": 2017,
+  "shutdown_year": 2024,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": 95000000,
+  "what_it_did": "Remote driving: people far away operated forklifts, trucks and robots over the internet.",
+  "why_it_failed": "It raised $95M and had customers like Maersk, but a funding round fell through unexpectedly. It shut down in 2024.",
+  "reasons": [
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Remote operation of machines in warehouses and ports is a real need.",
+  "sources": [
+   "https://techcrunch.com/2024/03/12/remote-driving-startup-phantom-auto-is-shutting-down/"
+  ],
+  "why_now": "Warehouses are short of workers and adding robots that need human backup.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Honey Ogundeyi"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Edukoya",
+  "founded_year": 2022,
+  "shutdown_year": 2025,
+  "country": "Nigeria",
+  "industry": "Edtech",
+  "funding_usd": null,
+  "what_it_did": "Exam-prep learning app for Nigerian students.",
+  "why_it_failed": "The founders concluded the market was not ready for its product. They wound it down and returned remaining money to investors in 2025.",
+  "reasons": [
+   "bad-timing",
+   "no-market-need"
+  ],
+  "opportunity": "Exam prep sells when it is cheap, works on basic phones and shows quick results.",
+  "sources": [
+   "https://techpoint.africa/insight/edukoya-shuts-down/"
+  ],
+  "why_now": "AI tutors can explain answers cheaply, even over chat apps.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Sanjiv Gupta"
+  ],
+  "investors": [
+   "Astro"
+  ],
+  "successors": [
+   "Justdial: local search that stayed focused and profitable"
+  ],
+  "name": "AskMe",
+  "founded_year": 2010,
+  "shutdown_year": 2016,
+  "country": "India",
+  "industry": "E-commerce",
+  "funding_usd": null,
+  "what_it_did": "Indian local search and online marketplace group (AskMe, AskMeBazaar).",
+  "why_it_failed": "It spread across many businesses, burning cash. Its main investor, Astro, fell out with management, pulled funding and sought to wind it up. It collapsed in 2016 with about 4,000 jobs lost.",
+  "reasons": [
+   "team-conflict",
+   "scaled-too-fast",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Indian marketplaces win by focusing on one category and city before expanding.",
+  "sources": [
+   "https://yourstory.com/2016/08/askme-shut-down"
+  ],
+  "why_now": "India's digital payments make small-town commerce much easier.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Aprameya Radhakrishna",
+   "Raghunandan G"
+  ],
+  "investors": [
+   "Accel",
+   "Bessemer Venture Partners",
+   "Helion"
+  ],
+  "successors": [
+   "Rapido: bike taxis, a niche the big apps were slow to serve"
+  ],
+  "name": "TaxiForSure",
+  "founded_year": 2011,
+  "shutdown_year": 2016,
+  "country": "India",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Indian taxi-booking app that aggregated local cab operators.",
+  "why_it_failed": "Uber and Ola spent heavily on discounts and incentives. TaxiForSure could not match them and sold to Ola for about $200M in 2015. Ola shut it down in 2016.",
+  "reasons": [
+   "competition",
+   "acquired-and-shut"
+  ],
+  "opportunity": "In ride-hailing, small players win in niches like intercity trips or two-wheelers.",
+  "sources": [
+   "https://techcrunch.com/2016/08/17/ola-confirms-it-has-shut-down-taxiforsure-the-rival-it-acquired-for-200m/"
+  ],
+  "why_now": "Bike taxis and auto rickshaws are growing niches in Indian cities.",
+  "verified": false
+ },
+ {
+  "founders": [
+   "Austin Webb"
+  ],
+  "investors": [],
+  "successors": [],
+  "name": "Fifth Season",
+  "founded_year": 2016,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Food & delivery",
+  "funding_usd": null,
+  "what_it_did": "Robot-run vertical farm in Pittsburgh growing salad greens.",
+  "why_it_failed": "Automated indoor farms cost a lot to build and run, and salad greens sell cheaply. It could not raise money for expansion and shut down in October 2022.",
+  "reasons": [
+   "bad-unit-economics",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Vertical farms should grow pricier crops or sell their automation to others.",
+  "sources": [
+   "https://agfundernews.com/robotic-vertical-farming-startup-fifth-season-shuts-down"
+  ],
+  "why_now": "Robots are cheaper, but lettuce is still cheap — crop choice matters most.",
+  "verified": false
+ },
+ {
+  "founders": [],
+  "investors": [],
+  "successors": [],
+  "name": "Electric Last Mile Solutions",
+  "founded_year": 2020,
+  "shutdown_year": 2022,
+  "country": "USA",
+  "industry": "Mobility",
+  "funding_usd": null,
+  "what_it_did": "Small electric delivery vans for city deliveries.",
+  "why_it_failed": "It went public by SPAC in 2021. Months later, an internal review led its top executives to resign and its financial reports were declared unreliable. It filed for Chapter 7 liquidation in June 2022.",
+  "reasons": [
+   "regulation-legal",
+   "ran-out-of-cash"
+  ],
+  "opportunity": "Small electric delivery vans are a real need; trustworthy accounts matter as much as the vehicle.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1784168/000121390022032336/ea161477ex99-1_electriclast.htm"
+  ],
+  "why_now": "Cities are limiting diesel vans in their centres.",
+  "verified": false
  }
 ]
