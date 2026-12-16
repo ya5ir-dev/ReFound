@@ -18,7 +18,24 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Quibi"
   ],
-  "verified": true
+  "verified": true,
+  "founders": [
+   "Jeffrey Katzenberg",
+   "Meg Whitman"
+  ],
+  "investors": [
+   "Disney",
+   "NBCUniversal",
+   "WarnerMedia",
+   "Alibaba",
+   "Goldman Sachs",
+   "JPMorgan Chase"
+  ],
+  "why_now": "Vertical micro-drama apps showed that people will pay per episode for short, phone-first series when production is cheap and episodes end on cliffhangers.",
+  "successors": [
+   "ReelShort: cheap vertical micro-dramas sold episode by episode",
+   "TikTok: free, creator-made short video with a recommendation feed"
+  ]
  },
  {
   "name": "Juicero",
@@ -41,7 +58,14 @@
   "verified": true,
   "founders": [
    "Doug Evans"
-  ]
+  ],
+  "investors": [
+   "GV (Google Ventures)",
+   "Kleiner Perkins",
+   "Campbell Soup Company"
+  ],
+  "why_now": "Connected kitchen hardware works when the device is cheap and the consumable does something you can't easily do by hand.",
+  "successors": []
  },
  {
   "name": "Theranos",
@@ -65,6 +89,16 @@
   "verified": true,
   "founders": [
    "Elizabeth Holmes"
+  ],
+  "investors": [
+   "Rupert Murdoch",
+   "Walton family",
+   "DeVos family",
+   "Tim Draper"
+  ],
+  "why_now": "At-home sample kits processed by certified labs now cover many common tests, without claiming one drop of blood can do everything.",
+  "successors": [
+   "Everlywell: at-home test kits analysed by certified partner labs"
   ]
  },
  {
@@ -85,7 +119,21 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Webvan"
   ],
-  "verified": true
+  "verified": true,
+  "founders": [
+   "Louis Borders"
+  ],
+  "investors": [
+   "Benchmark",
+   "Sequoia Capital",
+   "SoftBank",
+   "Goldman Sachs"
+  ],
+  "why_now": "Smartphones, gig workers and dense urban demand let grocery delivery run out of existing stores instead of costly custom warehouses.",
+  "successors": [
+   "Instacart: shoppers pick from existing stores, so no warehouses to build",
+   "Ocado: automated warehouses, built slowly in dense UK markets"
+  ]
  },
  {
   "name": "Pets.com",
@@ -105,7 +153,18 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Pets.com"
   ],
-  "verified": true
+  "verified": true,
+  "founders": [
+   "Greg McLemore"
+  ],
+  "investors": [
+   "Amazon",
+   "Hummer Winblad Venture Partners"
+  ],
+  "why_now": "Autoship subscriptions make heavy, repeat items like pet food predictable enough to ship profitably.",
+  "successors": [
+   "Chewy: autoship subscriptions plus unusually good customer service"
+  ]
  },
  {
   "name": "Kozmo.com",
@@ -125,7 +184,20 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Kozmo.com"
   ],
-  "verified": true
+  "verified": true,
+  "founders": [
+   "Joseph Park",
+   "Yong Kang"
+  ],
+  "investors": [
+   "Amazon",
+   "Flatiron Partners"
+  ],
+  "why_now": "Fast delivery works where order density is very high and baskets are large, as Indian quick-commerce apps have shown.",
+  "successors": [
+   "Gopuff: owns its micro-warehouses and the margin on inventory",
+   "Blinkit and Zepto: 10-minute delivery in dense Indian cities"
+  ]
  },
  {
   "name": "Vine",
@@ -145,7 +217,18 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Vine_(service)"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Dom Hofmann",
+   "Rus Yusupov",
+   "Colin Kroll"
+  ],
+  "investors": [],
+  "why_now": "Short video won once platforms paid creators and used recommendation feeds instead of follower graphs.",
+  "successors": [
+   "TikTok: algorithmic feed and built-in editing tools",
+   "YouTube Shorts and Instagram Reels: short video with creator payouts"
+  ]
  },
  {
   "name": "Color Labs",
@@ -165,7 +248,19 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Color_Labs"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Bill Nguyen",
+   "Peter Pham"
+  ],
+  "investors": [
+   "Sequoia Capital",
+   "Bain Capital Ventures"
+  ],
+  "why_now": "Photo apps that start with an existing friend group, not strangers nearby, can grow without empty-room problems.",
+  "successors": [
+   "Snapchat: ephemeral photos among friends you already have"
+  ]
  },
  {
   "name": "Jawbone",
@@ -189,6 +284,18 @@
   "founders": [
    "Alexander Asseily",
    "Hosain Rahman"
+  ],
+  "investors": [
+   "Sequoia Capital",
+   "Khosla Ventures",
+   "Andreessen Horowitz",
+   "Kleiner Perkins"
+  ],
+  "why_now": "Wearables now earn money from subscriptions and health insights, not hardware margin alone.",
+  "successors": [
+   "Apple Watch: health features in a device people already want",
+   "Oura: a ring plus a subscription for sleep insights",
+   "Whoop: subscription that includes the hardware"
   ]
  },
  {
@@ -208,7 +315,19 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Pebble_(watch)"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Eric Migicovsky"
+  ],
+  "investors": [
+   "Charles River Ventures",
+   "Kickstarter backers"
+  ],
+  "why_now": "Google open-sourced PebbleOS in 2025, so a small team can make a simple, long-battery watch without building an OS from scratch.",
+  "successors": [
+   "Core Devices: Pebble's founder relaunched the watch in 2025 on open-source PebbleOS",
+   "Garmin: long battery life and a focus on fitness"
+  ]
  },
  {
   "name": "MoviePass",
@@ -231,6 +350,14 @@
   "founders": [
    "Stacy Spikes",
    "Hamet Watt"
+  ],
+  "investors": [
+   "Helios and Matheson"
+  ],
+  "why_now": "Theater chains run their own capped subscriptions, so the economics sit with the party that owns the seats and the popcorn.",
+  "successors": [
+   "AMC Stubs A-List: theater-run subscription with a cap on visits",
+   "Regal Unlimited: the chain's own monthly pass"
   ]
  },
  {
@@ -252,7 +379,21 @@
    "https://web.archive.org/web/20160426222250/http://recode.net/2015/07/17/cleaning-services-startup-homejoy-shuts-down-after-battling-worker-classification-lawsuits/",
    "https://en.wikipedia.org/wiki/Homejoy"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Adora Cheung",
+   "Aaron Cheung"
+  ],
+  "investors": [
+   "GV (Google Ventures)",
+   "Redpoint Ventures",
+   "First Round Capital",
+   "Y Combinator"
+  ],
+  "why_now": "Home-services platforms that train and certify their pros, and price for repeat customers, have built lasting businesses.",
+  "successors": [
+   "Urban Company: trains and certifies professionals, in India and the Middle East"
+  ]
  },
  {
   "name": "Friendster",
@@ -275,6 +416,14 @@
   "verified": true,
   "founders": [
    "Jonathan Abrams"
+  ],
+  "investors": [
+   "Kleiner Perkins",
+   "Benchmark"
+  ],
+  "why_now": "Social networks now launch on cloud infrastructure that scales on demand, so success doesn't crash the site.",
+  "successors": [
+   "Facebook: grew campus by campus and kept the site fast"
   ]
  },
  {
@@ -299,6 +448,15 @@
   "founders": [
    "Tri Tran",
    "Conrad Chu"
+  ],
+  "investors": [
+   "Sherpa Capital",
+   "Menlo Ventures"
+  ],
+  "why_now": "Ghost kitchens and delivery apps now handle logistics, so a meal brand can focus on food and demand.",
+  "successors": [
+   "CookUnity: marketplace of chef-made prepared meals",
+   "Factor: prepared meals shipped nationally from central kitchens"
   ]
  },
  {
@@ -321,6 +479,15 @@
   "founders": [
    "Errol Damelin",
    "Jonty Hurwitz"
+  ],
+  "investors": [
+   "Accel",
+   "Balderton Capital",
+   "Greylock"
+  ],
+  "why_now": "Open banking makes real affordability checks cheap, and earned-wage access gives cash early without punishing interest.",
+  "successors": [
+   "Wagestream: lets employees draw pay they have already earned"
   ]
  },
  {
@@ -341,7 +508,23 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Boo.com"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Ernst Malmsten",
+   "Kajsa Leander",
+   "Patrik Hedelin"
+  ],
+  "investors": [
+   "Benetton family",
+   "Goldman Sachs",
+   "JPMorgan",
+   "Bernard Arnault"
+  ],
+  "why_now": "Broadband, phones and cheap cloud make rich fashion shopping fast; the lesson is to start in one market and grow.",
+  "successors": [
+   "ASOS: started small and widened the catalog step by step",
+   "Zalando: free returns made online fashion feel safe"
+  ]
  },
  {
   "name": "eToys.com",
@@ -361,7 +544,19 @@
   "sources": [
    "https://en.wikipedia.org/wiki/EToys.com"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Toby Lenk"
+  ],
+  "investors": [
+   "idealab",
+   "Sequoia Capital",
+   "Highland Capital Partners"
+  ],
+  "why_now": "Third-party logistics and marketplaces absorb holiday peaks, so a toy seller no longer needs warehouses sized for December.",
+  "successors": [
+   "Amazon: toys as one category among many, spreading the holiday peak"
+  ]
  },
  {
   "name": "Better Place",
@@ -384,6 +579,17 @@
   "verified": true,
   "founders": [
    "Shai Agassi"
+  ],
+  "investors": [
+   "Israel Corporation",
+   "VantagePoint Capital Partners",
+   "HSBC",
+   "GE"
+  ],
+  "why_now": "Battery swapping works where one company controls both the vehicles and the batteries, such as scooters or a single car brand.",
+  "successors": [
+   "Gogoro: battery-swap network for scooters in Taiwan",
+   "NIO: swap stations for its own cars in China"
   ]
  },
  {
@@ -407,6 +613,14 @@
   "verified": true,
   "founders": [
    "Christian Gronet"
+  ],
+  "investors": [
+   "Argonaut Ventures",
+   "Madrone Capital Partners"
+  ],
+  "why_now": "Solar panels are now a cheap commodity, so value has moved to installation, storage and software.",
+  "successors": [
+   "First Solar: thin-film panels that compete on cost per watt"
   ]
  },
  {
@@ -430,6 +644,16 @@
   "founders": [
    "Sam Bankman-Fried",
    "Gary Wang"
+  ],
+  "investors": [
+   "Sequoia Capital",
+   "SoftBank",
+   "Temasek",
+   "Ontario Teachers' Pension Plan"
+  ],
+  "why_now": "Rules on segregated customer funds and proof-of-reserves now make trust something an exchange can show, not just claim.",
+  "successors": [
+   "Coinbase: public company with audited accounts and customer funds held separately"
   ]
  },
  {
