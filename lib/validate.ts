@@ -13,6 +13,11 @@ export type StartupInput = {
   reasons: Reason[];
   opportunity: string;
   sources: string[];
+  why_now: string | null;
+  successors: string[];
+  founders: string[];
+  investors: string[];
+  verified: boolean;
 };
 
 export const slugify = (s: string) =>
@@ -71,8 +76,8 @@ export function validateStartup(raw: Record<string, unknown>): { ok: true; value
     if (!Number.isFinite(funding_usd) || funding_usd < 0) errors.push("funding_usd must be a positive number");
   }
 
-  const toList = (v: unknown) =>
-    (Array.isArray(v) ? v : typeof v === "string" ? v.split(/[\n,]/) : []).map((x) => String(x).trim()).filter(Boolean);
+  const toList = (v: unknown, sep = /[\n,]/) =>
+    (Array.isArray(v) ? v : typeof v === "string" ? v.split(sep) : []).map((x) => String(x).trim()).filter(Boolean);
   const reasons = [...new Set(toList(raw.reasons))];
   if (reasons.length === 0) errors.push("pick at least one failure reason");
   for (const r of reasons) if (!isReason(r)) errors.push(`unknown reason: ${r}`);
@@ -81,12 +86,26 @@ export function validateStartup(raw: Record<string, unknown>): { ok: true; value
   if (sources.length > 10) errors.push("at most 10 sources");
   for (const s of sources) if (!isUrl(s) || s.length > 500) errors.push(`not a valid URL: ${s.slice(0, 80)}`);
 
+  const why_now = str("why_now", 1000, false) || null;
+  const list = (k: string, maxItems: number, maxLen: number, sep?: RegExp) => {
+    const items = [...new Set(toList(raw[k], sep))];
+    if (items.length > maxItems) errors.push(`${k}: at most ${maxItems}`);
+    for (const x of items) if (x.length > maxLen) errors.push(`${k}: "${x.slice(0, 40)}…" is too long (max ${maxLen})`);
+    return items;
+  };
+  // Successors are one per line ("Name: what they did differently"), so commas inside are kept.
+  const successors = list("successors", 5, 300, /\n/);
+  const founders = list("founders", 10, 100);
+  const investors = list("investors", 10, 100);
+  // Only the seed data (a real JSON boolean) can mark a record verified; form values are strings.
+  const verified = raw.verified === true;
+
   const slug = slugify(typeof raw.slug === "string" && raw.slug ? raw.slug : name);
   if (name && !slug) errors.push("name must contain letters or numbers");
 
   if (errors.length) return { ok: false, errors };
   return {
     ok: true,
-    value: { slug, name, founded_year, shutdown_year, country, industry, funding_usd, what_it_did, why_it_failed, reasons: reasons as Reason[], opportunity, sources },
+    value: { slug, name, founded_year, shutdown_year, country, industry, funding_usd, what_it_did, why_it_failed, reasons: reasons as Reason[], opportunity, sources, why_now, successors, founders, investors, verified },
   };
 }

@@ -29,3 +29,19 @@ test("validator rejects bad input", () => {
   assert.ok(!validateStartup({ ...good, industry: "Nope" }).ok);
   assert.ok(!validateStartup({ ...good, name: "" }).ok);
 });
+
+test("new research fields", () => {
+  const base = {
+    name: "Test Co", industry: "Fintech", what_it_did: "x", why_it_failed: "y", opportunity: "z",
+    reasons: ["fraud"], sources: ["https://example.com"],
+  };
+  const v = validateStartup({ ...base, successors: "Instacart: no warehouses, gig shoppers\nOcado: robots", founders: "A, B", verified: true });
+  assert.ok(v.ok);
+  assert.deepEqual(v.value.successors, ["Instacart: no warehouses, gig shoppers", "Ocado: robots"]);
+  assert.deepEqual(v.value.founders, ["A", "B"]);
+  assert.equal(v.value.verified, true);
+  // A form can only send strings, so it can never mark a record verified.
+  const f = validateStartup({ ...base, verified: "true" });
+  assert.ok(f.ok && f.value.verified === false && f.value.why_now === null);
+  assert.ok(!validateStartup({ ...base, founders: Array(11).fill(0).map((_, i) => `F${i}`) }).ok);
+});
