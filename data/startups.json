@@ -1876,7 +1876,17 @@
   "sources": [
    "https://www.theverge.com/2019/12/9/21003445/coolest-cooler-update-business-tariffs-kickstarter"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Ryan Grepper"
+  ],
+  "investors": [
+   "Kickstarter backers"
+  ],
+  "why_now": "Crowdfunding platforms and backers now expect a costed manufacturing plan before the campaign, which avoids underpricing.",
+  "successors": [
+   "YETI: premium coolers sold on toughness, not gadgets"
+  ]
  },
  {
   "name": "uBiome",
@@ -1900,6 +1910,15 @@
   "founders": [
    "Zachary Apte",
    "Jessica Richman"
+  ],
+  "investors": [
+   "Andreessen Horowitz",
+   "8VC",
+   "Y Combinator"
+  ],
+  "why_now": "Microbiome tests sell as clearly labelled wellness products paid by the customer, without insurance billing.",
+  "successors": [
+   "Viome: at-home gut tests sold directly to consumers"
   ]
  },
  {
@@ -1918,7 +1937,19 @@
   "sources": [
    "https://www.geekwire.com/2019/scientific-wellness-startup-arivale-closes-abruptly-tragic-end-vision-transform-personal-health/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Leroy Hood",
+   "Clayton Lewis"
+  ],
+  "investors": [
+   "ARCH Venture Partners",
+   "Polaris Partners"
+  ],
+  "why_now": "Lab tests are much cheaper, so yearly health panels can be sold for a flat fee without one-on-one coaching.",
+  "successors": [
+   "Function Health: yearly lab panels for a flat membership fee"
+  ]
  },
  {
   "name": "Stockwell (Bodega)",
@@ -1942,6 +1973,14 @@
   "founders": [
    "Paul McDonald",
    "Ashwath Rajan"
+  ],
+  "investors": [
+   "First Round Capital",
+   "Forerunner Ventures"
+  ],
+  "why_now": "Unattended retail works in offices and gyms using simple card-reader fridges and micro-markets.",
+  "successors": [
+   "365 Retail Markets: self-checkout micro-markets in workplaces"
   ]
  },
  {
@@ -1960,7 +1999,14 @@
   "sources": [
    "https://www.vox.com/recode/2019/12/12/21012723/wework-spacious-shutting-down-adam-neumann-coworking"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Preston Pesek",
+   "Christelle Rohaut"
+  ],
+  "investors": [],
+  "why_now": "Hybrid work created steady demand for drop-in desks near home, and venues want daytime revenue.",
+  "successors": []
  },
  {
   "name": "Hipmunk",
@@ -1979,7 +2025,18 @@
   "sources": [
    "https://techcrunch.com/2020/01/14/four-years-after-being-acquired-hipmunk-is-shutting-down/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Adam Goldstein",
+   "Steve Huffman"
+  ],
+  "investors": [
+   "Y Combinator"
+  ],
+  "why_now": "AI trip planners can do the comparison work, but distribution through search engines still decides who wins.",
+  "successors": [
+   "Google Flights: fast visual flight search built into Google"
+  ]
  },
  {
   "name": "Juno",
@@ -1999,7 +2056,15 @@
   "sources": [
    "https://www.prnewswire.com/news-releases/gett-announces-closure-of-juno-and-strategic-partnership-with-lyft-300960004.html"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Talmon Marco"
+  ],
+  "investors": [],
+  "why_now": "Rules on minimum driver pay in some cities make a driver-first model easier to price.",
+  "successors": [
+   "The Drivers Cooperative: driver-owned ride-hailing in New York"
+  ]
  },
  {
   "name": "Chariot",
@@ -2019,7 +2084,17 @@
    "https://web.archive.org/web/20190212110627/https://blog.chariot.com/2019/01/10/important-update-from-chariot/",
    "https://en.wikipedia.org/wiki/Chariot_(company)"
   ],
-  "verified": true
+  "verified": true,
+  "founders": [
+   "Ali Vahabzadeh"
+  ],
+  "investors": [
+   "Ford"
+  ],
+  "why_now": "Cities and transit agencies now buy on-demand shuttle software instead of operators running their own vans.",
+  "successors": [
+   "Via: on-demand shuttle software sold to transit agencies"
+  ]
  },
  {
   "name": "Stayzilla",
@@ -2038,7 +2113,19 @@
   "sources": [
    "https://techcrunch.com/2017/02/23/stayzilla-gonezilla/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Yogendra Vasupal",
+   "Sachit Singhi"
+  ],
+  "investors": [
+   "Matrix Partners India",
+   "Nexus Venture Partners"
+  ],
+  "why_now": "Domestic travel in India has boomed, and homestays now sell through big platforms with strong trust and payments.",
+  "successors": [
+   "Airbnb: homestays with reviews and secure payments, now popular in India"
+  ]
  },
  {
   "name": "PepperTap",
@@ -2057,7 +2144,21 @@
   "sources": [
    "https://yourstory.com/2016/04/peppertap-journey-navneet-singh/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Navneet Singh",
+   "Milind Sharma"
+  ],
+  "investors": [
+   "Sequoia Capital",
+   "SAIF Partners",
+   "Snapdeal"
+  ],
+  "why_now": "Grocery delivery in India works with dark stores, high order density and large baskets.",
+  "successors": [
+   "BigBasket: planned deliveries from its own warehouses",
+   "Blinkit: 10-minute delivery from dark stores"
+  ]
  },
  {
   "name": "TaskBob",
@@ -2076,7 +2177,12 @@
   "sources": [
    "https://web.archive.org/web/20200927164402/http://tech.economictimes.indiatimes.com/news/startups/home-services-startup-taskbob-shuts-shop/56683800"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Home-services marketplaces in India succeed by training pros and owning service quality.",
+  "successors": [
+   "Urban Company: trained, rated professionals with fixed prices"
+  ]
  },
  {
   "name": "Rdio",
@@ -2095,7 +2201,18 @@
   "sources": [
    "http://www.theverge.com/2015/11/17/9750890/rdio-shutdown-pandora"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Janus Friis",
+   "Niklas Zennström"
+  ],
+  "investors": [
+   "Atomico"
+  ],
+  "why_now": "Music streaming is dominated by giants; new entrants win on niches like DJ tools, audiobooks or regional catalogs.",
+  "successors": [
+   "Spotify: free tier plus aggressive growth outside the US"
+  ]
  },
  {
   "name": "IRL",
@@ -2113,7 +2230,17 @@
   "sources": [
    "https://techcrunch.com/2023/06/26/irl-shut-down-fake-users/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Abraham Shafi"
+  ],
+  "investors": [
+   "SoftBank Vision Fund 2"
+  ],
+  "why_now": "Event invites spread best as simple links that don't require downloading an app.",
+  "successors": [
+   "Partiful: party invites by text link, no app needed"
+  ]
  },
  {
   "name": "Fuzzy",
@@ -2131,7 +2258,12 @@
   "sources": [
    "https://coverager.com/san-francisco-startup-fuzzy-shuts-down-after-raising-80-million/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Pet telehealth now sells mainly as a cheap add-on to pet insurance or pet-food subscriptions.",
+  "successors": [
+   "Pawp: pet telehealth bundled with an emergency fund"
+  ]
  },
  {
   "name": "Cana",
@@ -2151,7 +2283,12 @@
   "sources": [
    "https://thespoon.tech/cana-the-startup-building-a-make-any-drink-beverage-printer-shuts-down/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [
+   "The Production Board"
+  ],
+  "why_now": "Beverage tech sells best to offices and cafés that pour many drinks a day, not to homes.",
+  "successors": []
  },
  {
   "name": "Food Rocket",
@@ -2170,7 +2307,12 @@
   "sources": [
    "https://www.pymnts.com/news/delivery/2023/food-rocket-shuts-down-as-ultrafast-delivery-faces-reckoning/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Ultrafast grocery delivery in the US survives only with owned inventory and large baskets.",
+  "successors": [
+   "Gopuff: owns its micro-warehouses and earns retail margin"
+  ]
  },
  {
   "name": "CommonBond",
@@ -2190,7 +2332,17 @@
    "https://www.businessinsider.com/student-loan-startup-commonbond-shutting-down-after-payments-pause-2022-9",
    "https://en.wikipedia.org/wiki/CommonBond"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "David Klein",
+   "Michael Taormina",
+   "Jessup Shean"
+  ],
+  "investors": [],
+  "why_now": "Student-loan refinancing is a good first product for a lender that later offers many products.",
+  "successors": [
+   "SoFi: grew from student-loan refinancing into a full bank"
+  ]
  },
  {
   "name": "Modsy",
@@ -2209,7 +2361,15 @@
   "sources": [
    "https://techcrunch.com/2022/07/17/modsy-quietly-shut-down-while-some-customers-were-still-awaiting-refunds/"
   ],
-  "verified": false
+  "verified": false,
+  "founders": [
+   "Shanna Tellerman"
+  ],
+  "investors": [],
+  "why_now": "AI can now generate room designs instantly, removing the costly 3D-rendering labour that sank Modsy.",
+  "successors": [
+   "Havenly: online interior design with simpler, cheaper deliverables"
+  ]
  },
  {
   "name": "Bolt Mobility",
@@ -2228,7 +2388,12 @@
   "sources": [
    "https://www.morningbrew.com/daily/stories/micromobility-startup-bolt-abruptly-shuts-down"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Shared scooters work for operators with durable hardware and city contracts.",
+  "successors": [
+   "Lime: tougher scooters and city permits, reached profitability"
+  ]
  },
  {
   "name": "Airlift",
@@ -2438,7 +2603,10 @@
   "sources": [
    "https://www.grocerydive.com/news/instant-delivery-startup-1520-reportedly-closes-its-doors/610939/"
   ],
-  "verified": false
+  "verified": false,
+  "investors": [],
+  "why_now": "Instant grocery delivery in the US needs scale or a partnership with an existing retailer.",
+  "successors": []
  },
  {
   "name": "Munchies",
