@@ -1,10 +1,16 @@
 # ReFound
 
-A searchable library of failed startups: what they built, why they died, and the
+A searchable library of 312 failed startups: what they built, why they died, and the
 **opportunity left behind** for people looking for a startup idea. Visitors can submit
 new cases; they stay hidden until a moderator approves them at `/admin`.
 
 Next.js 16 (App Router) + Postgres (`pg`). Works with any Postgres, including Neon.
+
+![The ReFound home page: search and filters above cards for failed startups](docs/home.png)
+
+The patterns page counts why they failed, and in which industries:
+
+![Bar charts of failure reasons and industries. Running out of cash is the most common reason](docs/patterns.png)
 
 ## Pages
 - `/` — search + filter by industry, failure reason, decade
